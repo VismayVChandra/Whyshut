@@ -26,6 +26,9 @@ class Item:
     tags: list[str] = field(default_factory=list)
     # What the source itself says, when it says it (e.g. IISc's "Open"/"Closed" column).
     source_status: str | None = None
+    # A field was filled by a heuristic that can be wrong (e.g. a date read from a PDF).
+    needs_review: bool = False
+    method: str = "parser"
 
 
 def listing_id(source_id: str, source_url: str, title: str) -> str:
@@ -68,5 +71,5 @@ def to_listing(item: Item, source: dict, now: datetime) -> dict:
         "first_seen": now.isoformat(timespec="seconds"),
         "last_seen": now.isoformat(timespec="seconds"),
         "status": derive_status(item.deadline.isoformat() if item.deadline else None, item.source_status, now.date()),
-        "extraction": {"method": "parser", "confidence": None, "needs_review": False},
+        "extraction": {"method": item.method, "confidence": None, "needs_review": item.needs_review},
     }

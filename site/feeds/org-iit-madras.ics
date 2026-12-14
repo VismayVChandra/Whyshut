@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: IIT Madras
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:iitm-project-positions-8283d9749b34@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Junior Research Fellow (Civil Engineering)
+DESCRIPTION:IIT Madras · Civil Engineering\nOfficial notice: https://icand
+ sr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE
+ 1MjgucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the of
+ ficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MjgucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Junior Research Fellow (Civil Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Junior Research Fellow (Civil Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-78671af8115e@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Project Consultant (Engineering Design)
+DESCRIPTION:IIT Madras · Engineering Design\nOfficial notice: https://ican
+ dsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50Xz
+ E1MzIucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the o
+ fficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzIucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project Consultant (Engineering Design)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project Consultant (Engineering Design)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-ef50d710100c@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Junior Research Fellow (Civil Engineering)
+DESCRIPTION:IIT Madras · Civil Engineering\nOfficial notice: https://icand
+ sr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE
+ 1MjkucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the of
+ ficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MjkucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Junior Research Fellow (Civil Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Junior Research Fellow (Civil Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-4da79b036425@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Junior Research Fellow (Ocean Engineering)
+DESCRIPTION:IIT Madras · Ocean Engineering\nOfficial notice: https://icand
+ sr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE
+ 1MzEucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the of
+ ficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzEucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Junior Research Fellow (Ocean Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Junior Research Fellow (Ocean Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-f6520ffaf8b2@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Senior Research Fellow (Civil Engineering)
+DESCRIPTION:IIT Madras · Civil Engineering\nOfficial notice: https://icand
+ sr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE
+ 1MzAucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the of
+ ficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzAucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Senior Research Fellow (Civil Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Senior Research Fellow (Civil Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-433c6d9bfb36@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Corporate Relations Officer (Management Studies)
+DESCRIPTION:IIT Madras · Management Studies\nOfficial notice: https://ican
+ dsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50Xz
+ E1MzkucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the o
+ fficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzkucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Corporate Relations Officer (Management Studies)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Corporate Relations Officer (Management Studies)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-5499bd8aa8b8@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Project Associate (Chemical Engineering)
+DESCRIPTION:IIT Madras · Chemical Engineering\nOfficial notice: https://ic
+ andsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50
+ XzE1MzUucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the
+  official notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzUucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project Associate (Chemical Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project Associate (Chemical Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-2b9a2ffd9b5a@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Legal Consultant (Dean Project)
+DESCRIPTION:IIT Madras · Dean Project\nOfficial notice: https://icandsr.ii
+ tm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1MzQu
+ cGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the officia
+ l notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzQucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Legal Consultant (Dean Project)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Legal Consultant (Dean Project)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-f74189bfcd4a@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Senior Project Consultant (Applied Mechanics and Biomedic
+ al Engineering)
+DESCRIPTION:IIT Madras · Applied Mechanics and Biomedical Engineering\nOff
+ icial notice: https://icandsr.iitm.ac.in/careers_api/document/announcefile
+ ?app_no=YW5ub3VuY2VtZW50XzE1MzcucGRm\nApply: https://icandsr.iitm.ac.in/ca
+ reers/\nAlways check the official notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzcucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Senior Project Consultant (Applied Mechanics and B
+ iomedical Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Senior Project Consultant (Applied Mechanics and Biom
+ edical Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-66a315f157c8@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Software QA Analyst (Dean Project)
+DESCRIPTION:IIT Madras · Dean Project\nOfficial notice: https://icandsr.ii
+ tm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1MzYu
+ cGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the officia
+ l notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzYucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Software QA Analyst (Dean Project)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Software QA Analyst (Dean Project)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-bbc010fbe673@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Project Associate (Civil Engineering)
+DESCRIPTION:IIT Madras · Civil Engineering\nOfficial notice: https://icand
+ sr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE
+ 1MzgucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the of
+ ficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzgucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project Associate (Civil Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project Associate (Civil Engineering)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

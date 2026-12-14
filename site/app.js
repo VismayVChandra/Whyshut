@@ -77,11 +77,18 @@ function renderWeek() {
     .filter((x) => x.status !== "closed" && x.deadline && daysUntil(x.deadline) >= 0 && daysUntil(x.deadline) <= 7)
     .sort((a, b) => a.deadline.localeCompare(b.deadline));
   $("week").hidden = soon.length === 0;
+  const FIRST = 6;
+  $("weekMore").hidden = soon.length <= FIRST;
+  $("weekMore").textContent = `Show all ${soon.length}`;
+  $("weekMore").onclick = () => {
+    const open = $("week").classList.toggle("all");
+    $("weekMore").textContent = open ? "Show fewer" : `Show all ${soon.length}`;
+  };
   $("weekList").innerHTML = soon
-    .map((x) => {
+    .map((x, i) => {
       const d = daysUntil(x.deadline);
       const when = d === 0 ? "today" : d === 1 ? "tomorrow" : fmt(x.deadline, { weekday: "short", day: "numeric", month: "short" });
-      return `<li><a href="#card-${cssId(x.id)}" data-jump="${esc(x.id)}"><span class="when">${esc(when)}</span>
+      return `<li${i >= FIRST ? ' class="extra"' : ""}><a href="#card-${cssId(x.id)}" data-jump="${esc(x.id)}"><span class="when">${esc(when)}</span>
         <span class="t">${esc(x.title)}</span><span class="o">${esc(x.org)}</span></a></li>`;
     })
     .join("");
@@ -186,8 +193,12 @@ function badges(x) {
 }
 
 function deadlineLine(x) {
-  if (x.deadline) return `<div class="deadline">Apply by <strong>${fmt(x.deadline)}</strong></div>`;
+  if (x.deadline) {
+    const note = x.extraction?.needs_review ? ` <span class="note">read from the PDF: please double-check</span>` : "";
+    return `<div class="deadline">Apply by <strong>${fmt(x.deadline)}</strong>${note}</div>`;
+  }
   if (x.status === "closed") return "";
+  if (/^Rolling/.test(x.deadline_text || "")) return `<div class="deadline">Rolling: open until filled</div>`;
   return `<div class="deadline">Deadline not listed: check the notice</div>`;
 }
 

@@ -34,8 +34,9 @@ def merge(old: list[dict], fresh: list[dict], ok_sources: set[str], now: datetim
         prev = by_id.get(f["id"])
         if prev:
             f["first_seen"] = prev["first_seen"]
-            # Keep hand-made fixes: a manual or reviewed entry isn't overwritten by the parser.
-            if prev.get("extraction", {}).get("method") == "manual":
+            # Keep hand-made fixes: a manual entry isn't overwritten by a scraper
+            # (but an edit to the manual entry itself does update it).
+            if prev.get("extraction", {}).get("method") == "manual" and f.get("extraction", {}).get("method") != "manual":
                 continue
         by_id[f["id"]] = f
 
@@ -43,7 +44,8 @@ def merge(old: list[dict], fresh: list[dict], ok_sources: set[str], now: datetim
     out = []
     for x in by_id.values():
         if x["id"] not in fresh_ids:
-            if x["source_id"] in ok_sources and x.get("extraction", {}).get("method") != "manual":
+            # Manual entries come from source "manual": removing one from manual.yaml closes it.
+            if x["source_id"] in ok_sources and (x.get("extraction", {}).get("method") != "manual" or x["source_id"] == "manual"):
                 x["status"] = "closed"
             elif x.get("deadline"):
                 x["status"] = derive_status(x["deadline"], None, today)

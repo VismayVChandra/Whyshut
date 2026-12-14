@@ -1,0 +1,47 @@
+name: Suggest an opening
+description: Tell us about an internship, fellowship or project role we're missing.
+title: "Opening: "
+labels: ["new-opening"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! A member will check the official page and add it to Whyshut.
+        Please link the **official** notice (institute or government website), not a social media post.
+  - type: input
+    id: org
+    attributes:
+      label: Organisation
+      placeholder: e.g. IISER Pune, NCBS, ISRO SAC
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Opening
+      placeholder: e.g. Summer Research Internship 2027
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official link
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline (if stated)
+      placeholder: e.g. 31 Jan 2027
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Internship, Fellowship / JRF, Project role, Apprenticeship, Job, Other]
+  - type: checkboxes
+    id: watch
+    attributes:
+      label: Should we watch this site?
+      options:
+        - label: This site posts openings regularly; please add it as a source.

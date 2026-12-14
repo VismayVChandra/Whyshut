@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: IIT Hyderabad
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:iith-project-staff-3b4636472534@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Advertisement for the posts of Principal Project Associat
+ e (No. of Posts: Two) in the Department of Mechanical and Aeros
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Principal_Project_Associate_MAE-Dec2026.pdf\nAlways check t
+ he official notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Principal_Project_Associa
+ te_MAE-Dec2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for the posts of Principal Project A
+ ssociate (No. of Posts: Two) i
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for the posts of Principal Project Asso
+ ciate (No. of Posts: Two) i
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-2222ba5b0ee6@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Notification for Recruitment of Junior Engineer (Electric
+ al) on Contract basis\, IIT Hyderabad
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Adv_CS_64_Junior%20Engineer(Electrical)_Dt_17-11-2026.pdf\n
+ Always check the official notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Adv_CS_64_Junior%20Engine
+ er(Electrical)_Dt_17-11-2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Notification for Recruitment of Junior Engineer (E
+ lectrical) on Contract basis\, 
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Notification for Recruitment of Junior Engineer (Elec
+ trical) on Contract basis\, 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-ff3a566f9668@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Notification for Recruitment of Project Accountant\, Wadh
+ wani Innovation Network (WIN) Centre of Excellence on Contract b
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Adv_CS_63_Project%20Accountant_Dt_17-11-2026.pdf\nAlways ch
+ eck the official notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Adv_CS_63_Project%20Accou
+ ntant_Dt_17-11-2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Notification for Recruitment of Project Accountant
+ \, Wadhwani Innovation Network 
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Notification for Recruitment of Project Accountant\, 
+ Wadhwani Innovation Network 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-c8046b378f8c@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Notification for Recruitment of Chief Operating Officer (
+ COO) - Corporate Relations\, Fundraising & Advancements on Contr
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Adv_CS_65_COO_Dt_03-12-2026.pdf\nAlways check the official 
+ notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Adv_CS_65_COO_Dt_03-12-20
+ 26.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Notification for Recruitment of Chief Operating Of
+ ficer (COO) - Corporate Relati
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Notification for Recruitment of Chief Operating Offic
+ er (COO) - Corporate Relati
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-40678f2e5615@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Advertisement for Junior Research Fellow (JRF) position (
+ No. of Posts: One) in the Department of Civil Engineering at II
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/JRF_Civil_Engineering-Dec2026.pdf\nAlways check the officia
+ l notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/JRF_Civil_Engineering-Dec
+ 2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Junior Research Fellow (JRF) pos
+ ition (No. of Posts: One) in t
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Junior Research Fellow (JRF) positi
+ on (No. of Posts: One) in t
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-08ad4d66b2c8@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-
+ I (Non-Medical) (No. of Posts: One) in an ICMR funded project\, 
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Project_Research_Scientist-I_NonMedical_ICMR-Dec2026.pdf\nA
+ lways check the official notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientis
+ t-I_NonMedical_ICMR-Dec2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for the post of Project Research Sci
+ entist-I (Non-Medical) (No. of
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for the post of Project Research Scient
+ ist-I (Non-Medical) (No. of
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -60,8 +60,23 @@ Other platforms come later (see the comparison below).
 | Email | Free tier | Yes, but often ignored | Good for a weekly digest; needs a sending service and a subscriber list |
 | WhatsApp | Paid (Business API) | Yes, highly visible | Needs Meta approval; use digests forwarded by hand for now |
 
-### Wave 3: Smarter and wider (3–4 weeks)
-Text extraction from PDFs (with OCR where needed), AI extraction into the schema, 50+ sources, alerts when a scraper breaks, and an admin review queue.
+### Wave 3: Smarter and wider 🚧 (free parts started 2026-12-14)
+- [x] Alerts when a scraper breaks: a source failing 2 runs in a row, or finding nothing for 7 days (weekly sources) /
+  35 days (monthly) after finding openings before, opens a GitHub issue labelled `scraper-broken`. The issue closes by itself once the source recovers.
+- [x] Deadlines read from PDF advertisements (cached, so each PDF is downloaded once), marked "please double-check" on the site
+- [x] Public JSON feeds instead of a browser for JavaScript portals: IIT Madras IC&SR (11 openings), IIT Delhi IRD (16)
+- [x] Manual entries: `sources/manual.yaml`, edited through a pull request, checked by `check.yml`, reviewed by a member;
+  plus a "Suggest an opening" GitHub issue form
+- [x] 6 new sources with no new code (IIT Hyderabad, IIT Guwahati, NIT Trichy, IISER TVM, PRL notices, PRL summer
+  internship), thanks to new reusable options: `row_dates`, `max_age_days`, `url_date`
+- [ ] Get to 50 sources (currently 17 automated)
+- [ ] OCR for scanned PDFs
+- [ ] AI extraction of eligibility/stipend (paid, optional: decide later)
+
+Not doing: getting around sites that block scripts (IAS-INSA-NASI, IIT Gandhinagar, NITI Aayog, VSSC).
+Those go in `manual.yaml` instead.
+
+First run with the Wave 3 sources: 64 live openings from 12 organisations, 15/15 sources OK.
 **Done when:** adding a new source takes minutes and listing details are accurate.
 
 ### Wave 4: Community (ongoing)

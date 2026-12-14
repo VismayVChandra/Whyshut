@@ -17,7 +17,9 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-from . import feeds, store
+from . import feeds, manual, store
+from . import health as health_mod
+from .pdf import PdfReader
 from .http import Fetcher
 from .model import to_listing
 from .scrapers import SCRAPERS
@@ -27,6 +29,9 @@ IST = timezone(timedelta(hours=5, minutes=30))
 LISTINGS = ROOT / "site" / "data" / "listings.json"
 HEALTH = ROOT / "site" / "data" / "health.json"
 FEEDS = ROOT / "site" / "feeds"
+PROBLEMS = ROOT / "state" / "problems.json"
+PDF_CACHE = ROOT / "state" / "pdf_cache.json"
+MANUAL = ROOT / "sources" / "manual.yaml"
 
 
 def main() -> int:
@@ -47,6 +52,7 @@ def main() -> int:
 
     now = datetime.now(IST).replace(microsecond=0)
     fetch = Fetcher()
+    pdfs = PdfReader(PDF_CACHE)
     fresh: list[dict] = []
     ok: set[str] = set()
     health = []
@@ -59,6 +65,11 @@ def main() -> int:
             if name not in SCRAPERS:
                 raise RuntimeError(f"no scraper named {name!r}")
             items = SCRAPERS[name](src, fetch)
+            from_pdf = pdfs.enrich(items, fetch)
+            if from_pdf:
+                entry["deadlines_from_pdf"] = from_pdf
+            # A post whose deadline has already passed isn't worth listing at all.
+            items = [it for it in items if not (it.deadline and it.deadline < now.date())]
             listings, bad = [], 0
             for it in items:
                 lst = to_listing(it, src, now)
@@ -82,17 +93,40 @@ def main() -> int:
         print(f"[{mark}] {src['id']:<26} {entry['items']:>3} items  {entry['seconds']:>5}s  {entry.get('error', '')}")
     fetch.close()
 
+    # Openings added by hand (sources/manual.yaml), e.g. from sites that block scripts.
+    if not args.only or "manual" in args.only:
+        man_listings, man_errors = manual.load(MANUAL, now, validator)
+        for err in man_errors:
+            print(f"  ! manual.yaml: {err}", file=sys.stderr)
+        fresh.extend(man_listings)
+        if not man_errors:
+            ok.add("manual")  # only a clean file may close manual entries that were removed
+        print(f"[ok ] {'manual':<26} {len(man_listings):>3} items")
+
     if args.dry_run:
         for x in fresh:
             print(f"- [{x['status']:<12}] {x['org']}: {x['title'][:80]}  (deadline {x['deadline']})")
         return 0
 
+    pdfs.save()
     merged = store.merge(store.load(LISTINGS), fresh, ok, now)
     store.save(LISTINGS, merged, now)
     feeds.build(merged, FEEDS, now)
+    prev = json.loads(HEALTH.read_text(encoding="utf-8")) if HEALTH.exists() else None
+    for h in health:
+        h["checked_at"] = now.isoformat()
+    health, problems = health_mod.update(prev, health, {s["id"]: s for s in sources})
+    if args.only and prev:
+        # a partial run: keep the other sources' entries exactly as they were
+        ran = {h["source_id"] for h in health}
+        health = [e for e in prev.get("sources", []) if e["source_id"] not in ran] + health
+    PROBLEMS.parent.mkdir(exist_ok=True)
     HEALTH.write_text(json.dumps({"checked_at": now.isoformat(), "sources": health}, indent=1) + "\n", encoding="utf-8")
+    PROBLEMS.write_text(json.dumps(problems, indent=1) + "\n", encoding="utf-8")
+    for p in problems:
+        print(f"PROBLEM {p['source_id']}: {p['detail']}")
     open_n = sum(1 for x in merged if x["status"] != "closed")
-    print(f"\nSaved {len(merged)} listings ({open_n} not closed). {len(ok)}/{len(chosen)} sources OK.")
+    print(f"\nSaved {len(merged)} listings ({open_n} not closed). {len(ok - {'manual'})}/{len(chosen)} sources OK.")
     return 0 if ok or not chosen else 1
 
 

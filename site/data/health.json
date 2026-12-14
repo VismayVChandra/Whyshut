@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T09:35:14+05:30",
+ "checked_at": "2026-12-14T09:53:37+05:30",
  "sources": [
   {
    "source_id": "isro-internship-scheme",
@@ -8,7 +8,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 0.4
+   "seconds": 0.4,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
   },
   {
    "source_id": "isro-careers",
@@ -17,16 +22,26 @@
    "status": "ok",
    "items": 2,
    "invalid": 0,
-   "seconds": 0.9
+   "seconds": 1.3,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
   },
   {
    "source_id": "drdo-vacancies",
    "org": "DRDO",
    "scraper": "drdo_cards",
    "status": "ok",
-   "items": 13,
+   "items": 12,
    "invalid": 0,
-   "seconds": 4.7
+   "seconds": 3.2,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
   },
   {
    "source_id": "iitk-surge",
@@ -35,7 +50,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.3
+   "seconds": 1.4,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
   },
   {
    "source_id": "iitm-announcements",
@@ -44,25 +64,156 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 1.7
+   "seconds": 1.3,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": false,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "iitm-project-positions",
+   "org": "IIT Madras",
+   "scraper": "iitm_icsr",
+   "status": "ok",
+   "items": 11,
+   "invalid": 0,
+   "seconds": 1.5,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "scraper": "iitd_ird",
+   "status": "ok",
+   "items": 16,
+   "invalid": 0,
+   "seconds": 1.8,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
   },
   {
    "source_id": "iisc-project-staff",
    "org": "IISc Bangalore",
    "scraper": "iisc_table",
    "status": "ok",
-   "items": 3,
+   "items": 2,
    "invalid": 0,
-   "seconds": 0.8
+   "seconds": 0.6,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
   },
   {
    "source_id": "jncasr-announcements",
    "org": "JNCASR",
    "scraper": "generic_links",
+   "deadlines_from_pdf": 1,
    "status": "ok",
    "items": 3,
    "invalid": 0,
-   "seconds": 3.4
+   "seconds": 3.7,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "iith-project-staff",
+   "org": "IIT Hyderabad",
+   "scraper": "generic_links",
+   "deadlines_from_pdf": 2,
+   "status": "ok",
+   "items": 11,
+   "invalid": 0,
+   "seconds": 1.2,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "iitg-project-positions",
+   "org": "IIT Guwahati",
+   "scraper": "generic_links",
+   "deadlines_from_pdf": 8,
+   "status": "ok",
+   "items": 1,
+   "invalid": 0,
+   "seconds": 10.2,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "nitt-jobs",
+   "org": "NIT Tiruchirappalli",
+   "scraper": "generic_links",
+   "deadlines_from_pdf": 4,
+   "status": "ok",
+   "items": 3,
+   "invalid": 0,
+   "seconds": 1.1,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "iisertvm-openings",
+   "org": "IISER Thiruvananthapuram",
+   "scraper": "generic_links",
+   "status": "ok",
+   "items": 2,
+   "invalid": 0,
+   "seconds": 2.5,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "prl-advertisements",
+   "org": "PRL (ISRO), Ahmedabad",
+   "scraper": "generic_links",
+   "status": "ok",
+   "items": 0,
+   "invalid": 0,
+   "seconds": 1.5,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": true,
+   "empty_streak": 1,
+   "last_ok": "2026-12-14T09:53:37+05:30"
+  },
+  {
+   "source_id": "prl-summer-internship",
+   "org": "PRL (ISRO), Ahmedabad",
+   "scraper": "programme_page",
+   "status": "ok",
+   "items": 0,
+   "invalid": 0,
+   "seconds": 0.6,
+   "checked_at": "2026-12-14T09:53:37+05:30",
+   "fail_streak": 0,
+   "ever_found": false,
+   "empty_streak": 0,
+   "last_ok": "2026-12-14T09:53:37+05:30"
   }
  ]
 }

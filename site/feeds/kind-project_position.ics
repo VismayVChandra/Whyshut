@@ -10,8 +10,352 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:iitd-jobs-e1ffc605e3e1@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Project position: Center of Excellence: Raman Technology 
+ Diagnostics INDIA
+DESCRIPTION:IIT Delhi · Department of Physics\nOfficial notice: https://ir
+ d.iitd.ac.in/api/uploadsProjectPositions/project_position_1796192828532_eh
+ ch5rt-cc2a0768.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6192828532_ehch5rt-cc2a0768.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Center of Excellence: Raman Tech
+ nology Diagnostics INDIA
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Center of Excellence: Raman Technol
+ ogy Diagnostics INDIA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-2e218e36f84b@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Project position: Developing Digital Public Infrastructur
+ e for Social Good. (
+DESCRIPTION:IIT Delhi · Department of Computer Science & Engineering\nOffi
+ cial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_po
+ sition_1795762509314_wb6lzu0-54766eda.pdf\nAlways check the official notic
+ e before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 5762509314_wb6lzu0-54766eda.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Developing Digital Public Infras
+ tructure for Social Good. (
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Developing Digital Public Infrastru
+ cture for Social Good. (
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-918d5322e87b@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Project position: MI Project for operating DDF budget at 
+ Civil Engg. deptt
+DESCRIPTION:IIT Delhi · Department of Civil Engineering\nOfficial notice: 
+ https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179576
+ 2981331_xzgyo0g-655042f2.pdf\nAlways check the official notice before appl
+ ying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 5762981331_xzgyo0g-655042f2.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: MI Project for operating DDF bud
+ get at Civil Engg. deptt
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: MI Project for operating DDF budget
+  at Civil Engg. deptt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-36aca838fa50@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Project position: Maintenance of the Network facilities a
+ t the IIT Delhi
+DESCRIPTION:IIT Delhi · Computer Services Centre\nOfficial notice: https:/
+ /ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1795761800726
+ _mg5we1l-b3b48e40.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 5761800726_mg5we1l-b3b48e40.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Maintenance of the Network facil
+ ities at the IIT Delhi
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Maintenance of the Network faciliti
+ es at the IIT Delhi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-1eda85a37c76@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Project position: Namah - A platform for translation of M
+ edTech Products
+DESCRIPTION:IIT Delhi · Centre for Biomedical Engineering\nOfficial notice
+ : https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796
+ 124740153_xabi3jh-a15fbf34.pdf\nAlways check the official notice before ap
+ plying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6124740153_xabi3jh-a15fbf34.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Namah - A platform for translati
+ on of MedTech Products
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Namah - A platform for translation 
+ of MedTech Products
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-18c2cdad81b7@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Project position: Predicting Microbial Response to Geneti
+ c and Environmental Perturbations
+DESCRIPTION:IIT Delhi · Dept. of Biochemical Engineering & Biotechnology\n
+ Official notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/projec
+ t_position_1796193323674_v6iw361-31be29e4.pdf\nAlways check the official n
+ otice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6193323674_v6iw361-31be29e4.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Predicting Microbial Response to
+  Genetic and Environmental Per
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Predicting Microbial Response to Ge
+ netic and Environmental Per
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-8ce8e2a74f3e@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Project position: Record of staff hired by IRD to work un
+ der GATE/JAM Office
+DESCRIPTION:IIT Delhi · G.A.T.E. Office\nOfficial notice: https://ird.iitd
+ .ac.in/api/uploadsProjectPositions/project_position_1796121979166_xljxrcm-
+ 5a13dc6b.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6121979166_xljxrcm-5a13dc6b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Record of staff hired by IRD to 
+ work under GATE/JAM Office
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Record of staff hired by IRD to wor
+ k under GATE/JAM Office
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-3b4636472534@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Advertisement for the posts of Principal Project Associat
+ e (No. of Posts: Two) in the Department of Mechanical and Aeros
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Principal_Project_Associate_MAE-Dec2026.pdf\nAlways check t
+ he official notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Principal_Project_Associa
+ te_MAE-Dec2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for the posts of Principal Project A
+ ssociate (No. of Posts: Two) i
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for the posts of Principal Project Asso
+ ciate (No. of Posts: Two) i
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-78671af8115e@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Project Consultant (Engineering Design)
+DESCRIPTION:IIT Madras · Engineering Design\nOfficial notice: https://ican
+ dsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50Xz
+ E1MzIucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the o
+ fficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzIucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project Consultant (Engineering Design)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project Consultant (Engineering Design)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-ff3a566f9668@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Notification for Recruitment of Project Accountant\, Wadh
+ wani Innovation Network (WIN) Centre of Excellence on Contract b
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Adv_CS_63_Project%20Accountant_Dt_17-11-2026.pdf\nAlways ch
+ eck the official notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Adv_CS_63_Project%20Accou
+ ntant_Dt_17-11-2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Notification for Recruitment of Project Accountant
+ \, Wadhwani Innovation Network 
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Notification for Recruitment of Project Accountant\, 
+ Wadhwani Innovation Network 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-670d0a171d4a@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Project position: Development of an Indigenous Low-Cost D
+ roplet Digital PCR Platform for Highly Sensitive Tuberculosis D
+DESCRIPTION:IIT Delhi · Department of Biochemical Engineering and Biotechn
+ ology\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions
+ /project_position_1796375235405_tjxrurd-05da785f.pdf\nAlways check the off
+ icial notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6375235405_tjxrurd-05da785f.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Development of an Indigenous Low
+ -Cost Droplet Digital PCR Plat
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Development of an Indigenous Low-Co
+ st Droplet Digital PCR Plat
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-e20f2db5c406@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Project position: Dual-responive non-invasivehigh-through
+ put Sepsis Device: SEPSOR
+DESCRIPTION:IIT Delhi · Centre for Biomedical Engineering\nOfficial notice
+ : https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796
+ 383354286_f2rc0bl-2041bbcf.pdf\nAlways check the official notice before ap
+ plying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6383354286_f2rc0bl-2041bbcf.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Dual-responive non-invasivehigh-
+ throughput Sepsis Device: SEPS
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Dual-responive non-invasivehigh-thr
+ oughput Sepsis Device: SEPS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iisertvm-openings-3b0bd35937ca@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Recruitment for the post of RA on an externally funded pr
+ oject "Regulation of Loss of Heterozygosity by Physical Environ
+DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
+ .ac.in/openings/read/openings-recruitment-for-the-post-of-ra-on-an-externa
+ lly-funded-project-regulation-of-loss-of-heterozygosity-by-physical-enviro
+ nmental-factors\nAlways check the official notice before applying.
+URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
+ ost-of-ra-on-an-externally-funded-project-regulation-of-loss-of-heterozygo
+ sity-by-physical-environmental-factors
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Recruitment for the post of RA on an externally fu
+ nded project "Regulation of Lo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Recruitment for the post of RA on an externally funde
+ d project "Regulation of Lo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iisc-project-staff-26bf2bed142e@whyshut
-DTSTAMP:20261214T040514Z
+DTSTAMP:20261214T042337Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Research Associate-I
@@ -29,6 +373,369 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
 DESCRIPTION:Last day: Research Associate-I
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-5499bd8aa8b8@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Project Associate (Chemical Engineering)
+DESCRIPTION:IIT Madras · Chemical Engineering\nOfficial notice: https://ic
+ andsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50
+ XzE1MzUucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the
+  official notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzUucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project Associate (Chemical Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project Associate (Chemical Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-3f48e7e99520@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
+ ation of oxygen conserving device for use in hospital and for p
+DESCRIPTION:IIT Delhi · Centre for Applied Research in Electronics (CARE)\
+ nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/proje
+ ct_position_1796899680346_dqgs8c0-bcde98e2.pdf\nAlways check the official 
+ notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6899680346_dqgs8c0-bcde98e2.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Advanced prototyping and clinica
+ l validation of oxygen conserv
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Advanced prototyping and clinical v
+ alidation of oxygen conserv
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-d6be203f8516@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Project position: Centre for Academic Communication
+DESCRIPTION:IIT Delhi · Endowment Office IIT Delhi/Department of Civil Eng
+ g\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/pro
+ ject_position_1796899185735_s6k14y2-83586f36.pdf\nAlways check the officia
+ l notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6899185735_s6k14y2-83586f36.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Centre for Academic Communicatio
+ n
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Centre for Academic Communication
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-34f42d67d324@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
+ Emitters\, Single Photon Avalanche Detectors\, High-Frequency Dev
+DESCRIPTION:IIT Delhi · Department of Physics\nOfficial notice: https://ir
+ d.iitd.ac.in/api/uploadsProjectPositions/project_position_1796790986966_7m
+ mkpco-0222b870.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6790986966_7mmkpco-0222b870.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Development of On-Demand Single 
+ Photon Emitters\, Single Photon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Development of On-Demand Single Pho
+ ton Emitters\, Single Photon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-74135329e4cb@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
+  porous material-modified electrodes
+DESCRIPTION:IIT Delhi · Department of Chemistry\nOfficial notice: https://
+ ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796904197871_
+ k72vmhq-2bb1dc3f.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6904197871_k72vmhq-2bb1dc3f.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Electrochemical ammonia synthesi
+ s using porous material-modifi
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Electrochemical ammonia synthesis u
+ sing porous material-modifi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-7869d0675858@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
+ tem Incorporating Drug-Loaded Biodegradable Micro-Particles for
+DESCRIPTION:IIT Delhi · Department of Material Science & Engineering\nOffi
+ cial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_po
+ sition_1796791690504_v3uzno9-9c079df6.pdf\nAlways check the official notic
+ e before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6791690504_v3uzno9-9c079df6.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Flexible Wearable Ultrasound Dev
+ ice System Incorporating Drug-
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Flexible Wearable Ultrasound Device
+  System Incorporating Drug-
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-3b266b634653@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Project position: National Facility for High Temperature 
+ Materials Testing under Extreme Environments
+DESCRIPTION:IIT Delhi · Department of material Science & Engg.\nOfficial n
+ otice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position
+ _1796791375927_kucv6sa-9698eabb.pdf\nAlways check the official notice befo
+ re applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6791375927_kucv6sa-9698eabb.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: National Facility for High Tempe
+ rature Materials Testing under
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: National Facility for High Temperat
+ ure Materials Testing under
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-2b9a2ffd9b5a@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Legal Consultant (Dean Project)
+DESCRIPTION:IIT Madras · Dean Project\nOfficial notice: https://icandsr.ii
+ tm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1MzQu
+ cGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the officia
+ l notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzQucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Legal Consultant (Dean Project)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Legal Consultant (Dean Project)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-f74189bfcd4a@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Senior Project Consultant (Applied Mechanics and Biomedic
+ al Engineering)
+DESCRIPTION:IIT Madras · Applied Mechanics and Biomedical Engineering\nOff
+ icial notice: https://icandsr.iitm.ac.in/careers_api/document/announcefile
+ ?app_no=YW5ub3VuY2VtZW50XzE1MzcucGRm\nApply: https://icandsr.iitm.ac.in/ca
+ reers/\nAlways check the official notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzcucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Senior Project Consultant (Applied Mechanics and B
+ iomedical Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Senior Project Consultant (Applied Mechanics and Biom
+ edical Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-56cc59e4c176@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Deadline: Project position: Building new science to monitor and pre
+ dict Environment Antimicrobial Resistance: Case Rivers in India
+DESCRIPTION:IIT Delhi · Department of Biochemical Engineering & Biotechnol
+ ogy\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/p
+ roject_position_1796358254953_82uxbcl-842618e4.pdf\nAlways check the offic
+ ial notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 6358254953_82uxbcl-842618e4.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Building new science to monitor 
+ and predict Environment Antimi
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Building new science to monitor and
+  predict Environment Antimi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-66a315f157c8@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Software QA Analyst (Dean Project)
+DESCRIPTION:IIT Madras · Dean Project\nOfficial notice: https://icandsr.ii
+ tm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1MzYu
+ cGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the officia
+ l notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzYucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Software QA Analyst (Dean Project)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Software QA Analyst (Dean Project)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iisertvm-openings-a55e6845aede@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
+ ternally funded project "The contribution of cross-species inna
+DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
+ .ac.in/openings/read/openings-recruitment-for-the-post-of-project-scientis
+ t-ii-on-an-externally-funded-project-the-contribution-of-cross-species-inn
+ ate-immune-responses-to-the-host-control-of-q-fever\nAlways check the offi
+ cial notice before applying.
+URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
+ ost-of-project-scientist-ii-on-an-externally-funded-project-the-contributi
+ on-of-cross-species-innate-immune-responses-to-the-host-control-of-q-fever
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Recruitment for the post of Project Scientist II o
+ n an externally funded project
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Recruitment for the post of Project Scientist II on a
+ n externally funded project
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iith-project-staff-08ad4d66b2c8@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-
+ I (Non-Medical) (No. of Posts: One) in an ICMR funded project\, 
+DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
+ /careers/staff/Project_Research_Scientist-I_NonMedical_ICMR-Dec2026.pdf\nA
+ lways check the official notice before applying.
+URL:https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientis
+ t-I_NonMedical_ICMR-Dec2026.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for the post of Project Research Sci
+ entist-I (Non-Medical) (No. of
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for the post of Project Research Scient
+ ist-I (Non-Medical) (No. of
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-bbc010fbe673@whyshut
+DTSTAMP:20261214T042337Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Project Associate (Civil Engineering)
+DESCRIPTION:IIT Madras · Civil Engineering\nOfficial notice: https://icand
+ sr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE
+ 1MzgucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the of
+ ficial notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1MzgucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project Associate (Civil Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project Associate (Civil Engineering)
 END:VALARM
 END:VEVENT
 END:VCALENDAR

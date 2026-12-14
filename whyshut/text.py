@@ -40,6 +40,19 @@ def parse_date(text: str | None) -> date | None:
     return None
 
 
+def all_dates(text: str | None) -> list[date]:
+    """Every date in text, in the order they appear (day-first for numeric dates)."""
+    if not text:
+        return []
+    found: list[tuple[int, date]] = []
+    for rx in (_NUMERIC, _WORDY):
+        for m in rx.finditer(text):
+            d = parse_date(m.group(0))
+            if d:
+                found.append((m.start(), d))
+    return [d for _, d in sorted(found)]
+
+
 _DEADLINE_CUES = re.compile(
     r"(last\s+date|closing\s+date|deadline|apply\s+(?:by|before)|end\s+date|"
     r"applications?\s+(?:will\s+)?close|on\s+or\s+before|due\s+date)",
@@ -71,7 +84,9 @@ OPPORTUNITY = re.compile(
 NOT_FOR_STUDENTS = re.compile(
     r"retired|superannuat|deputation|result|shortlist|answer\s+key|corrigendum|"
     r"live\s+stream|convocation|tender|interview\s+schedule|selected\s+candidates|"
-    r"merit\s+list|admit\s+card|cancell|waitlist|provisionally\s+selected|list\s+of\s+(?:selected|candidates)",
+    r"merit\s+list|admit\s+card|cancell|waitlist|provisionally\s+selected|list\s+of\s+(?:selected|candidates)|"
+    r"eligible\s+(?:candidates|list)|\bfaculty\b|professor|director\b|registrar|medical\s+officer|"
+    r"syllabus|selection\s+process|call\s+letter|exam(?:ination)?\s+(?:schedule|date)|question\s+paper",
     re.I,
 )
 

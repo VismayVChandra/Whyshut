@@ -1,0 +1,33 @@
+# Openings added by hand
+# ------------------------------------------------------------------
+# Use this for openings our scrapers can't reach, such as sites that block scripts
+# (IAS-INSA-NASI summer fellowship, IIT Gandhinagar SRIP, NITI Aayog) or a notice
+# someone saw on a noticeboard.
+#
+# How to add one
+#   1. On GitHub, open this file and click the pencil (Edit).
+#   2. Copy the example below, remove the leading "# " and fill it in from the OFFICIAL page.
+#   3. Choose "Create a new branch and start a pull request".
+#   4. The automatic check must pass, and another member reviews it before merging.
+#
+# Rules
+#   - Copy facts from the official page only. If something isn't stated, leave it out.
+#   - url must be the official page or PDF (https://).
+#   - checked_on = the date you checked the official page. added_by = your name or GitHub handle.
+#   - kind: internship | fellowship | project_position | job | apprenticeship | other
+#   - Remove an entry to take it down (it will show as closed, then disappear after 30 days).
+#
+# Example
+#   - title: "Summer Research Fellowship Programme 2027"
+#     org: "IAS–INSA–NASI (Science Academies)"
+#     kind: fellowship
+#     url: https://www.ias.ac.in/...
+#     apply_url: https://...
+#     deadline: 2027-01-31        # leave out if not stated
+#     city: null
+#     summary: "Two-month summer research with scientists across India."
+#     added_by: your-name
+#     checked_on: 2026-12-14
+# ------------------------------------------------------------------
+
+openings: []

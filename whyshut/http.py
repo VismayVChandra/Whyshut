@@ -41,6 +41,16 @@ class Fetcher:
         assert last_error is not None
         raise last_error
 
+    def json(self, url: str, payload: dict | None = None):
+        """GET (or POST, when a payload is given) a public JSON endpoint."""
+        wait = self.delay - (time.monotonic() - self._last)
+        if wait > 0:
+            time.sleep(wait)
+        self._last = time.monotonic()
+        r = self.client.post(url, json=payload) if payload is not None else self.client.get(url)
+        r.raise_for_status()
+        return r.json()
+
     def soup(self, url: str) -> BeautifulSoup:
         return BeautifulSoup(self.get(url).text, "lxml")
 

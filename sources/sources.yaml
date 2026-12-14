@@ -183,28 +183,33 @@ sources:
     format: js_app
     cadence: weekly
     season: null
-    priority: 2
+    priority: 1
     access: ok
     last_checked: 2026-12-14
     notes: >
-      iitm.ac.in/careers/project-positions links to the IC&SR careers portal, a JavaScript app.
-      It needs Playwright, or the JSON API behind it.
+      The IC&SR careers portal is a JavaScript app. The scraper reads its public JSON endpoint
+      (POST careers_api/getPublicAnnounceList, 10 per page) instead of driving a browser.
+    scraper: iitm_icsr
+    city: Chennai
 
   - id: iitd-jobs
     org: IIT Delhi
     org_type: iit
     programme: null
     kind: mixed
-    url: https://ird.iitd.ac.in/proj_positions
+    url: https://ird.iitd.ac.in/current-openings
     format: js_app
     cadence: weekly
     season: null
-    priority: 2
+    priority: 1
     access: ok
     last_checked: 2026-12-14
     notes: >
       Jobs@IITD (home.iitd.ac.in/jobs-iitd) is mostly faculty posts. Project positions are on the
-      IRD portal, a JavaScript app ("This website needs JavaScript"). It needs Playwright, or the JSON API behind it.
+      IRD portal, a JavaScript app. The scraper reads its public JSON endpoint (GET api/project-positions,
+      which holds every position ever posted) and keeps only those whose last date hasn't passed.
+    scraper: iitd_ird
+    city: New Delhi
 
   - id: iith-careers
     org: IIT Hyderabad
@@ -446,3 +451,122 @@ sources:
     notes: >
       This aggregator overlaps with mainstream platforms. Lower priority because Whyshut is
       about openings that never reach those platforms.
+
+  # ---------- Added in Wave 3 (2026-12-14) ----------
+  - id: iith-project-staff
+    org: IIT Hyderabad
+    org_type: iit
+    programme: null
+    kind: project_position
+    url: https://iith.ac.in/careers/
+    format: html+pdf
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      The careers page links each JRF / project / RA advertisement as a PDF under
+      /assets/files/careers/staff/. Deadlines are read from the PDFs. (careers.iith.ac.in is the HR portal.)
+    scraper: generic_links
+    scraper_options:
+      link_pattern: /assets/files/careers/staff/
+      row_dates: [published, deadline]
+      max_age_days: 90
+    city: Hyderabad
+
+  - id: iitg-project-positions
+    org: IIT Guwahati
+    org_type: iit
+    programme: null
+    kind: project_position
+    url: https://www.iitg.ac.in/iitg_reqr?ct=RzNJNURKa005enFYa3RJWWtvM2cvQT09
+    format: html+pdf
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: R&D project positions list ("Project Positions of R&D" on the homepage). Each post has a details page.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: iitg_reqr_details
+      row_dates: [published]
+      max_age_days: 30
+      max_follow: 20
+    city: Guwahati
+
+  - id: nitt-jobs
+    org: NIT Tiruchirappalli
+    org_type: nit
+    programme: null
+    kind: mixed
+    url: https://www.nitt.edu/
+    format: pdf
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: The homepage lists job notices (JRF, project staff) as PDFs under /home/other/jobs/.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: /home/other/jobs/
+    city: Tiruchirappalli
+
+  - id: iisertvm-openings
+    org: IISER Thiruvananthapuram
+    org_type: iiser
+    programme: null
+    kind: project_position
+    url: https://www.iisertvm.ac.in/openings/active_openings?post_category=Project
+    format: html
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Active research / project openings; each has a page under /openings/read/.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: /openings/read/
+    city: Thiruvananthapuram
+
+  - id: prl-advertisements
+    org: PRL (ISRO), Ahmedabad
+    org_type: space
+    programme: null
+    kind: mixed
+    url: https://www.prl.res.in/prl-eng/advertisement
+    format: pdf
+    cadence: monthly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Advertisements as PDFs under /~notices/websitedocs/<date>/. Project associates, trainees, JRF.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: /~notices/websitedocs/
+      url_date: true
+      max_age_days: 75
+    city: Ahmedabad
+
+  - id: prl-summer-internship
+    org: PRL (ISRO), Ahmedabad
+    org_type: space
+    programme: PRL Summer Internship Programme
+    kind: internship
+    url: https://www.prl.res.in/prl-eng/opportunities/summer_internship_program
+    format: html
+    cadence: seasonal
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Programme page. Linked from ISRO's internship directory.
+    scraper: programme_page
+    scraper_options:
+      title: "PRL Summer Internship Programme"
+      tags: [summer, research, space]
+    city: Ahmedabad

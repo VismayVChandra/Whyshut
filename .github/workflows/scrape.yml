@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -47,9 +48,17 @@ jobs:
         run: |
           git config user.name "whyshut-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data site/feeds
+          git add site/data site/feeds state
           git diff --cached --quiet || git commit -m "data: update listings $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+
+      - name: Open or close "scraper broken" issues
+        if: github.event_name != 'push'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const report = require('./.github/scripts/report-problems.js');
+            await report({ github, context });
 
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -38,8 +38,25 @@ Before committing, run `python scripts/validate.py` and `python -m pytest -q tes
 
 1. Add an entry to `sources/sources.yaml`.
 2. If the page is a list of announcement links, use `scraper: generic_links` with a `link_pattern`. You don't need any new code.
-3. Otherwise, write a small scraper in `whyshut/scrapers/` and register it in `whyshut/scrapers/__init__.py`.
-4. Run `python -m whyshut --only <id> --dry-run` and check the output by eye.
+   Useful options: `row_dates: [published, deadline]` (dates printed in the same table row), `max_age_days`
+   (skip old posts with no deadline) and `url_date: true` (the posting date is in the link). See `whyshut/scrapers/generic.py`.
+3. If the page is a JavaScript app, open it in a browser's developer tools (Network tab). There is usually a public
+   JSON endpoint behind it; read that (see `whyshut/scrapers/portals.py`).
+4. Otherwise, write a small scraper in `whyshut/scrapers/` and register it in `whyshut/scrapers/__init__.py`.
+5. Run `python -m whyshut --only <id> --dry-run` and check the output by eye.
+
+Never try to get around a site that blocks scripts (403 or a bot check). Add its openings by hand instead.
+
+## Adding an opening by hand
+
+Edit [`sources/manual.yaml`](sources/manual.yaml) on GitHub and open a pull request. The instructions are at the top of the file.
+The "Check changes" workflow validates it, and another member reviews it before merging. Anyone can also suggest an opening
+through **Issues → New issue → Suggest an opening**.
+
+## When a scraper breaks
+
+The scheduled job opens a GitHub issue labelled `scraper-broken` (GitHub emails the repo's watchers), and closes it once the source works again.
+Listings from a broken source are kept as they are in the meantime, never closed.
 
 ## Repo layout
 

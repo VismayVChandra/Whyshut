@@ -14,6 +14,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from whyshut import manual  # noqa: E402
 from whyshut.scrapers import SCRAPERS  # noqa: E402
 
 REQUIRED = {"id", "org", "org_type", "kind", "url", "format", "cadence", "priority", "access", "last_checked"}
@@ -61,8 +62,17 @@ def check_schema() -> list[str]:
     return [f"example-listing: {'/'.join(map(str, e.path)) or '<root>'}: {e.message}" for e in v.iter_errors(example)]
 
 
+def check_manual() -> list[str]:
+    path = ROOT / "sources" / "manual.yaml"
+    errors = []
+    for i, e in enumerate(manual.entries(path)):
+        errors += [f"manual.yaml: {m}" for m in manual.check_entry(e, i)]
+    print(f"manual entries: {len(manual.entries(path))}")
+    return errors
+
+
 def main() -> int:
-    errors = check_sources() + check_schema()
+    errors = check_sources() + check_schema() + check_manual()
     for e in errors:
         print("ERROR", e)
     print("OK" if not errors else f"{len(errors)} error(s)")
