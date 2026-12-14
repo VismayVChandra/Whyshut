@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitd-jobs-e1ffc605e3e1@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Project position: Center of Excellence: Raman Technology 
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-2e218e36f84b@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Project position: Developing Digital Public Infrastructur
@@ -64,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-918d5322e87b@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Project position: MI Project for operating DDF budget at 
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-36aca838fa50@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Project position: Maintenance of the Network facilities a
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-1eda85a37c76@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Project position: Namah - A platform for translation of M
@@ -144,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-18c2cdad81b7@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Project position: Predicting Microbial Response to Geneti
@@ -171,7 +171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-8ce8e2a74f3e@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Project position: Record of staff hired by IRD to work un
@@ -197,7 +197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-670d0a171d4a@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Development of an Indigenous Low-Cost D
@@ -224,7 +224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e20f2db5c406@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Dual-responive non-invasivehigh-through
@@ -251,7 +251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3f48e7e99520@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
@@ -278,7 +278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d6be203f8516@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Centre for Academic Communication
@@ -303,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-34f42d67d324@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -329,7 +329,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-74135329e4cb@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
@@ -355,7 +355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-7869d0675858@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
@@ -382,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3b266b634653@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: National Facility for High Temperature 
@@ -409,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-56cc59e4c176@whyshut
-DTSTAMP:20261214T052517Z
+DTSTAMP:20261214T160642Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Building new science to monitor and pre
@@ -432,6 +432,60 @@ ACTION:DISPLAY
 TRIGGER:-PT15H
 DESCRIPTION:Last day: Project position: Building new science to monitor and
   predict Environment Antimi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-e0c690fd291a@whyshut
+DTSTAMP:20261214T160642Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Deadline: Project position: Synthesis of C-103 alloy powders and it
+ s laser powder bed fusion manufacturing for high temperature ap
+DESCRIPTION:IIT Delhi · Department of material Science & Engineering\nOffi
+ cial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_po
+ sition_1797227668653_4bfumuo-a405176a.pdf\nAlways check the official notic
+ e before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7227668653_4bfumuo-a405176a.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Synthesis of C-103 alloy powders
+  and its laser powder bed fusi
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Synthesis of C-103 alloy powders an
+ d its laser powder bed fusi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-b90382c137b9@whyshut
+DTSTAMP:20261214T160642Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
+ components from textile wastes
+DESCRIPTION:IIT Delhi · Dept. of Textile & Fibre Engineering\nOfficial not
+ ice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1
+ 797228182296_vrjpu3x-dab97941.pdf\nAlways check the official notice before
+  applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7228182296_vrjpu3x-dab97941.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Development of flexible supercap
+ acitor components from textile
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Development of flexible supercapaci
+ tor components from textile
 END:VALARM
 END:VEVENT
 END:VCALENDAR
