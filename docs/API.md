@@ -1,6 +1,6 @@
 # Whyshut open data API (v1)
 
-Free, read-only JSON, updated twice a day (06:30 and 18:30 IST). No key, no sign-up, and CORS is enabled
+Free, read-only JSON, updated twice a day (around 06:47 and 18:47 IST). No key, no sign-up, and CORS is enabled
 (GitHub Pages sends `Access-Control-Allow-Origin: *`), so you can call it from any website or app.
 
 Base URL: `https://vismayvchandra.github.io/Whyshut/api/v1/`

@@ -2,8 +2,9 @@ name: Scrape and publish
 
 on:
   schedule:
-    # 06:30 and 18:30 IST (01:00 and 13:00 UTC)
-    - cron: "0 1,13 * * *"
+    # 06:47 and 18:47 IST (01:17 and 13:17 UTC). Off the hour on purpose:
+    # GitHub delays or drops scheduled runs at :00, when its servers are busiest.
+    - cron: "17 1,13 * * *"
   workflow_dispatch: {}
   # Pushes publish straight away, so nobody has to run this by hand:
   # - scrapers or the source list changed  -> full scrape (new sources show up within minutes)
