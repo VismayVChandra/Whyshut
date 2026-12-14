@@ -25,6 +25,7 @@ ENUMS = {
     "cadence": {"seasonal", "monthly", "weekly", "rolling"},
     "access": {"ok", "blocked_403", "timeout"},
     "priority": {1, 2, 3},
+    "runs_on": {"india"},
 }
 
 

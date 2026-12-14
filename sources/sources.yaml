@@ -101,7 +101,9 @@ sources:
       The site redirects to a Hindi IDN domain; use the /drdo/en/ path explicitly.
       Each post is a detail page, usually with a PDF advertisement attached.
       Many posts are for retired officials; the scraper filters those out.
+      Refuses connections from GitHub's servers (abroad), so it runs on the India runner.
     scraper: drdo_cards
+    runs_on: india
     scraper_options:
       pages: 2
 

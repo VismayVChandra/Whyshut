@@ -3,6 +3,7 @@
     python -m whyshut                 # all sources up to priority 1
     python -m whyshut --priority 2    # include priority-2 sources
     python -m whyshut --only jncasr-announcements
+    python -m whyshut --only manual --with-remote   # quick publish: hand-added + India-runner results
 """
 from __future__ import annotations
 
@@ -17,7 +18,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-from . import api, feeds, manual, store, tips
+from . import api, feeds, manual, remote, store, tips
 from . import health as health_mod
 from .pdf import PdfReader
 from .http import Fetcher
@@ -39,6 +40,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--priority", type=int, default=1)
     ap.add_argument("--only", action="append", help="source id (repeatable)")
+    ap.add_argument("--with-remote", action="store_true", help="also read results of runs_on sources")
     ap.add_argument("--dry-run", action="store_true", help="print results, don't write files")
     args = ap.parse_args()
 
@@ -47,7 +49,7 @@ def main() -> int:
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
 
     if args.only:
-        chosen = [s for s in sources if s["id"] in args.only]
+        chosen = [s for s in sources if s["id"] in args.only or (args.with_remote and s.get("runs_on"))]
     else:
         chosen = [s for s in sources if s.get("scraper") and s["priority"] <= args.priority]
 
@@ -65,8 +67,14 @@ def main() -> int:
         try:
             if name not in SCRAPERS:
                 raise RuntimeError(f"no scraper named {name!r}")
-            items = SCRAPERS[name](src, fetch)
-            from_pdf = pdfs.enrich(items, fetch)
+            if src.get("runs_on"):
+                # scraped by a machine in India (the site blocks GitHub); see whyshut/remote.py
+                items = remote.read(src, now)
+                entry["runs_on"] = src["runs_on"]
+                from_pdf = 0
+            else:
+                items = SCRAPERS[name](src, fetch)
+                from_pdf = pdfs.enrich(items, fetch)
             if from_pdf:
                 entry["deadlines_from_pdf"] = from_pdf
             # A post whose deadline has already passed isn't worth listing at all.

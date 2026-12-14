@@ -9,9 +9,10 @@ on:
   # Pushes publish straight away, so nobody has to run this by hand:
   # - scrapers or the source list changed  -> full scrape (new sources show up within minutes)
   # - only the site, tips or manual entries -> quick publish, no scraping
+  # - new results from the India runner (state/remote/) -> quick publish that includes them
   push:
     branches: [main]
-    paths: ["site/**", "community/**", "sources/**", "whyshut/**", "requirements.txt", ".github/workflows/scrape.yml"]
+    paths: ["site/**", "community/**", "sources/**", "whyshut/**", "requirements.txt", ".github/workflows/scrape.yml", "state/remote/**"]
 
 permissions:
   contents: write
@@ -64,9 +65,9 @@ jobs:
         if: steps.mode.outputs.full == 'true'
         run: python -m whyshut
 
-      - name: Publish manual entries and tips only (no scraping)
+      - name: Publish manual entries, tips and India-runner results only (no scraping)
         if: steps.mode.outputs.full != 'true'
-        run: python -m whyshut --only manual
+        run: python -m whyshut --only manual --with-remote
 
       - name: Commit updated data
         run: |

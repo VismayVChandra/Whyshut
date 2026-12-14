@@ -24,6 +24,8 @@ sources/sources.yaml ──► python -m whyshut ──► site/data/listings.js
 GitHub Actions runs the scrapers at about 06:47 and 18:47 IST (GitHub can start scheduled runs late), commits the updated data, and publishes `site/` to GitHub Pages.
 It also runs on every push to `main`: a **full scrape** if scrapers or `sources/sources.yaml` changed (new sources go live
 within minutes), otherwise a **quick publish** (site, tips, manual entries) without scraping. You never need to run it by hand.
+DRDO blocks connections from abroad, so it is scraped by a small machine in India that pushes its results
+(`python -m whyshut.remote --push`, setup in [docs/INDIA_RUNNER.md](docs/INDIA_RUNNER.md)).
 
 ## Run it locally
 
