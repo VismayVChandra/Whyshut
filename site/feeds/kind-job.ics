@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: Jobs
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:drdo-vacancies-99724e786bcc@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: CHESS\, Hyderabad invite applications for engagement of D
+ iploma and Graduate Engineers
+DESCRIPTION:DRDO · CHESS\, Hyderabad\nOfficial notice: https://www.drdo.go
+ v.in/drdo/en/offerings/vacancies/chess-hyderabad-invite-applications-engag
+ ement-diploma-and-graduate-engineers\nAlways check the official notice bef
+ ore applying.
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/chess-hyderabad-inv
+ ite-applications-engagement-diploma-and-graduate-engineers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: CHESS\, Hyderabad invite applications for engageme
+ nt of Diploma and Graduate Engi
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: CHESS\, Hyderabad invite applications for engagement 
+ of Diploma and Graduate Engi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iisc-project-staff-1cab8a7a107b@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Officer and Executive positions
+DESCRIPTION:IISc Bangalore · ODAA\nOfficial notice: https://www.iisc.ac.in
+ /wp-content/uploads/2026/12/ODAA-IISc-Job-Advertisement_Officer_Executive.
+ pdf\nApply: https://odaa.iisc.ac.in/jobs-at-odaa/\nAlways check the offici
+ al notice before applying.
+URL:https://www.iisc.ac.in/wp-content/uploads/2026/12/ODAA-IISc-Job-Adverti
+ sement_Officer_Executive.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Officer and Executive positions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Officer and Executive positions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drdo-vacancies-306b5b04f234@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: CEPTAM-11 Advertisement for the post of STA-B and Technic
+ ian-A
+DESCRIPTION:DRDO\nOfficial notice: https://www.drdo.gov.in/drdo/en/offering
+ s/vacancies/ceptam-11-advertisement-post-sta-b-and-technician\nAlways chec
+ k the official notice before applying.
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/ceptam-11-advertise
+ ment-post-sta-b-and-technician
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: CEPTAM-11 Advertisement for the post of STA-B and 
+ Technician-A
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: CEPTAM-11 Advertisement for the post of STA-B and Tec
+ hnician-A
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: Project roles
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:iisc-project-staff-26bf2bed142e@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Research Associate-I
+DESCRIPTION:IISc Bangalore · EE\nOfficial notice: https://www.iisc.ac.in/w
+ p-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf\nAlways check the official not
+ ice before applying.
+URL:https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Research Associate-I
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Research Associate-I
+END:VALARM
+END:VEVENT
+END:VCALENDAR

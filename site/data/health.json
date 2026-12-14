@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T08:46:14+05:30",
+ "checked_at": "2026-12-14T09:35:14+05:30",
  "sources": [
   {
    "source_id": "isro-internship-scheme",
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source_id": "isro-careers",
@@ -17,7 +17,7 @@
    "status": "ok",
    "items": 2,
    "invalid": 0,
-   "seconds": 1.0
+   "seconds": 0.9
   },
   {
    "source_id": "drdo-vacancies",
@@ -26,7 +26,7 @@
    "status": "ok",
    "items": 13,
    "invalid": 0,
-   "seconds": 4.1
+   "seconds": 4.7
   },
   {
    "source_id": "iitk-surge",
@@ -44,7 +44,7 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 1.5
+   "seconds": 1.7
   },
   {
    "source_id": "iisc-project-staff",
@@ -62,7 +62,7 @@
    "status": "ok",
    "items": 3,
    "invalid": 0,
-   "seconds": 3.6
+   "seconds": 3.4
   }
  ]
 }

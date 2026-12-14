@@ -46,7 +46,7 @@ select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); b
 
 .count { color: var(--muted); font-size: 0.9rem; margin: 14px 0 8px; }
 .list { list-style: none; padding: 0; margin: 0 0 40px; display: grid; gap: 10px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; display: grid; gap: 6px; }
+.card { min-width: 0; overflow-wrap: anywhere; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; display: grid; gap: 6px; }
 .card.is-closed { opacity: 0.6; }
 .card .org { font-size: 0.82rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
 .card h2 { font-size: 1.04rem; margin: 0; font-weight: 650; }
@@ -61,6 +61,47 @@ select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); b
 .deadline strong { font-weight: 650; }
 .links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem; }
 .empty { color: var(--muted); text-align: center; padding: 30px 0; }
+
+.brandrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.hl { color: var(--accent); }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer; text-decoration: none; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.ghost { background: transparent; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
+.btn:focus-visible, .star:focus-visible, .link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.link { background: none; border: 0; color: var(--accent); font: inherit; font-size: 0.9rem; cursor: pointer; padding: 0; text-decoration: underline; }
+
+.week { background: var(--warn-soft); border-radius: var(--radius); padding: 12px 16px; margin: 4px 0 14px; }
+.week h2 { font-size: 0.85rem; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--warn); }
+.week ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.week a { display: grid; grid-template-columns: 7.5em 1fr auto; gap: 10px; color: var(--ink); text-decoration: none; font-size: 0.92rem; padding: 3px 0; }
+.week a:hover .t { text-decoration: underline; }
+.week .when { font-weight: 700; color: var(--warn); }
+.week .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.week .o { color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 560px) { .week a { grid-template-columns: 6em 1fr; } .week .o { display: none; } }
+
+.countrow { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.cardtop { display: flex; justify-content: space-between; align-items: start; gap: 8px; }
+.card h3 { font-size: 1.04rem; margin: 0; font-weight: 650; }
+.star { background: none; border: 0; font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--muted); padding: 2px 4px; border-radius: 6px; }
+.star[aria-pressed="true"] { color: var(--accent); }
+.card.flash { outline: 2px solid var(--accent); transition: outline-color 1s; }
+
+dialog { border: 1px solid var(--line); border-radius: 16px; padding: 0; max-width: 520px; width: calc(100% - 32px); background: var(--card); color: var(--ink); }
+dialog::backdrop { background: rgb(0 0 0 / 0.45); }
+.dlg { padding: 20px 22px; display: grid; gap: 12px; }
+.dlg-head { display: flex; justify-content: space-between; align-items: start; gap: 10px; }
+.dlg h2 { margin: 0; font-size: 1.2rem; }
+.dlg p { margin: 0; }
+.x { background: none; border: 0; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--muted); }
+.field { display: grid; gap: 6px; font-weight: 600; font-size: 0.92rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.warn { background: var(--warn-soft); color: var(--warn); padding: 8px 12px; border-radius: 8px; font-size: 0.9rem; }
+.howto { font-size: 0.9rem; color: var(--muted); }
+.howto summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+.howto ol { padding-left: 20px; margin: 8px 0; }
 
 .foot { color: var(--muted); font-size: 0.85rem; padding-bottom: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
 .foot ul { padding-left: 18px; }

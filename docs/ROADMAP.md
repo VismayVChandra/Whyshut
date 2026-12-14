@@ -37,9 +37,28 @@ deadlines first · light-touch scraping · student-built, free core feed.
 First run: 23 listings, 21 still live, 7/7 sources OK.
 **Done when:** friends use it instead of checking the sites themselves.
 
-### Wave 2: Never miss a deadline (about 2 weeks)
-A Telegram channel and bot, a weekly email digest, personal filters, and reminders 7 days and 1 day before a deadline.
-**Done when:** people subscribe and stay subscribed.
+### Wave 2: Never miss a deadline 🚧 (started 2026-12-14)
+Decision: start with the web app and calendar. They cost nothing, need no sign-up and collect no personal data.
+Other platforms come later (see the comparison below).
+- [x] Calendar subscription: `site/feeds/*.ics` for all deadlines, each type and each organisation.
+  Works with Google, Apple and Outlook, refreshes by itself, and has reminders 3 days before and on the last day (Apple/Outlook)
+- [x] "Get deadline reminders" panel: Google Calendar link, Apple/Outlook link, copy the link, a one-time download, and a how-to for Google notifications
+- [x] "Closing in the next 7 days" strip
+- [x] "New since your last visit" (stored in the browser only)
+- [x] Save openings with ☆, a Saved view, and the saved deadlines as a one-time .ics download
+- [x] Filters remembered between visits
+- [ ] Put the site online (calendar subscriptions only work on a public URL)
+- [ ] Later: Telegram channel (draft on the `telegram-alerts` branch), weekly email digest, WhatsApp digest forwarded by hand to club groups
+
+**Done when:** people subscribe to the calendar and come back.
+
+#### Alert channels compared (decided 2026-12-14)
+| Channel | Cost | Reaches people unprompted | Notes |
+|---|---|---|---|
+| Web app + calendar | Free | Yes, through calendar reminders | Chosen for now. Google refreshes every 12–24h; users switch on notifications once |
+| Telegram | Free | Yes, instantly | Next. Not every student uses it |
+| Email | Free tier | Yes, but often ignored | Good for a weekly digest; needs a sending service and a subscriber list |
+| WhatsApp | Paid (Business API) | Yes, highly visible | Needs Meta approval; use digests forwarded by hand for now |
 
 ### Wave 3: Smarter and wider (3–4 weeks)
 Text extraction from PDFs (with OCR where needed), AI extraction into the schema, 50+ sources, alerts when a scraper breaks, and an admin review queue.

@@ -10,23 +10,35 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <h1 class="brand">Whyshut<span>!?</span></h1>
+      <div class="brandrow">
+        <h1 class="brand">Whyshut<span>!?</span></h1>
+        <button class="btn primary" id="openCal" type="button">🔔 Get deadline reminders</button>
+      </div>
       <p class="tag">Internships, fellowships and project roles from institute websites, the ones that never reach the job platforms.</p>
       <p class="meta" id="meta">Loading…</p>
     </div>
   </header>
 
   <main class="wrap">
+    <section class="week" id="week" hidden aria-labelledby="weekTitle">
+      <h2 id="weekTitle">Closing in the next 7 days</h2>
+      <ul id="weekList"></ul>
+    </section>
+
     <section class="controls" aria-label="Filters">
       <input id="q" type="search" placeholder="Search: JRF, Bengaluru, summer, DRDO…" aria-label="Search listings">
       <div class="chips" id="kinds" role="group" aria-label="Type"></div>
       <div class="row">
         <select id="org" aria-label="Organisation"><option value="">All organisations</option></select>
+        <button class="chip" id="savedOnly" type="button" aria-pressed="false">★ Saved <span id="savedCount">0</span></button>
         <label class="toggle"><input type="checkbox" id="showClosed"> Show closed</label>
       </div>
     </section>
 
-    <p class="count" id="count" aria-live="polite"></p>
+    <div class="countrow">
+      <p class="count" id="count" aria-live="polite"></p>
+      <button class="link" id="savedIcs" type="button" hidden>Add my saved deadlines to calendar (.ics)</button>
+    </div>
     <ol class="list" id="list"></ol>
     <p class="empty" id="empty" hidden>Nothing matches. Try clearing a filter.</p>
   </main>
@@ -36,8 +48,44 @@
       <summary>Sources we watch</summary>
       <ul id="health"></ul>
     </details>
-    <p>Always check the official notice before applying. Whyshut only links to it and may miss details.</p>
+    <p>Always check the official notice before applying. Whyshut only links to it and may miss details.
+      Saved openings and your last visit are stored only in this browser.</p>
   </footer>
+
+  <dialog id="cal" aria-labelledby="calTitle">
+    <form method="dialog" class="dlg">
+      <div class="dlg-head">
+        <h2 id="calTitle">Deadline reminders in your calendar</h2>
+        <button class="x" value="close" aria-label="Close">×</button>
+      </div>
+      <p>Subscribe once and every deadline appears in your calendar. New ones are added automatically. It's free, and needs no sign-up.</p>
+
+      <label class="field">Which deadlines?
+        <select id="feedPick"></select>
+      </label>
+
+      <p class="warn" id="localWarn" hidden>You're viewing a local copy. Subscribing works once the site is online.
+        For now you can download the file below.</p>
+
+      <div class="actions">
+        <a class="btn primary" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a>
+        <a class="btn" id="webcal">Apple / Outlook</a>
+        <button class="btn" id="copyFeed" type="button">Copy link</button>
+        <a class="btn ghost" id="dlFeed" download>Download once (.ics)</a>
+      </div>
+
+      <details class="howto">
+        <summary>Get notified on your phone (Google Calendar)</summary>
+        <ol>
+          <li>Google ignores reminders inside subscribed calendars, so turn them on once:</li>
+          <li>Open <b>Google Calendar → Settings</b>, then under <b>Settings for other calendars</b>, pick <b>Whyshut</b>.</li>
+          <li>Under <b>All-day event notifications</b>, add one, such as <i>1 day before at 9:00</i>.</li>
+          <li>Google refreshes subscribed calendars every 12–24 hours, so a brand-new opening can take a day to show up.</li>
+        </ol>
+        <p>Apple Calendar and Outlook show reminders 3 days before and on the last day without extra setup.</p>
+      </details>
+    </form>
+  </dialog>
 
   <script src="app.js"></script>
 </body>

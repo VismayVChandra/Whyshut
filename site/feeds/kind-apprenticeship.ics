@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: Apprenticeships
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:drdo-vacancies-b7ce131cbef9@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: LRDE\, Bengaluru invites applications for engaging Appren
+ tice Trainees for the FY 2026-27
+DESCRIPTION:DRDO · LRDE\, Bengaluru\nOfficial notice: https://www.drdo.gov
+ .in/drdo/en/offerings/vacancies/lrde-bengaluru-invites-applications-engagi
+ ng-apprentice-trainees-fy-2026-27\nAlways check the official notice before
+  applying.
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/lrde-bengaluru-invi
+ tes-applications-engaging-apprentice-trainees-fy-2026-27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: LRDE\, Bengaluru invites applications for engaging
+  Apprentice Trainees for the FY
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: LRDE\, Bengaluru invites applications for engaging Ap
+ prentice Trainees for the FY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drdo-vacancies-025b01783be6@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: NSTL\, VISAKHAPATNAM invites application for Apprenticesh
+ ip Training to Graduate/Diploma/ITI candidates
+DESCRIPTION:DRDO · NSTL\, VISAKHAPATNAM\nOfficial notice: https://www.drdo
+ .gov.in/drdo/en/offerings/vacancies/nstl-visakhapatnam-invites-application
+ -apprenticeship-training\nAlways check the official notice before applying
+ .
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/nstl-visakhapatnam-
+ invites-application-apprenticeship-training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: NSTL\, VISAKHAPATNAM invites application for Appre
+ nticeship Training to Graduate/
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: NSTL\, VISAKHAPATNAM invites application for Apprenti
+ ceship Training to Graduate/
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drdo-vacancies-bc91fb6f86c7@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: ARDE\, Pune invites online applications from eligible Gra
+ duate\, Diploma holders for undergoing Apprenticeship training un
+DESCRIPTION:DRDO · ARDE\, Pune\nOfficial notice: https://www.drdo.gov.in/d
+ rdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-
+ graduate-diploma-holders\nAlways check the official notice before applying
+ .
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-o
+ nline-applications-eligible-graduate-diploma-holders
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: ARDE\, Pune invites online applications from eligi
+ ble Graduate\, Diploma holders f
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: ARDE\, Pune invites online applications from eligible
+  Graduate\, Diploma holders f
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drdo-vacancies-85c3cf9a941e@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: ARDE\, Pune invites online applications from eligible ITI
+  holders for undergoing Apprenticeship training under the Appren
+DESCRIPTION:DRDO · ARDE\, Pune\nOfficial notice: https://www.drdo.gov.in/d
+ rdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-
+ iti-holders-undergoing\nAlways check the official notice before applying.
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-o
+ nline-applications-eligible-iti-holders-undergoing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: ARDE\, Pune invites online applications from eligi
+ ble ITI holders for undergoing 
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: ARDE\, Pune invites online applications from eligible
+  ITI holders for undergoing 
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -17,7 +17,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-from . import store
+from . import feeds, store
 from .http import Fetcher
 from .model import to_listing
 from .scrapers import SCRAPERS
@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 IST = timezone(timedelta(hours=5, minutes=30))
 LISTINGS = ROOT / "site" / "data" / "listings.json"
 HEALTH = ROOT / "site" / "data" / "health.json"
+FEEDS = ROOT / "site" / "feeds"
 
 
 def main() -> int:
@@ -88,6 +89,7 @@ def main() -> int:
 
     merged = store.merge(store.load(LISTINGS), fresh, ok, now)
     store.save(LISTINGS, merged, now)
+    feeds.build(merged, FEEDS, now)
     HEALTH.write_text(json.dumps({"checked_at": now.isoformat(), "sources": health}, indent=1) + "\n", encoding="utf-8")
     open_n = sum(1 for x in merged if x["status"] != "closed")
     print(f"\nSaved {len(merged)} listings ({open_n} not closed). {len(ok)}/{len(chosen)} sources OK.")

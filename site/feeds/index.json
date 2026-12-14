@@ -1,0 +1,67 @@
+[
+ {
+  "slug": "all",
+  "title": "All deadlines",
+  "deadlines": 15
+ },
+ {
+  "slug": "kind-apprenticeship",
+  "title": "Apprenticeships",
+  "kind": "apprenticeship",
+  "deadlines": 4
+ },
+ {
+  "slug": "kind-fellowship",
+  "title": "Fellowships / JRF",
+  "kind": "fellowship",
+  "deadlines": 5
+ },
+ {
+  "slug": "kind-internship",
+  "title": "Internships",
+  "kind": "internship",
+  "deadlines": 2
+ },
+ {
+  "slug": "kind-job",
+  "title": "Jobs",
+  "kind": "job",
+  "deadlines": 3
+ },
+ {
+  "slug": "kind-project_position",
+  "title": "Project roles",
+  "kind": "project_position",
+  "deadlines": 1
+ },
+ {
+  "slug": "org-drdo",
+  "title": "DRDO",
+  "org": "DRDO",
+  "deadlines": 13
+ },
+ {
+  "slug": "org-iisc-bangalore",
+  "title": "IISc Bangalore",
+  "org": "IISc Bangalore",
+  "deadlines": 2
+ },
+ {
+  "slug": "org-iit-kanpur",
+  "title": "IIT Kanpur",
+  "org": "IIT Kanpur",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-isro-department-of-space",
+  "title": "ISRO / Department of Space",
+  "org": "ISRO / Department of Space",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-jncasr",
+  "title": "JNCASR",
+  "org": "JNCASR",
+  "deadlines": 0
+ }
+]

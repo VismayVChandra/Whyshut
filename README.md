@@ -5,13 +5,18 @@
 Many of the best opportunities for students are posted only on institute websites, often as a notice
 or a PDF. Whyshut watches those pages, turns the notices into clean listings, and alerts you before the deadline.
 
-> Status: **Wave 1 (first feed)**. See [docs/ROADMAP.md](docs/ROADMAP.md).
+> Status: **Wave 2 (never miss a deadline)**. See [docs/ROADMAP.md](docs/ROADMAP.md).
+
+**Deadline reminders, free:** the site offers calendar feeds (`site/feeds/*.ics`). Students subscribe once in
+Google, Apple or Outlook calendar and every deadline shows up with reminders. Saved openings, "new since your last
+visit" and filters are stored in the student's own browser. Whyshut collects no personal data.
 
 ## How it works
 
 ```
 sources/sources.yaml ──► python -m whyshut ──► site/data/listings.json ──► site/ (static page)
-   what to watch          scrapers + merge         the feed data             search + filters
+   what to watch          scrapers + merge    └► site/feeds/*.ics          search, filters, saved
+                                                  calendar feeds           reminders panel
 ```
 
 GitHub Actions runs the scrapers at 06:30 and 18:30 IST, commits the updated data, and publishes `site/` to GitHub Pages.

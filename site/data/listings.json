@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:46:14+05:30",
+ "generated_at": "2026-12-14T09:35:14+05:30",
  "count": 23,
  "listings": [
   {
@@ -23,7 +23,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -52,7 +52,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -81,7 +81,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -110,7 +110,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -144,7 +144,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -173,7 +173,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -202,7 +202,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -231,7 +231,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -265,7 +265,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -294,7 +294,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -323,7 +323,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -352,7 +352,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -381,7 +381,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -410,7 +410,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -439,7 +439,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -467,7 +467,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -497,7 +497,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -525,7 +525,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -559,7 +559,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -588,7 +588,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -617,7 +617,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -651,7 +651,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",
@@ -684,7 +684,7 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T08:46:14+05:30",
+   "last_seen": "2026-12-14T09:35:14+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",

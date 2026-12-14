@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: Internships
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:drdo-vacancies-018caa3887fd@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: SAG\, Delhi invites UG & PG Engineering/Science Students 
+ for 6 Month Paid Internship
+DESCRIPTION:DRDO · SAG\, Delhi\nOfficial notice: https://www.drdo.gov.in/d
+ rdo/en/offerings/vacancies/sag-delhi-invites-ug-pg-engineeringscience-stud
+ ents-6-month-paid-internship\nAlways check the official notice before appl
+ ying.
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/sag-delhi-invites-u
+ g-pg-engineeringscience-students-6-month-paid-internship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: SAG\, Delhi invites UG & PG Engineering/Science St
+ udents for 6 Month Paid Interns
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: SAG\, Delhi invites UG & PG Engineering/Science Stude
+ nts for 6 Month Paid Interns
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drdo-vacancies-72665bae278d@whyshut
+DTSTAMP:20261214T040514Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: INMAS\, Delhi invites application for Paid Internship for
+  pursuing Engg/Science UG/PG Students
+DESCRIPTION:DRDO · INMAS\, Delhi\nOfficial notice: https://www.drdo.gov.in
+ /drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internsh
+ ip-pursuing-enggscience-ugpg\nAlways check the official notice before appl
+ ying.
+URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites
+ -application-paid-internship-pursuing-enggscience-ugpg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: INMAS\, Delhi invites application for Paid Interns
+ hip for pursuing Engg/Science U
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: INMAS\, Delhi invites application for Paid Internship
+  for pursuing Engg/Science U
+END:VALARM
+END:VEVENT
+END:VCALENDAR
