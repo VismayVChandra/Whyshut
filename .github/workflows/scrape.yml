@@ -5,11 +5,12 @@ on:
     # 06:30 and 18:30 IST (01:00 and 13:00 UTC)
     - cron: "0 1,13 * * *"
   workflow_dispatch: {}
-  # A merged change to the site, a hand-added opening or a tip goes live within minutes,
-  # without waiting for the next scrape.
+  # Pushes publish straight away, so nobody has to run this by hand:
+  # - scrapers or the source list changed  -> full scrape (new sources show up within minutes)
+  # - only the site, tips or manual entries -> quick publish, no scraping
   push:
     branches: [main]
-    paths: ["site/**", "community/**", "sources/manual.yaml"]
+    paths: ["site/**", "community/**", "sources/**", "whyshut/**", "requirements.txt", ".github/workflows/scrape.yml"]
 
 permissions:
   contents: write
@@ -27,6 +28,23 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # needed to see which files a push changed
+
+      - name: Decide between a full scrape and a quick publish
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" != "push" ]; then
+            echo "full=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # If the previous commit can't be compared (e.g. a new branch), be safe and scrape.
+          changed=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null || echo "whyshut/")
+          echo "Changed files:"; echo "$changed"
+          if echo "$changed" | grep -qE '^(whyshut/|sources/sources\.yaml|requirements\.txt|\.github/workflows/scrape\.yml)'; then
+            echo "full=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "full=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -42,11 +60,11 @@ jobs:
         run: python -m pytest -q tests
 
       - name: Run scrapers
-        if: github.event_name != 'push'
+        if: steps.mode.outputs.full == 'true'
         run: python -m whyshut
 
       - name: Publish manual entries and tips only (no scraping)
-        if: github.event_name == 'push'
+        if: steps.mode.outputs.full != 'true'
         run: python -m whyshut --only manual
 
       - name: Commit updated data
@@ -61,7 +79,7 @@ jobs:
           fi
 
       - name: Open or close "scraper broken" issues
-        if: github.event_name != 'push'
+        if: steps.mode.outputs.full == 'true'
         uses: actions/github-script@v7
         with:
           script: |
