@@ -458,4 +458,40 @@ function downloadMyIcs() {
   URL.revokeObjectURL(a.href);
 }
 
+// --- installable app (PWA) ----------------------------------------------------
+function setupApp() {
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+  // Android / desktop Chrome & Edge: show our own Install button.
+  let deferred = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferred = e;
+    $("installBtn").hidden = false;
+  });
+  $("installBtn").addEventListener("click", async () => {
+    if (!deferred) return;
+    deferred.prompt();
+    await deferred.userChoice;
+    deferred = null;
+    $("installBtn").hidden = true;
+  });
+  window.addEventListener("appinstalled", () => ($("installBtn").hidden = true));
+  // iPhone/iPad Safari has no install prompt: show a one-time hint instead.
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  if (ios && !standalone && !localStorage.getItem("whyshut:iosHint")) $("iosHint").hidden = false;
+  $("iosHintClose").addEventListener("click", () => {
+    localStorage.setItem("whyshut:iosHint", "1");
+    $("iosHint").hidden = true;
+  });
+  // Offline notice
+  const net = () => ($("offline").hidden = navigator.onLine);
+  window.addEventListener("online", net);
+  window.addEventListener("offline", net);
+  net();
+}
+
+setupApp();
 load();

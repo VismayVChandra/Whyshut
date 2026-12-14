@@ -63,6 +63,9 @@ select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); b
 .links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem; }
 .empty { color: var(--muted); text-align: center; padding: 30px 0; }
 
+.toprow { display: flex; gap: 8px; flex-wrap: wrap; }
+.offline, .iosHint { margin: 8px 0 0; padding: 8px 12px; border-radius: 8px; font-size: 0.9rem; background: var(--warn-soft); color: var(--warn); }
+.iosHint .link { margin-left: 8px; }
 .brandrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .hl { color: var(--accent); }
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 10px; border: 1px solid var(--line);

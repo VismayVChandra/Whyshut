@@ -6,16 +6,26 @@
   <title>Whyshut: openings the job sites miss</title>
   <meta name="description" content="Internships, fellowships and project roles from IITs, ISRO, DRDO, IISc and more, in one feed with deadlines.">
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#c2410c">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
       <div class="brandrow">
         <h1 class="brand">Whyshut<span>!?</span></h1>
-        <button class="btn primary" id="openCal" type="button">🔔 Get deadline reminders</button>
+        <div class="toprow">
+          <button class="btn" id="installBtn" type="button" hidden>📲 Install app</button>
+          <button class="btn primary" id="openCal" type="button">🔔 Get deadline reminders</button>
+        </div>
       </div>
       <p class="tag">Internships, fellowships and project roles from institute websites, the ones that never reach the job platforms.</p>
       <p class="meta" id="meta">Loading…</p>
+      <p class="offline" id="offline" hidden>You're offline: showing the openings saved on this device.</p>
+      <p class="iosHint" id="iosHint" hidden>📲 To install on iPhone: tap <b>Share</b>, then <b>Add to Home Screen</b>.
+        <button class="link" id="iosHintClose" type="button">Got it</button></p>
     </div>
   </header>
 

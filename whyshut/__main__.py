@@ -17,7 +17,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-from . import feeds, manual, store, tips
+from . import api, feeds, manual, store, tips
 from . import health as health_mod
 from .pdf import PdfReader
 from .http import Fetcher
@@ -30,6 +30,7 @@ LISTINGS = ROOT / "site" / "data" / "listings.json"
 HEALTH = ROOT / "site" / "data" / "health.json"
 FEEDS = ROOT / "site" / "feeds"
 PROBLEMS = ROOT / "state" / "problems.json"
+API = ROOT / "site" / "api" / "v1"
 PDF_CACHE = ROOT / "state" / "pdf_cache.json"
 MANUAL = ROOT / "sources" / "manual.yaml"
 
@@ -128,7 +129,8 @@ def main() -> int:
     PROBLEMS.write_text(json.dumps(problems, indent=1) + "\n", encoding="utf-8")
     for p in problems:
         print(f"PROBLEM {p['source_id']}: {p['detail']}")
-    open_n = sum(1 for x in merged if x["status"] != "closed")
+    api.build(merged, sources, health, API, now)
+    open_n =sum(1 for x in merged if x["status"] != "closed")
     print(f"\nSaved {len(merged)} listings ({open_n} not closed). {len(ok - {'manual'})}/{len(chosen)} sources OK.")
     return 0 if ok or not chosen else 1
 

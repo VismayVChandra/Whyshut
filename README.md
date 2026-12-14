@@ -6,7 +6,8 @@ Many of the best opportunities for students are posted only on institute website
 or a PDF. Whyshut watches those pages, turns the notices into clean listings, and alerts you before the deadline.
 
 > Live at **https://vismayvchandra.github.io/Whyshut/** · Status: **Wave 4 (community)**. See [docs/ROADMAP.md](docs/ROADMAP.md).
-> Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
+> Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md). Building something? Use the free [open data API](docs/API.md)
+> or embed the widget on your college site. Install it on your phone with **📲 Install app** on the site.
 
 **Deadline reminders, free:** the site offers calendar feeds (`site/feeds/*.ics`). Students subscribe once in
 Google, Apple or Outlook calendar and every deadline shows up with reminders. Saved openings, "new since your last

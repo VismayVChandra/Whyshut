@@ -93,5 +93,12 @@ Everything is still free, with no accounts and no server: personal data stays in
 - [ ] Recruit the first ambassadors and collect the first real tips (people, not code)
 - [ ] Later: a bot that turns a "Suggest an opening" issue into a ready-to-review pull request
 
-### Wave 5: Jobs and growth (later)
-Off-platform jobs, an app for mobile, a public API for placement cells, and a sustainable model.
+### Wave 5: Jobs and growth 🚧 (started 2026-12-14)
+- [x] **Installable app** (PWA): "📲 Install app" on Android and desktop, an "Add to Home Screen" hint on iPhone,
+  works offline with the last data (tested by stopping the server), and app shortcuts for My list and Internships
+- [x] **Public open-data API**: `site/api/v1/` (all openings, per org, per type, sources), documented in [API.md](API.md)
+- [x] **Embed widget** for placement cells and department pages: `embed.html?kind=…&org=…&limit=…`
+- [x] **Sustainability plan**: [SUSTAINABILITY.md](SUSTAINABILITY.md) (₹0 today, people over money, growth order)
+- [x] Jobs: already in the feed (ISRO, DRDO, IIT project roles). They can be filtered by "Jobs" and "Project roles".
+- [ ] Reach out to 2–3 placement cells to embed the widget (people, not code)
+- [ ] Later: an experience filter (fresher vs experienced). The data exists for IIT Madras only so far.

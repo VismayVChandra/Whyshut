@@ -1,0 +1,19 @@
+{
+  "name": "Whyshut: openings the job sites miss",
+  "short_name": "Whyshut",
+  "description": "Internships, fellowships and project roles from IITs, ISRO, DRDO, IISc and more, with deadlines.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#161513",
+  "theme_color": "#c2410c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My list", "url": "./#mine=1", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Internships", "url": "./#kind=internship", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

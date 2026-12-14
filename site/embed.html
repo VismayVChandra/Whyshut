@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whyshut openings</title>
+  <meta name="robots" content="noindex">
+  <!--
+    Embed on any website (e.g. a placement cell page):
+    <iframe src="https://vismayvchandra.github.io/Whyshut/embed.html?kind=internship&limit=5"
+            width="100%" height="420" style="border:0" title="Openings from Whyshut"></iframe>
+    Options (all optional): org=IIT%20Delhi  kind=internship|fellowship|project_position|apprenticeship|job
+                            q=bengaluru  limit=1..20 (default 5)  theme=light|dark (default: follows the device)
+  -->
+  <style>
+    :root { --bg:#fff; --ink:#1c1b19; --muted:#6b675f; --line:#e4e0d6; --accent:#c2410c; --warn:#b45309;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @media (prefers-color-scheme: dark) { :root:not(.light) { --bg:#201f1c; --ink:#f1eee8; --muted:#a29d93; --line:#34322d; --accent:#fb8a4c; --warn:#f2b45a; } }
+    :root.dark { --bg:#201f1c; --ink:#f1eee8; --muted:#a29d93; --line:#34322d; --accent:#fb8a4c; --warn:#f2b45a; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-size:14px; line-height:1.4; }
+    header { display:flex; justify-content:space-between; align-items:baseline; padding:10px 12px; border-bottom:1px solid var(--line); }
+    header b { font-size:15px; } header b span { color:var(--accent); }
+    header small { color:var(--muted); }
+    ul { list-style:none; margin:0; padding:0; }
+    li { padding:10px 12px; border-bottom:1px solid var(--line); }
+    li a { color:var(--ink); text-decoration:none; font-weight:600; }
+    li a:hover { text-decoration:underline; color:var(--accent); }
+    .m { color:var(--muted); font-size:12.5px; margin-top:2px; }
+    .soon { color:var(--warn); font-weight:600; }
+    footer { padding:8px 12px; font-size:12.5px; }
+    footer a { color:var(--accent); }
+    .empty { padding:16px 12px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header><b>Whyshut<span>!?</span></b><small id="sub">Loading…</small></header>
+  <ul id="list"></ul>
+  <footer><a id="more" target="_blank" rel="noopener">See all openings on Whyshut ↗</a></footer>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const theme = p.get("theme");
+    if (theme === "light" || theme === "dark") document.documentElement.classList.add(theme);
+    const limit = Math.min(Math.max(parseInt(p.get("limit") || "5", 10) || 5, 1), 20);
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    const days = (iso) => Math.round((new Date(iso + "T00:00:00") - new Date(new Date().toDateString())) / 864e5);
+    const site = new URL("./", location.href).href;
+    const more = new URLSearchParams();
+    for (const k of ["org", "kind", "q"]) if (p.get(k)) more.set(k, p.get(k));
+    document.getElementById("more").href = site + (more.toString() ? "#" + more : "");
+
+    fetch("api/v1/openings.json").then((r) => r.json()).then((d) => {
+      const q = (p.get("q") || "").toLowerCase().split(/\s+/).filter(Boolean);
+      let rows = d.openings.filter((o) =>
+        (!p.get("org") || o.org === p.get("org")) &&
+        (!p.get("kind") || o.kind === p.get("kind")) &&
+        q.every((w) => [o.title, o.org, o.unit, o.city, o.summary].join(" ").toLowerCase().includes(w)));
+      const total = rows.length;
+      rows = rows.slice(0, limit);
+      document.getElementById("sub").textContent = `${total} open`;
+      document.getElementById("list").innerHTML = rows.length ? rows.map((o) => {
+        let when = "Deadline not listed";
+        if (o.deadline) {
+          const n = days(o.deadline);
+          when = n <= 0 ? '<span class="soon">Closes today</span>' : n <= 7 ? `<span class="soon">Closes in ${n} day${n === 1 ? "" : "s"}</span>`
+            : "Apply by " + new Date(o.deadline + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+        }
+        return `<li><a href="${esc(o.source_url)}" target="_blank" rel="noopener">${esc(o.title)}</a>
+          <div class="m">${esc(o.org)}${o.city ? " · " + esc(o.city) : ""} · ${when}</div></li>`;
+      }).join("") : '<li class="empty">No open positions match right now.</li>';
+    }).catch(() => {
+      document.getElementById("sub").textContent = "";
+      document.getElementById("list").innerHTML = '<li class="empty">Couldn\'t load openings.</li>';
+    });
+  </script>
+</body>
+</html>
