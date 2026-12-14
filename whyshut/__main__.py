@@ -17,7 +17,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-from . import feeds, manual, store
+from . import feeds, manual, store, tips
 from . import health as health_mod
 from .pdf import PdfReader
 from .http import Fetcher
@@ -109,6 +109,9 @@ def main() -> int:
         return 0
 
     pdfs.save()
+    n_tips, tip_errors = tips.build()
+    for err in tip_errors:
+        print(f"  ! tips.yaml: {err}", file=sys.stderr)
     merged = store.merge(store.load(LISTINGS), fresh, ok, now)
     store.save(LISTINGS, merged, now)
     feeds.build(merged, FEEDS, now)

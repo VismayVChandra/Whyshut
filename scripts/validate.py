@@ -14,7 +14,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from whyshut import manual  # noqa: E402
+from whyshut import manual, tips  # noqa: E402
 from whyshut.scrapers import SCRAPERS  # noqa: E402
 
 REQUIRED = {"id", "org", "org_type", "kind", "url", "format", "cadence", "priority", "access", "last_checked"}
@@ -71,8 +71,14 @@ def check_manual() -> list[str]:
     return errors
 
 
+def check_tips() -> list[str]:
+    items = tips.entries()
+    print(f"tips: {len(items)}")
+    return [f"community/tips.yaml: {m}" for i, t in enumerate(items) for m in tips.check(t, i)]
+
+
 def main() -> int:
-    errors = check_sources() + check_schema() + check_manual()
+    errors = check_sources() + check_schema() + check_manual() + check_tips()
     for e in errors:
         print("ERROR", e)
     print("OK" if not errors else f"{len(errors)} error(s)")

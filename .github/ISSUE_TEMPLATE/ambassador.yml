@@ -1,0 +1,33 @@
+name: Become a campus ambassador
+description: Help keep Whyshut accurate for your institute or city.
+title: "Ambassador: "
+labels: ["ambassador"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ambassadors look after a few sources (usually their own institute and nearby labs), add openings
+        that scrapers can't reach, and review tips. It takes about 15 minutes a week. See CONTRIBUTING.md for details.
+  - type: input
+    id: campus
+    attributes:
+      label: Your college / city
+      placeholder: e.g. NIT Calicut, Bengaluru
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Which websites could you watch?
+      description: Official pages that post internships, fellowships or project roles.
+      placeholder: |
+        https://...
+  - type: checkboxes
+    id: roles
+    attributes:
+      label: What would you like to help with?
+      options:
+        - label: Add openings by hand (manual.yaml)
+        - label: Review tips from past applicants
+        - label: Fix or write scrapers (Python)
+        - label: Spread the word on campus

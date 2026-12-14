@@ -29,7 +29,7 @@ module.exports = async ({ github, context }) => {
   const have = new Set(open.map((i) => i.title));
   for (const p of problems) {
     if (have.has(titleFor(p.source_id))) continue;
-    await github.rest.issues.create({
+    const issue = {
       owner, repo, labels: [label], title: titleFor(p.source_id),
       body: [
         `**${p.org}** (\`${p.source_id}\`) ${p.kind === "failing" ? "keeps failing" : "stopped finding openings"}.`,
@@ -43,7 +43,14 @@ module.exports = async ({ github, context }) => {
         "",
         "Listings from this source are kept as they are (not closed) until it works again.",
         "This issue closes by itself once the source works.",
+        p.owner ? `\nLooked after by @${p.owner}.` : "",
       ].join("\n"),
-    });
+    };
+    try {
+      await github.rest.issues.create({ ...issue, assignees: p.owner ? [p.owner] : [] });
+    } catch (e) {
+      // the owner may not be a collaborator yet: open it unassigned
+      await github.rest.issues.create(issue);
+    }
   }
 };

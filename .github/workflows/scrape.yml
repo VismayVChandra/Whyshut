@@ -5,9 +5,11 @@ on:
     # 06:30 and 18:30 IST (01:00 and 13:00 UTC)
     - cron: "0 1,13 * * *"
   workflow_dispatch: {}
+  # A merged change to the site, a hand-added opening or a tip goes live within minutes,
+  # without waiting for the next scrape.
   push:
     branches: [main]
-    paths: ["site/**"]
+    paths: ["site/**", "community/**", "sources/manual.yaml"]
 
 permissions:
   contents: write
@@ -33,7 +35,7 @@ jobs:
 
       - run: pip install -r requirements-dev.txt
 
-      - name: Check sources file and schema
+      - name: Check sources, manual entries, tips and schema
         run: python scripts/validate.py
 
       - name: Tests
@@ -43,14 +45,20 @@ jobs:
         if: github.event_name != 'push'
         run: python -m whyshut
 
-      - name: Commit updated listings
-        if: github.event_name != 'push'
+      - name: Publish manual entries and tips only (no scraping)
+        if: github.event_name == 'push'
+        run: python -m whyshut --only manual
+
+      - name: Commit updated data
         run: |
           git config user.name "whyshut-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data site/feeds state
-          git diff --cached --quiet || git commit -m "data: update listings $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "data: update listings $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --quiet origin main
+            git push
+          fi
 
       - name: Open or close "scraper broken" issues
         if: github.event_name != 'push'

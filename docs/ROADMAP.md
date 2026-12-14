@@ -79,8 +79,19 @@ Those go in `manual.yaml` instead.
 First run with the Wave 3 sources: 64 live openings from 12 organisations, 15/15 sources OK.
 **Done when:** adding a new source takes minutes and listing details are accurate.
 
-### Wave 4: Community (ongoing)
-Openings submitted by users and checked by moderators, saved listings and an application tracker, tips from past interns, campus ambassadors.
+### Wave 4: Community 🚧 (started 2026-12-14)
+Everything is still free, with no accounts and no server: personal data stays in the browser, and community content goes through GitHub pull requests.
+- [x] Application tracker: ☆ adds to **My list**, with statuses (Saved, Applied, Interview, Offer, Not selected, Not applying),
+  private notes, filter by status, export/import to move between devices, and a calendar of your own deadlines.
+  Entries stay readable after the opening leaves the site.
+- [x] Tips from past applicants: `community/tips.yaml` → `site/data/tips.json`, shown on matching openings.
+  The CI check rejects contact details, links, and tips without a reviewer.
+- [x] Issue forms: Suggest an opening, Share a tip, Become a campus ambassador; linked from the site footer
+- [x] CONTRIBUTING.md: roles, how to add things in the browser, and the reviewer checklist
+- [x] Source `owner:` field: "scraper broken" issues are assigned to that ambassador
+- [x] Merged tips and manual openings go live within minutes (a publish-only workflow run on push)
+- [ ] Recruit the first ambassadors and collect the first real tips (people, not code)
+- [ ] Later: a bot that turns a "Suggest an opening" issue into a ready-to-review pull request
 
 ### Wave 5: Jobs and growth (later)
 Off-platform jobs, an app for mobile, a public API for placement cells, and a sustainable model.

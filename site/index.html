@@ -31,26 +31,42 @@
       <div class="chips" id="kinds" role="group" aria-label="Type"></div>
       <div class="row">
         <select id="org" aria-label="Organisation"><option value="">All organisations</option></select>
-        <button class="chip" id="savedOnly" type="button" aria-pressed="false">★ Saved <span id="savedCount">0</span></button>
+        <button class="chip" id="mineBtn" type="button" aria-pressed="false">★ My list <span id="mineCount">0</span></button>
         <label class="toggle"><input type="checkbox" id="showClosed"> Show closed</label>
+      </div>
+    </section>
+
+    <section class="minebar" id="mineBar" hidden aria-label="My list">
+      <p class="minehelp">Track where you've applied. Your list stays in this browser only. Export it to move it to another device.</p>
+      <div class="chips" id="mineStatuses" role="group" aria-label="Filter by my status"></div>
+      <div class="row">
+        <button class="link" id="exportBtn" type="button">Export my list</button>
+        <label class="link filelabel">Import a list<input type="file" id="importFile" accept="application/json,.json" hidden></label>
+        <button class="link" id="savedIcs" type="button" hidden>Add my deadlines to calendar (.ics)</button>
+        <span class="note" id="importMsg" aria-live="polite"></span>
       </div>
     </section>
 
     <div class="countrow">
       <p class="count" id="count" aria-live="polite"></p>
-      <button class="link" id="savedIcs" type="button" hidden>Add my saved deadlines to calendar (.ics)</button>
     </div>
     <ol class="list" id="list"></ol>
     <p class="empty" id="empty" hidden>Nothing matches. Try clearing a filter.</p>
   </main>
 
   <footer class="wrap foot">
+    <nav class="contribute" aria-label="Contribute">
+      <a id="suggestLink" target="_blank" rel="noopener">➕ Suggest an opening we missed</a>
+      <a id="tipLink" target="_blank" rel="noopener">💡 Share a tip from your internship</a>
+      <a id="helpLink" target="_blank" rel="noopener">🙌 Help run Whyshut on your campus</a>
+    </nav>
     <details>
       <summary>Sources we watch</summary>
       <ul id="health"></ul>
     </details>
     <p>Always check the official notice before applying. Whyshut only links to it and may miss details.
-      Saved openings and your last visit are stored only in this browser.</p>
+      Your list, notes and last visit are stored only in this browser. Tips are shared by past applicants and checked by
+      volunteers; they're personal experiences, not official information.</p>
   </footer>
 
   <dialog id="cal" aria-labelledby="calTitle">

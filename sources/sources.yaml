@@ -19,6 +19,7 @@
 #   scraper       which scraper runs it (see whyshut/scrapers/__init__.py); no scraper = not automated yet
 #   scraper_options  settings for that scraper
 #   city          default city for listings from this source
+#   owner         optional: GitHub handle of the campus ambassador who looks after this source
 # ------------------------------------------------------------------
 
 sources:

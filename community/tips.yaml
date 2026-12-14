@@ -1,0 +1,32 @@
+# Tips from past applicants
+# ------------------------------------------------------------------
+# Short, practical advice from people who applied before: what the process was like, what
+# helped, what to prepare. These are shown on matching openings as "tips from past applicants".
+#
+# Where tips come from
+#   Anyone can share one through the "Share a tip" form (GitHub → Issues → New issue).
+#   A volunteer copies it here in a pull request; another member reviews it before merging.
+#
+# Moderation rules (the automatic check enforces the first three)
+#   - No email addresses, phone numbers or links.
+#   - 20–600 characters.
+#   - added_by (reviewer's name/handle) and checked_on (date reviewed) are required.
+#   - Experiences and advice only: nothing about named individuals (professors, selectors),
+#     no rumours about "guaranteed" selection, no paid-service promotion.
+#   - "by" is how the author wants to be credited; use "Anonymous" if they didn't say.
+#
+# match: which openings the tip is shown on. Use one or more of:
+#   source_id  - an id from sources/sources.yaml (e.g. iitk-surge)
+#   org        - exact organisation name as shown on the site (e.g. "IIT Kanpur")
+#   programme  - text that appears in the opening's title/programme (e.g. "SRFP", "SURGE")
+#
+# Example
+#   - match: {programme: "SURGE", org: "IIT Kanpur"}
+#     text: "Email two or three faculty whose projects you like before applying, and say which project and why."
+#     by: "Anonymous"
+#     year: 2026
+#     added_by: your-github-handle
+#     checked_on: 2026-12-14
+# ------------------------------------------------------------------
+
+tips: []

@@ -107,6 +107,25 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 .howto summary { cursor: pointer; color: var(--ink); font-weight: 600; }
 .howto ol { padding-left: 20px; margin: 8px 0; }
 
+.minebar { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin-top: 12px; display: grid; gap: 10px; }
+.minehelp { margin: 0; color: var(--muted); font-size: 0.88rem; }
+.minebar .row { gap: 16px; }
+.filelabel { cursor: pointer; }
+.note { color: var(--muted); font-size: 0.85rem; }
+.card.is-mine { border-color: var(--accent); }
+.tracker { display: grid; gap: 6px; border-top: 1px dashed var(--line); padding-top: 8px; margin-top: 2px; font-size: 0.9rem; }
+.tracker label { display: flex; gap: 8px; align-items: center; color: var(--muted); }
+.tracker select { font-size: 0.88rem; padding: 5px 8px; }
+.tracker summary, .tips summary { cursor: pointer; color: var(--muted); font-size: 0.88rem; }
+.tracker textarea { width: 100%; margin-top: 6px; padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; font-size: 0.9rem; resize: vertical; }
+.tips summary { color: var(--ink); font-weight: 600; }
+.tips ul { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 0.9rem; }
+.tips .by { display: block; color: var(--muted); font-size: 0.8rem; }
+.week .mine { color: var(--accent); font-size: 0.78rem; font-weight: 700; margin-left: 6px; }
+.contribute { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 12px; }
+.contribute a { font-weight: 600; text-decoration: none; }
+.contribute a:hover { text-decoration: underline; }
+
 .foot { color: var(--muted); font-size: 0.85rem; padding-bottom: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
 .foot ul { padding-left: 18px; }
 .foot .err { color: var(--accent); }

@@ -1,0 +1,44 @@
+name: Share a tip
+description: Did an internship, fellowship or project role from Whyshut? Help the next applicant.
+title: "Tip: "
+labels: ["tip"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! A volunteer will review your tip and add it to the matching openings on Whyshut.
+
+        **Please don't include** email addresses, phone numbers, links, or comments about named people
+        (professors, selectors). Share your own experience and practical advice.
+  - type: input
+    id: programme
+    attributes:
+      label: Which programme or organisation?
+      placeholder: e.g. IIT Kanpur SURGE, JNCASR SRFP, DRDO paid internship
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Which year did you apply?
+      placeholder: e.g. 2026
+  - type: textarea
+    id: tip
+    attributes:
+      label: Your tip (2–4 sentences)
+      description: What helped? What would you do differently? What should applicants prepare?
+      placeholder: e.g. Shortlisting looked at the statement of purpose closely. Mention a specific project and why it fits your coursework.
+    validations:
+      required: true
+  - type: input
+    id: by
+    attributes:
+      label: How should we credit you?
+      description: First name, initials, or leave empty for "Anonymous".
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: I'm OK with this tip being published on Whyshut (it may be shortened or edited for clarity).
+          required: true

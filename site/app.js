@@ -1,5 +1,7 @@
 // Whyshut feed: loads data/listings.json and renders a searchable, filterable list.
-// Personal bits (saved openings, last visit, filters) live in this browser's localStorage only.
+// Personal bits (your list, application tracker, last visit, filters) live in this browser's
+// localStorage only. Nothing about you is sent anywhere.
+const REPO = "https://github.com/VismayVChandra/Whyshut";
 const KINDS = {
   internship: "Internships",
   fellowship: "Fellowships / JRF",
@@ -8,17 +10,57 @@ const KINDS = {
   job: "Jobs",
   other: "Other",
 };
-const KEY = { saved: "whyshut:saved", lastVisit: "whyshut:lastVisit", filters: "whyshut:filters", prev: "whyshut:prevVisit" };
-const state = { q: "", kind: "", org: "", showClosed: false, savedOnly: false };
+const STATUSES = {
+  saved: "Saved",
+  applied: "Applied",
+  interview: "Interview",
+  offer: "Offer 🎉",
+  rejected: "Not selected",
+  skipped: "Not applying",
+};
+const KEY = {
+  track: "whyshut:track", saved: "whyshut:saved", lastVisit: "whyshut:lastVisit",
+  filters: "whyshut:filters", prev: "whyshut:prevVisit",
+};
+const state = { q: "", kind: "", org: "", showClosed: false, mine: false, mineStatus: "" };
 let all = [];
 let feeds = [];
-let saved = new Set(JSON.parse(localStorage.getItem(KEY.saved) || "[]"));
+let tips = [];
 let prevVisit = null;
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmt = (iso, opts = { day: "numeric", month: "short", year: "numeric" }) => new Date(iso + "T00:00:00").toLocaleDateString("en-IN", opts);
 const daysUntil = (iso) => Math.round((new Date(iso + "T00:00:00") - new Date(new Date().toDateString())) / 864e5);
+const cssId = (id) => id.replace(/[^a-z0-9]/gi, "-");
+
+// --- your list / application tracker -------------------------------------------
+// track = { [listingId]: { status, note, updated, snap: {title, org, deadline, source_url, kind} } }
+// The snapshot keeps an entry readable even after the opening disappears from the site.
+let track = loadTrack();
+function loadTrack() {
+  const t = JSON.parse(localStorage.getItem(KEY.track) || "{}");
+  // one-time migration from the old "saved" list
+  const old = JSON.parse(localStorage.getItem(KEY.saved) || "[]");
+  for (const id of old) if (!t[id]) t[id] = { status: "saved", note: "", updated: new Date().toISOString() };
+  if (old.length) localStorage.removeItem(KEY.saved);
+  return t;
+}
+function persistTrack() { localStorage.setItem(KEY.track, JSON.stringify(track)); }
+function snap(x) { return { title: x.title, org: x.org, unit: x.unit || null, deadline: x.deadline || null, source_url: x.source_url, kind: x.kind }; }
+function setStatus(id, status) {
+  const x = all.find((y) => y.id === id);
+  if (!status) delete track[id];
+  else track[id] = { ...(track[id] || { note: "" }), status, updated: new Date().toISOString(), snap: x ? snap(x) : track[id]?.snap };
+  persistTrack();
+}
+// Entries you're tracking whose opening has since dropped off the site.
+function ghosts() {
+  const live = new Set(all.map((x) => x.id));
+  return Object.entries(track)
+    .filter(([id, t]) => !live.has(id) && t.snap)
+    .map(([id, t]) => ({ id, ...t.snap, status: "closed", gone: true, tags: [], attachments: [], extraction: {} }));
+}
 
 // --- last visit: "new since your last visit" survives reloads within the same session ---
 function trackVisit() {
@@ -32,21 +74,23 @@ function trackVisit() {
   }
   localStorage.setItem(KEY.lastVisit, new Date().toISOString());
 }
-const isNewForYou = (x) => prevVisit && new Date(x.first_seen) > prevVisit;
+const isNewForYou = (x) => prevVisit && !x.gone && new Date(x.first_seen) > prevVisit;
 
 async function load() {
   trackVisit();
   try {
-    const [l, h, f] = await Promise.all([
+    const [l, h, f, t] = await Promise.all([
       fetch("data/listings.json", { cache: "no-store" }).then((r) => r.json()),
       fetch("data/health.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null),
       fetch("feeds/index.json", { cache: "no-store" }).then((r) => r.json()).catch(() => []),
+      fetch("data/tips.json", { cache: "no-store" }).then((r) => r.json()).catch(() => []),
     ]);
     all = l.listings;
     feeds = f;
-    // forget saved ids that no longer exist
-    saved = new Set([...saved].filter((id) => all.some((x) => x.id === id)));
-    persistSaved();
+    tips = t;
+    // refresh snapshots of tracked openings that are still listed
+    for (const x of all) if (track[x.id]) track[x.id].snap = snap(x);
+    persistTrack();
     renderMeta(l, h);
     renderWeek();
     renderControls();
@@ -54,6 +98,7 @@ async function load() {
     render();
     setupCalendar();
   } catch (e) {
+    console.error(e);
     $("meta").textContent = "Couldn't load listings. If you opened this file directly, serve the folder instead (see README).";
   }
 }
@@ -70,6 +115,9 @@ function renderMeta(l, h) {
       .map((s) => `<li>${esc(s.org)} <small>(${esc(s.source_id)})</small>: ${s.status === "ok" ? `${s.items} found` : `<span class="err">failed this run</span>`}</li>`)
       .join("");
   }
+  $("suggestLink").href = `${REPO}/issues/new?template=opening.yml`;
+  $("tipLink").href = `${REPO}/issues/new?template=tip.yml`;
+  $("helpLink").href = `${REPO}/blob/main/CONTRIBUTING.md`;
 }
 
 function renderWeek() {
@@ -88,16 +136,16 @@ function renderWeek() {
     .map((x, i) => {
       const d = daysUntil(x.deadline);
       const when = d === 0 ? "today" : d === 1 ? "tomorrow" : fmt(x.deadline, { weekday: "short", day: "numeric", month: "short" });
+      const mine = track[x.id] ? ` <span class="mine">${esc(STATUSES[track[x.id].status])}</span>` : "";
       return `<li${i >= FIRST ? ' class="extra"' : ""}><a href="#card-${cssId(x.id)}" data-jump="${esc(x.id)}"><span class="when">${esc(when)}</span>
-        <span class="t">${esc(x.title)}</span><span class="o">${esc(x.org)}</span></a></li>`;
+        <span class="t">${esc(x.title)}${mine}</span><span class="o">${esc(x.org)}</span></a></li>`;
     })
     .join("");
   $("weekList").addEventListener("click", (e) => {
     const a = e.target.closest("[data-jump]");
     if (!a) return;
     e.preventDefault();
-    // make sure the card is visible, then scroll to it
-    Object.assign(state, { q: "", kind: "", org: "", savedOnly: false });
+    Object.assign(state, { q: "", kind: "", org: "", mine: false, mineStatus: "" });
     $("q").value = ""; $("org").value = "";
     update();
     const el = document.getElementById("card-" + cssId(a.dataset.jump));
@@ -106,7 +154,6 @@ function renderWeek() {
     setTimeout(() => el?.classList.remove("flash"), 1600);
   });
 }
-const cssId = (id) => id.replace(/[^a-z0-9]/gi, "-");
 
 function renderControls() {
   const present = new Set(all.map((x) => x.kind));
@@ -123,20 +170,43 @@ function renderControls() {
   $("org").addEventListener("change", (e) => { state.org = e.target.value; update(); });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; update(); });
   $("showClosed").addEventListener("change", (e) => { state.showClosed = e.target.checked; update(); });
-  $("savedOnly").addEventListener("click", () => { state.savedOnly = !state.savedOnly; update(); });
-  $("savedIcs").addEventListener("click", downloadSavedIcs);
-  $("list").addEventListener("click", (e) => {
-    const b = e.target.closest(".star");
+  $("mineBtn").addEventListener("click", () => { state.mine = !state.mine; state.mineStatus = ""; update(); });
+  $("mineStatuses").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
     if (!b) return;
-    const id = b.dataset.id;
-    saved.has(id) ? saved.delete(id) : saved.add(id);
-    persistSaved();
-    render();
+    state.mineStatus = b.dataset.status;
+    update();
   });
-}
+  $("savedIcs").addEventListener("click", downloadMyIcs);
+  $("exportBtn").addEventListener("click", exportList);
+  $("importFile").addEventListener("change", importList);
 
-function persistSaved() {
-  localStorage.setItem(KEY.saved, JSON.stringify([...saved]));
+  // Card interactions (event delegation, since cards are re-rendered)
+  $("list").addEventListener("click", (e) => {
+    const star = e.target.closest(".star");
+    if (star) {
+      setStatus(star.dataset.id, track[star.dataset.id] ? null : "saved");
+      render();
+    }
+  });
+  $("list").addEventListener("change", (e) => {
+    const sel = e.target.closest(".status");
+    if (sel) {
+      setStatus(sel.dataset.id, sel.value || null);
+      render();
+    }
+  });
+  let t;
+  $("list").addEventListener("input", (e) => {
+    const ta = e.target.closest(".note-input");
+    if (!ta || !track[ta.dataset.id]) return;
+    clearTimeout(t);
+    t = setTimeout(() => {
+      track[ta.dataset.id].note = ta.value.slice(0, 2000);
+      track[ta.dataset.id].updated = new Date().toISOString();
+      persistTrack();
+    }, 300);
+  });
 }
 
 // Filters live in the URL hash (shareable) and are remembered for the next visit.
@@ -147,7 +217,8 @@ function readFilters() {
   state.kind = p.get("kind") || "";
   state.org = p.get("org") || "";
   state.showClosed = p.get("closed") === "1";
-  state.savedOnly = p.get("saved") === "1";
+  state.mine = p.get("mine") === "1" || p.get("saved") === "1";
+  state.mineStatus = STATUSES[p.get("status")] ? p.get("status") : "";
   if (state.org && !all.some((x) => x.org === state.org)) state.org = "";
   $("q").value = state.q;
   $("org").value = state.org;
@@ -159,7 +230,8 @@ function update() {
   if (state.kind) p.set("kind", state.kind);
   if (state.org) p.set("org", state.org);
   if (state.showClosed) p.set("closed", "1");
-  if (state.savedOnly) p.set("saved", "1");
+  if (state.mine) p.set("mine", "1");
+  if (state.mine && state.mineStatus) p.set("status", state.mineStatus);
   const s = p.toString();
   localStorage.setItem(KEY.filters, s);
   history.replaceState(null, "", s ? "#" + s : location.pathname);
@@ -168,8 +240,10 @@ function update() {
 }
 
 function matches(x) {
-  if (state.savedOnly && !saved.has(x.id)) return false;
-  if (!state.showClosed && x.status === "closed" && !state.savedOnly) return false;
+  if (state.mine) {
+    if (!track[x.id]) return false;
+    if (state.mineStatus && track[x.id].status !== state.mineStatus) return false;
+  } else if (!state.showClosed && x.status === "closed") return false;
   if (state.kind && x.kind !== state.kind) return false;
   if (state.org && x.org !== state.org) return false;
   if (state.q) {
@@ -179,10 +253,33 @@ function matches(x) {
   return true;
 }
 
+// --- tips from past applicants -------------------------------------------------
+function tipsFor(x) {
+  return tips.filter((t) => {
+    const m = t.match || {};
+    if (m.source_id && m.source_id !== x.source_id) return false;
+    if (m.org && m.org !== x.org) return false;
+    if (m.programme) {
+      const hay = `${x.programme || ""} ${x.title}`.toLowerCase();
+      if (!hay.includes(m.programme.toLowerCase())) return false;
+    }
+    return Boolean(m.source_id || m.org || m.programme);
+  });
+}
+function tipsBlock(x) {
+  const list = tipsFor(x);
+  if (!list.length) return "";
+  return `<details class="tips"><summary>💡 ${list.length} tip${list.length === 1 ? "" : "s"} from past applicants</summary>
+    <ul>${list.map((t) => `<li>${esc(t.text)}<span class="by">${esc(t.by || "Anonymous")}${t.year ? ", " + esc(t.year) : ""}</span></li>`).join("")}</ul>
+  </details>`;
+}
+
+// --- cards ---------------------------------------------------------------------
 function badges(x) {
   const out = [];
   if (isNewForYou(x)) out.push(`<span class="badge new">New since your last visit</span>`);
-  if (x.status === "closing_soon") {
+  if (x.gone) out.push(`<span class="badge closed">No longer listed</span>`);
+  else if (x.status === "closing_soon") {
     const d = daysUntil(x.deadline);
     out.push(`<span class="badge soon">${d <= 0 ? "Closes today" : `Closes in ${d} day${d === 1 ? "" : "s"}`}</span>`);
   } else if (x.status === "open") out.push(`<span class="badge open">Open</span>`);
@@ -195,11 +292,24 @@ function badges(x) {
 function deadlineLine(x) {
   if (x.deadline) {
     const note = x.extraction?.needs_review ? ` <span class="note">read from the PDF: please double-check</span>` : "";
-    return `<div class="deadline">Apply by <strong>${fmt(x.deadline)}</strong>${note}</div>`;
+    const verb = x.status === "closed" ? "Closed" : "Apply by";
+    return `<div class="deadline">${verb} <strong>${fmt(x.deadline)}</strong>${note}</div>`;
   }
   if (x.status === "closed") return "";
   if (/^Rolling/.test(x.deadline_text || "")) return `<div class="deadline">Rolling: open until filled</div>`;
   return `<div class="deadline">Deadline not listed: check the notice</div>`;
+}
+
+function trackerRow(x) {
+  const t = track[x.id];
+  if (!t) return "";
+  const opts = Object.entries(STATUSES).map(([k, v]) => `<option value="${k}"${t.status === k ? " selected" : ""}>${v}</option>`).join("");
+  return `<div class="tracker">
+    <label>My status <select class="status" data-id="${esc(x.id)}">${opts}<option value="">Remove from my list</option></select></label>
+    <details class="note"${t.note ? " open" : ""}><summary>${t.note ? "My notes" : "Add a note"}</summary>
+      <textarea class="note-input" data-id="${esc(x.id)}" rows="2" maxlength="2000" placeholder="e.g. emailed Prof. on 12 Dec, need NOC from HoD">${esc(t.note)}</textarea>
+    </details>
+  </div>`;
 }
 
 function card(x) {
@@ -208,32 +318,82 @@ function card(x) {
   for (const a of (x.attachments || []).slice(0, 2)) {
     if (a.url !== x.source_url) links.push(`<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.label || "PDF")} (PDF)</a>`);
   }
-  const on = saved.has(x.id);
-  return `<li class="card${x.status === "closed" ? " is-closed" : ""}" id="card-${cssId(x.id)}">
+  const on = Boolean(track[x.id]);
+  return `<li class="card${x.status === "closed" ? " is-closed" : ""}${on ? " is-mine" : ""}" id="card-${cssId(x.id)}">
     <div class="cardtop">
       <div class="org">${esc(x.org)}${x.unit ? " · " + esc(x.unit) : ""}</div>
-      <button class="star" type="button" data-id="${esc(x.id)}" aria-pressed="${on}" aria-label="${on ? "Remove from saved" : "Save"}: ${esc(x.title)}">${on ? "★" : "☆"}</button>
+      <button class="star" type="button" data-id="${esc(x.id)}" aria-pressed="${on}" aria-label="${on ? "Remove from my list" : "Add to my list"}: ${esc(x.title)}">${on ? "★" : "☆"}</button>
     </div>
     <h3>${esc(x.title)}</h3>
     ${x.summary ? `<p class="summary">${esc(x.summary)}</p>` : ""}
     <div class="badges">${badges(x)}</div>
     ${deadlineLine(x)}
     <div class="links">${links.join("")}</div>
+    ${tipsBlock(x)}
+    ${trackerRow(x)}
   </li>`;
+}
+
+function renderMineBar() {
+  const counts = {};
+  for (const t of Object.values(track)) counts[t.status] = (counts[t.status] || 0) + 1;
+  const total = Object.keys(track).length;
+  $("mineCount").textContent = total;
+  $("mineBar").hidden = !state.mine;
+  if (!state.mine) return;
+  const chips = [["", `All (${total})`], ...Object.entries(STATUSES).filter(([k]) => counts[k]).map(([k, v]) => [k, `${v} (${counts[k]})`])];
+  $("mineStatuses").innerHTML = chips
+    .map(([k, label]) => `<button class="chip" data-status="${k}" aria-pressed="${state.mineStatus === k}">${esc(label)}</button>`)
+    .join("");
 }
 
 function render() {
   document.querySelectorAll("#kinds .chip").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.kind === state.kind)));
-  $("savedOnly").setAttribute("aria-pressed", String(state.savedOnly));
-  $("savedCount").textContent = saved.size;
-  const shown = all.filter(matches);
+  $("mineBtn").setAttribute("aria-pressed", String(state.mine));
+  renderMineBar();
+  const pool = state.mine ? [...all, ...ghosts()] : all;
+  const shown = pool.filter(matches);
   $("list").innerHTML = shown.map(card).join("");
-  $("count").textContent = state.savedOnly
-    ? `${shown.length} saved ${shown.length === 1 ? "opening" : "openings"}`
+  $("count").textContent = state.mine
+    ? `${shown.length} in my list`
     : `${shown.length} ${shown.length === 1 ? "opening" : "openings"}`;
-  $("empty").textContent = state.savedOnly ? "Nothing saved yet. Tap ☆ on an opening to keep it here." : "Nothing matches. Try clearing a filter.";
+  $("empty").textContent = state.mine
+    ? "Your list is empty. Tap ☆ on an opening to keep it here and track your application."
+    : "Nothing matches. Try clearing a filter.";
   $("empty").hidden = shown.length > 0;
-  $("savedIcs").hidden = !(state.savedOnly && shown.some((x) => x.deadline && x.status !== "closed"));
+  $("savedIcs").hidden = !(state.mine && shown.some((x) => x.deadline && x.status !== "closed"));
+}
+
+// --- export / import (move your list to another device) -------------------------
+function exportList() {
+  const blob = new Blob([JSON.stringify({ whyshut: 1, exported: new Date().toISOString(), track }, null, 1)], { type: "application/json" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "whyshut-my-list.json" });
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+async function importList(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  try {
+    const data = JSON.parse(await file.text());
+    if (!data || data.whyshut !== 1 || typeof data.track !== "object") throw new Error("not a Whyshut list");
+    let added = 0;
+    for (const [id, t] of Object.entries(data.track)) {
+      if (!t || !STATUSES[t.status]) continue;
+      const mine = track[id];
+      // keep whichever entry was updated last
+      if (!mine || new Date(t.updated || 0) > new Date(mine.updated || 0)) {
+        track[id] = { status: t.status, note: String(t.note || "").slice(0, 2000), updated: t.updated || new Date().toISOString(), snap: t.snap || mine?.snap };
+        added++;
+      }
+    }
+    persistTrack();
+    render();
+    $("importMsg").textContent = `Imported ${added} entr${added === 1 ? "y" : "ies"}.`;
+  } catch (err) {
+    $("importMsg").textContent = "That file isn't a Whyshut list export.";
+  }
+  e.target.value = "";
 }
 
 // --- calendar ---------------------------------------------------------------
@@ -274,14 +434,14 @@ function fillCalLinks() {
   for (const id of ["gcal", "webcal"]) $(id).setAttribute("aria-disabled", String(local));
 }
 
-// One-time .ics of the openings you saved (a download, not a subscription).
-function downloadSavedIcs() {
+// One-time .ics of the deadlines in your list (a download, not a subscription).
+function downloadMyIcs() {
   const pad = (n) => String(n).padStart(2, "0");
   const ymd = (d) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}`;
   const e = (s) => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
   const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
-  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Whyshut//Saved//EN", "X-WR-CALNAME:Whyshut: my saved deadlines"];
-  for (const x of all.filter((x) => saved.has(x.id) && x.deadline && x.status !== "closed")) {
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Whyshut//MyList//EN", "X-WR-CALNAME:Whyshut: my deadlines"];
+  for (const x of all.filter((x) => track[x.id] && !["rejected", "skipped", "offer"].includes(track[x.id].status) && x.deadline && x.status !== "closed")) {
     const d = new Date(x.deadline + "T00:00:00");
     const end = new Date(d); end.setDate(end.getDate() + 1);
     lines.push("BEGIN:VEVENT", `UID:${x.id.replace(":", "-")}@whyshut`, `DTSTAMP:${stamp}`,
@@ -293,7 +453,7 @@ function downloadSavedIcs() {
   }
   lines.push("END:VCALENDAR");
   const blob = new Blob([lines.join("\r\n") + "\r\n"], { type: "text/calendar" });
-  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "whyshut-saved.ics" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "whyshut-my-deadlines.ics" });
   a.click();
   URL.revokeObjectURL(a.href);
 }

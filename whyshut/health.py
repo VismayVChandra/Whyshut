@@ -41,14 +41,14 @@ def update(prev: dict | None, current: list[dict], sources: dict[str, dict]) -> 
         src = sources.get(e["source_id"], {})
         if e["fail_streak"] >= FAIL_RUNS:
             problems.append({
-                "source_id": e["source_id"], "org": e["org"], "url": src.get("url"),
+                "source_id": e["source_id"], "org": e["org"], "url": src.get("url"), "owner": src.get("owner"),
                 "kind": "failing",
                 "detail": f"Failed {e['fail_streak']} runs in a row. Last error: {e.get('error', 'unknown')}",
                 "last_ok": e["last_ok"],
             })
         elif src.get("cadence") in EMPTY_RUNS and e["empty_streak"] >= EMPTY_RUNS[src["cadence"]]:
             problems.append({
-                "source_id": e["source_id"], "org": e["org"], "url": src.get("url"),
+                "source_id": e["source_id"], "org": e["org"], "url": src.get("url"), "owner": src.get("owner"),
                 "kind": "empty",
                 "detail": f"Found nothing for {e['empty_streak']} runs, but used to find openings. "
                           "The page layout may have changed.",
