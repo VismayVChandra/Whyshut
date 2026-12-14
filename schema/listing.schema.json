@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whyshut.local/schema/listing.schema.json",
+  "title": "Whyshut listing",
+  "description": "One opening (internship, fellowship, project position or job) found on a watched source.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "source_id", "org", "title", "kind", "source_url", "first_seen", "last_seen", "status"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable id: '<source_id>:' + first 12 hex chars of sha256(normalised source_url + title). The same opening seen twice gets the same id.",
+      "pattern": "^[a-z0-9-]+:[a-f0-9]{12}$"
+    },
+    "source_id": { "type": "string", "description": "id from sources/sources.yaml" },
+    "org": { "type": "string", "description": "Organisation shown to users, e.g. 'IIT Madras'." },
+    "unit": { "type": ["string", "null"], "description": "Centre, lab or department, e.g. 'URSC Bengaluru', 'Dept. of Aerospace'." },
+    "title": { "type": "string", "minLength": 3, "description": "Title as published, lightly cleaned." },
+    "programme": { "type": ["string", "null"], "description": "Named programme, e.g. 'SURGE', 'SRFP 2027'." },
+    "kind": { "enum": ["internship", "fellowship", "project_position", "job", "apprenticeship", "other"] },
+    "summary": { "type": ["string", "null"], "maxLength": 600, "description": "2-3 plain sentences. Never invent details that aren't in the source." },
+
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "levels": {
+          "type": "array",
+          "items": { "enum": ["school", "diploma", "ug", "pg", "phd", "graduate", "postdoc", "any"] },
+          "uniqueItems": true
+        },
+        "disciplines": { "type": "array", "items": { "type": "string" }, "description": "Free text for now, e.g. 'Physics', 'CSE'." },
+        "min_marks": { "type": ["string", "null"], "description": "As published, e.g. '60% or 6.32 CGPA'." },
+        "citizenship": { "type": ["string", "null"], "description": "e.g. 'Indian citizens only'." },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+
+    "stipend": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "amount_inr": { "type": ["number", "null"], "minimum": 0 },
+        "period": { "enum": ["month", "total", "unknown", null] },
+        "text": { "type": ["string", "null"], "description": "Raw text, e.g. 'Rs 37,000 + HRA'." },
+        "unpaid": { "type": "boolean" }
+      }
+    },
+
+    "location": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "city": { "type": ["string", "null"] },
+        "mode": { "enum": ["onsite", "remote", "hybrid", "unknown"] }
+      }
+    },
+
+    "duration": { "type": ["string", "null"], "description": "As published, e.g. '8 weeks, May-July'." },
+
+    "opens_on": { "type": ["string", "null"], "format": "date" },
+    "deadline": { "type": ["string", "null"], "format": "date", "description": "Last date to apply. null if not stated. Never guess." },
+    "deadline_text": { "type": ["string", "null"], "description": "Raw deadline text when it is not a clean date, e.g. 'within 21 days of publication'." },
+
+    "apply_url": { "type": ["string", "null"], "format": "uri" },
+    "source_url": { "type": "string", "format": "uri", "description": "Official page or PDF this listing came from. Always shown to users." },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url"],
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "label": { "type": ["string", "null"] }
+        }
+      }
+    },
+
+    "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+
+    "first_seen": { "type": "string", "format": "date-time", "description": "When a scraper first found it." },
+    "last_seen": { "type": "string", "format": "date-time", "description": "Last time it was still on the source page." },
+    "status": {
+      "enum": ["open", "closing_soon", "closed", "unknown"],
+      "description": "Derived: closing_soon = deadline within 7 days; closed = deadline passed or removed from source."
+    },
+    "extraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "How the fields were filled, so we know what to double-check.",
+      "properties": {
+        "method": { "enum": ["parser", "llm", "manual"] },
+        "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "needs_review": { "type": "boolean" }
+      }
+    }
+  }
+}

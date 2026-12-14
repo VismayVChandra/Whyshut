@@ -1,0 +1,410 @@
+# Whyshut source catalogue
+# ------------------------------------------------------------------
+# Every place we watch for openings. Wave 1 scrapers read this file.
+#
+# Fields
+#   id            unique slug, used as listing.source_id
+#   org           organisation name as shown to users
+#   org_type      iit | nit | iiser | research_institute | space | defence | atomic_energy | govt_body | aggregator
+#   programme     the named programme, if any (null for general boards)
+#   kind          what this page lists: internship | fellowship | project_position | job | mixed
+#   url           the page to watch
+#   format        html | html+pdf | pdf | js_app   (what the openings are published as)
+#   cadence       how often new posts appear: seasonal | monthly | weekly | rolling
+#   season        months when it is usually open, if seasonal (best known, confirm each year)
+#   priority      1 = in the Wave 1 pilot, 2 = add in Wave 1 if time, 3 = backlog
+#   access        ok | blocked_403 | timeout   (result of a plain scripted GET on last_checked)
+#   last_checked  date of the last reachability check
+#   notes         anything a scraper author needs to know
+# ------------------------------------------------------------------
+
+sources:
+
+  # ---------- Space, defence, atomic energy ----------
+  - id: isro-internship-scheme
+    org: ISRO / Department of Space
+    org_type: space
+    programme: DoS/ISRO Internship & Student Project Trainee Schemes
+    kind: internship
+    url: https://www.isro.gov.in/InternshipAndProjects.html
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Static description of the schemes (UG/PG/PhD, up to 45 days, min 60% / 6.32 CGPA).
+      Rarely changes; watch for edits to eligibility. Actual openings are on the
+      Internship page below and on individual centre sites.
+
+  - id: isro-internship-portal
+    org: ISRO / Department of Space
+    org_type: space
+    programme: ISRO Internship
+    kind: internship
+    url: https://www.isro.gov.in/Internship.html
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Entry page for internship applications. Confirm structure while writing the scraper.
+
+  - id: isro-careers
+    org: ISRO / Department of Space
+    org_type: space
+    programme: null
+    kind: mixed
+    url: https://www.isro.gov.in/CareerOpportunities.html
+    format: html
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Lists centre-wise recruitment pages (SAC, URSC, LPSC, SDSC, ICRB, NESAC ...),
+      each as its own *Recruitment<N>.html link. New link = new opening. Mostly jobs
+      and apprentices, sometimes JRF / project roles.
+
+  - id: drdo-vacancies
+    org: DRDO
+    org_type: defence
+    programme: null
+    kind: mixed
+    url: https://www.drdo.gov.in/drdo/en/offerings/vacancies
+    format: html+pdf
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Lab-wise posts: JRF, apprentices (graduate/diploma/ITI), walk-in interviews.
+      The site redirects to a Hindi IDN domain; use the /drdo/en/ path explicitly.
+      Each post is a detail page, usually with a PDF advertisement attached.
+
+  - id: barc-student-corner
+    org: BARC
+    org_type: atomic_energy
+    programme: null
+    kind: internship
+    url: https://www.barc.gov.in/student/index.html
+    format: html+pdf
+    cadence: seasonal
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Student programmes and project training notices.
+
+  - id: barc-recruitment
+    org: BARC
+    org_type: atomic_energy
+    programme: null
+    kind: job
+    url: https://www.barc.gov.in/careers/recruitment.html
+    format: html+pdf
+    cadence: monthly
+    season: null
+    priority: 2
+    access: ok
+    last_checked: 2026-12-14
+    notes: Recruitment advertisements, mostly PDFs.
+
+  # ---------- IITs ----------
+  - id: iitk-surge
+    org: IIT Kanpur
+    org_type: iit
+    programme: SURGE (Students-Undergraduate Research Graduate Excellence)
+    kind: internship
+    url: https://iitk.ac.in/ooa/surge/
+    format: html
+    cadence: seasonal
+    season: [Jan, Feb]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      surge.iitk.ac.in redirects here. The Apply button carries
+      data-closed-label="Applications Closed", which makes a handy open/closed signal.
+
+  - id: iitm-announcements
+    org: IIT Madras
+    org_type: iit
+    programme: Summer Fellowship Programme (and other announcements)
+    kind: mixed
+    url: https://www.iitm.ac.in/announcements/summer-fellowship-2026
+    format: html
+    cadence: seasonal
+    season: [Dec, Jan, Feb]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Summer fellowship announcement; the slug changes each year (summer-fellowship-<year>),
+      so the scraper should find it from the homepage announcements list. The dedicated
+      sfp.iitm.ac.in portal timed out on 2026-12-14.
+
+  - id: iitm-project-positions
+    org: IIT Madras
+    org_type: iit
+    programme: null
+    kind: project_position
+    url: https://www.iitm.ac.in/careers/project-positions
+    format: html
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Project associate / JRF / research staff roles on sponsored projects.
+
+  - id: iitd-jobs
+    org: IIT Delhi
+    org_type: iit
+    programme: null
+    kind: mixed
+    url: https://home.iitd.ac.in/jobs-iitd/index.html
+    format: html+pdf
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Jobs@IITD, which includes project positions advertised by faculty.
+
+  - id: iith-careers
+    org: IIT Hyderabad
+    org_type: iit
+    programme: null
+    kind: mixed
+    url: https://careers.iith.ac.in/
+    format: js_app
+    cadence: weekly
+    season: null
+    priority: 2
+    access: ok
+    last_checked: 2026-12-14
+    notes: HR recruitment portal; may need a headless browser if content loads via JS.
+
+  - id: iitgn-srip
+    org: IIT Gandhinagar
+    org_type: iit
+    programme: SRIP (Summer Research Internship Programme)
+    kind: internship
+    url: https://srip.iitgn.ac.in/
+    format: html
+    cadence: seasonal
+    season: [Jan, Feb, Mar]
+    priority: 2
+    access: blocked_403
+    last_checked: 2026-12-14
+    notes: Returns 403 to scripted requests. Try a headless browser, otherwise watch manually.
+
+  - id: iitb-home
+    org: IIT Bombay
+    org_type: iit
+    programme: null
+    kind: mixed
+    url: https://www.iitb.ac.in/
+    format: html
+    cadence: weekly
+    season: null
+    priority: 3
+    access: timeout
+    last_checked: 2026-12-14
+    notes: Timed out on 2026-12-14. Still need to find the right page for research internships and project jobs.
+
+  - id: iitr-spark
+    org: IIT Roorkee
+    org_type: iit
+    programme: SPARK
+    kind: internship
+    url: https://spark.iitr.ac.in/
+    format: html
+    cadence: seasonal
+    season: [Jan, Feb]
+    priority: 3
+    access: timeout
+    last_checked: 2026-12-14
+    notes: Timed out on 2026-12-14. Recheck.
+
+  # ---------- Research institutes ----------
+  - id: iisc-project-staff
+    org: IISc Bangalore
+    org_type: research_institute
+    programme: null
+    kind: project_position
+    url: https://www.iisc.ac.in/careers/contract-project-staff/
+    format: html+pdf
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Contract and project staff roles, high volume. Good test of de-duplication.
+
+  - id: jncasr-announcements
+    org: JNCASR
+    org_type: research_institute
+    programme: SRFP / NE-SRFP (Summer Research Fellowship Programme)
+    kind: mixed
+    url: https://www.jncasr.ac.in/announcements
+    format: html
+    cadence: weekly
+    season: [Nov, Dec, Jan]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Applications for SRFP 2027 and NE-SRFP 2027 were open on 2026-12-14. The announcement
+      list also carries postdoc and project positions.
+
+  - id: ncbs-careers
+    org: NCBS
+    org_type: research_institute
+    programme: null
+    kind: mixed
+    url: https://www.ncbs.res.in/careers
+    format: html
+    cadence: weekly
+    season: null
+    priority: 2
+    access: ok
+    last_checked: 2026-12-14
+    notes: Check whether it lists student internships or only staff roles.
+
+  - id: ias-insa-nasi-srfp
+    org: IAS–INSA–NASI (Science Academies)
+    org_type: research_institute
+    programme: Summer Research Fellowship Programme
+    kind: fellowship
+    url: https://www.ias.ac.in/
+    format: html
+    cadence: seasonal
+    season: [Nov, Dec]
+    priority: 2
+    access: blocked_403
+    last_checked: 2026-12-14
+    notes: >
+      One of the biggest summer research programmes in the country, so it's high value.
+      Returns 403 to scripted requests and the application portal URL changes each year.
+      Start with manual tracking.
+
+  - id: tifr-home
+    org: TIFR
+    org_type: research_institute
+    programme: VSRP (Visiting Students' Research Programme)
+    kind: internship
+    url: https://www.tifr.res.in/
+    format: html
+    cadence: seasonal
+    season: [Jan, Feb]
+    priority: 2
+    access: ok
+    last_checked: 2026-12-14
+    notes: Homepage is reachable but the VSRP page wasn't found (vsrp.tifr.res.in timed out). Still need its URL.
+
+  - id: iiser-pune-home
+    org: IISER Pune
+    org_type: iiser
+    programme: null
+    kind: mixed
+    url: https://www.iiserpune.ac.in/
+    format: html
+    cadence: weekly
+    season: null
+    priority: 3
+    access: timeout
+    last_checked: 2026-12-14
+    notes: Timed out on 2026-12-14.
+
+  - id: iiser-tvm-home
+    org: IISER Thiruvananthapuram
+    org_type: iiser
+    programme: null
+    kind: mixed
+    url: https://www.iisertvm.ac.in/
+    format: html
+    cadence: weekly
+    season: null
+    priority: 3
+    access: ok
+    last_checked: 2026-12-14
+    notes: Still need the specific internships / positions page.
+
+  - id: rri-home
+    org: Raman Research Institute
+    org_type: research_institute
+    programme: Visiting Students Programme
+    kind: internship
+    url: https://www.rri.res.in/
+    format: html
+    cadence: rolling
+    season: null
+    priority: 3
+    access: ok
+    last_checked: 2026-12-14
+    notes: Still need the specific students programme page.
+
+  - id: iucaa-home
+    org: IUCAA
+    org_type: research_institute
+    programme: Vacation Students Programme
+    kind: internship
+    url: https://www.iucaa.in/
+    format: html
+    cadence: seasonal
+    season: null
+    priority: 3
+    access: timeout
+    last_checked: 2026-12-14
+    notes: Timed out on 2026-12-14.
+
+  - id: iirs-home
+    org: IIRS (ISRO), Dehradun
+    org_type: space
+    programme: null
+    kind: mixed
+    url: https://www.iirs.gov.in/
+    format: html
+    cadence: monthly
+    season: null
+    priority: 3
+    access: blocked_403
+    last_checked: 2026-12-14
+    notes: Returns 403 to scripted requests.
+
+  # ---------- Government bodies and aggregators ----------
+  - id: niti-internship
+    org: NITI Aayog
+    org_type: govt_body
+    programme: NITI Aayog Internship Scheme
+    kind: internship
+    url: https://www.niti.gov.in/internship
+    format: html
+    cadence: monthly
+    season: null
+    priority: 2
+    access: blocked_403
+    last_checked: 2026-12-14
+    notes: Returns 403 to scripted requests. Monthly application window.
+
+  - id: aicte-internship-portal
+    org: AICTE
+    org_type: aggregator
+    programme: AICTE Internship Portal
+    kind: internship
+    url: https://internship.aicte-india.org/
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 3
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      This aggregator overlaps with mainstream platforms. Lower priority because Whyshut is
+      about openings that never reach those platforms.

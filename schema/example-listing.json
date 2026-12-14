@@ -1,0 +1,31 @@
+{
+  "id": "jncasr-announcements:0a1b2c3d4e5f",
+  "source_id": "jncasr-announcements",
+  "org": "JNCASR",
+  "unit": null,
+  "title": "Applications for SRFP 2027 opened",
+  "programme": "SRFP 2027",
+  "kind": "fellowship",
+  "summary": "Illustrative example only: field values below are placeholders showing the shape, not verified details of the programme.",
+  "eligibility": {
+    "levels": ["ug", "pg"],
+    "disciplines": ["Science", "Engineering"],
+    "min_marks": null,
+    "citizenship": null,
+    "notes": null
+  },
+  "stipend": { "amount_inr": null, "period": "unknown", "text": null, "unpaid": false },
+  "location": { "city": "Bengaluru", "mode": "onsite" },
+  "duration": null,
+  "opens_on": null,
+  "deadline": null,
+  "deadline_text": "See official announcement",
+  "apply_url": null,
+  "source_url": "https://www.jncasr.ac.in/announcements/applications-srfp-2027-opened",
+  "attachments": [],
+  "tags": ["summer", "research"],
+  "first_seen": "2026-12-14T10:00:00+05:30",
+  "last_seen": "2026-12-14T10:00:00+05:30",
+  "status": "open",
+  "extraction": { "method": "manual", "confidence": null, "needs_review": true }
+}
