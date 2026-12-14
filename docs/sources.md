@@ -51,6 +51,29 @@ Building the scrapers changed the pilot:
 - Many announcement pages have **no deadline** and just link to an application portal. The feed says
   "Deadline not listed" instead of guessing.
 
+## Internship sources (added 2026-12-14)
+
+Internships went from 3 to 16 live listings. New automated sources:
+- **Programme pages** (`programme_page` scraper): LPSC (ISRO), IIST, IIT Bombay Research Internship, IIT Bhubaneswar
+  summer and winter, IUCAA Vacation Students' Programme, IIA Visiting Students, TIFR-CAM summer programme,
+  IISER Kolkata summer research. PRL's summer internship page now uses the same rules.
+- **Announcement list**: NIT Karnataka (Surathkal) homepage, which includes student internships and project interns.
+
+How a programme page is read:
+| The page says | Whyshut shows |
+|---|---|
+| "will not be conducted" / "suspended" | nothing (IISER Kolkata 2026, TIFR-Mumbai VSRP) |
+| a future window, "available from 16 Feb – 15 Mar 2027" | **Opens 16 Feb**, plus a calendar reminder on the opening day (LPSC) |
+| a deadline still ahead | normal "Apply by" listing |
+| only last cycle's dates | **Next cycle**: "Last cycle closed on 6 Apr 2026. Watch for the next call." (IUCAA, IIT Bombay…) |
+| no dates (year-round) | listed with "Deadline not listed" (IIST, IIA) |
+
+Tried but not usable on 2026-12-14: NRSC (internship page 404), SAC (no internship page found), URSC/ISAC and SDSC
+(DNS failures), VSSC and IIRS (403), IIT Roorkee SPARK (expired SSL certificate), IISER Bhopal (content not in the HTML),
+ICTS (JavaScript only), TIFR-Hyderabad and NCRA (404), IMSc (403), HRI and ARIES (SSL errors).
+**Next to try:** IISER Pune/Mohali/Berhampur/Tirupati, IIT Indore/Patna/Ropar/Mandi, NIT Warangal/Calicut, CSIR labs, NCBS,
+and the IAS-INSA-NASI fellowship via `manual.yaml` when its call opens (usually Nov–Dec).
+
 ## Still to find
 - TIFR VSRP page (vsrp.tifr.res.in timed out)
 - IIT Bombay research internship page

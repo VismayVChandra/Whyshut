@@ -96,6 +96,23 @@ def ics(listings: list[dict], name: str, now: datetime) -> str:
             f"DESCRIPTION:{_esc('Last day: ' + x['title'][:80])}", "END:VALARM",
             "END:VEVENT",
         ]
+        # A known window that hasn't opened yet: also remind people on the opening day.
+        if x["status"] == "upcoming" and x.get("opens_on"):
+            o = date.fromisoformat(x["opens_on"])
+            lines += [
+                "BEGIN:VEVENT",
+                f"UID:{x['id'].replace(':', '-')}-opens@whyshut",
+                f"DTSTAMP:{stamp}",
+                f"DTSTART;VALUE=DATE:{o.strftime('%Y%m%d')}",
+                f"DTEND;VALUE=DATE:{(o + timedelta(days=1)).strftime('%Y%m%d')}",
+                f"SUMMARY:{_esc('Applications open: ' + x['title'][:110])}",
+                f"DESCRIPTION:{_esc(desc)}",
+                f"URL:{x['source_url']}",
+                "TRANSP:TRANSPARENT",
+                "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:PT9H",
+                f"DESCRIPTION:{_esc('Applications open today: ' + x['title'][:80])}", "END:VALARM",
+                "END:VEVENT",
+            ]
     lines.append("END:VCALENDAR")
     return "\r\n".join(part for line in lines for part in _fold(line)) + "\r\n"
 

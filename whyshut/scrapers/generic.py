@@ -18,12 +18,14 @@ from urllib.parse import quote, urljoin
 
 from ..http import Fetcher
 from ..model import Item
-from ..text import all_dates, clean, find_deadline, is_opportunity, is_stale
+from ..text import (NOT_RUNNING, all_dates, clean, find_deadline, find_deadlines, find_window, is_opportunity,
+                    is_stale, parse_date)
 
 _STRIP = ["script", "style", "nav", "header", "footer", "noscript", "form"]
 
 
 _URL_DATE = re.compile(r"/(20\d\d)/(\d{1,2})/(\d{1,2})/")
+_LEADING_DATE = re.compile(r"^(?:[A-Z][a-z]{2,8}\.?\s+\d{1,2},?\s+\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{4})\s+")
 _APPLY_TEXT = re.compile(r"click here|apply|application (?:link|form|portal)|register|refer the link|read more", re.I)
 
 
@@ -68,10 +70,23 @@ def _row_info(a, row_dates: list[str]) -> tuple[dict[str, date], bool]:
     row_dates names the dates in the order they appear, e.g. ["published", "deadline"].
     Returns ({name: date}, rolling) where rolling means the row says 'Rolling'.
     """
+    link_text = clean(a.get_text(" "))
     row = a.find_parent(["tr", "li"])
     if not row:
+        # No table row / list item: use the smallest enclosing block that carries a date,
+        # as long as it's small enough to be about this one link.
+        p = a.parent
+        for _ in range(3):
+            if p is None:
+                break
+            t = clean(p.get_text(" "))
+            if len(t) < 400 and all_dates(t.replace(link_text, " ")):
+                row = p
+                break
+            p = p.parent
+    if not row:
         return {}, False
-    text = clean(row.get_text(" ")).replace(clean(a.get_text(" ")), " ")
+    text = clean(row.get_text(" ")).replace(link_text, " ")
     dates = all_dates(text)
     return dict(zip(row_dates, dates)), bool(re.search(r"\brolling\b", text, re.I))
 
@@ -89,6 +104,11 @@ def links(source: dict, fetch: Fetcher) -> list[Item]:
     for a in soup.find_all("a", href=True):
         href = safe_url(urljoin(source["url"], a["href"].strip()))
         title = clean(a.get_text(" "))
+        # Some lists put the posting date inside the link: "Dec 10, 2026 Post-Doctoral Fellowship ..."
+        lead = _LEADING_DATE.match(title)
+        lead_date = parse_date(lead.group(0)) if lead else None
+        if lead:
+            title = title[lead.end():].strip()
         if pattern not in href or len(title) < 12 or href in found:
             continue
         if need_kw and not is_opportunity(title):
@@ -104,6 +124,8 @@ def links(source: dict, fetch: Fetcher) -> list[Item]:
                 item.deadline_text = "Rolling: open until filled"
             if item.deadline and item.deadline < today:
                 continue  # the row itself says it's over
+        if lead_date and not item.opens_on:
+            item.opens_on = lead_date
         if opts.get("url_date") and not item.opens_on:
             m = _URL_DATE.search(href)
             if m:
@@ -137,22 +159,51 @@ def links(source: dict, fetch: Fetcher) -> list[Item]:
     return items
 
 
-def programme_page(source: dict, fetch: Fetcher) -> list[Item]:
-    """A page describing a standing programme (e.g. ISRO's internship scheme).
+_SEASON_NAMES = {"Jan": "January", "Feb": "February", "Mar": "March", "Apr": "April", "May": "May", "Jun": "June",
+                 "Jul": "July", "Aug": "August", "Sep": "September", "Oct": "October", "Nov": "November", "Dec": "December"}
 
-    Yields one listing. Status is 'unknown' unless a deadline is printed on the page:
-    a rolling scheme isn't "open" in any way we can verify.
+
+def programme_page(source: dict, fetch: Fetcher) -> list[Item]:
+    """A page describing a recurring programme (summer internship, visiting students...).
+
+    Yields at most one listing, depending on what the page says:
+    - "will not be conducted" / "suspended"        -> nothing
+    - a future application window ("from X - Y")    -> upcoming, with opens_on and deadline
+    - a deadline that hasn't passed                 -> open / closing soon
+    - only past deadlines (last cycle's page)       -> listed without a deadline, saying when the
+                                                       last cycle closed, so students know to watch it
+    - no dates at all (rolling / year-round)        -> listed with status unknown
     """
     opts = source.get("scraper_options", {})
     soup = fetch.soup(source["url"])
     text = _main_text(soup)
-    deadline, snippet = find_deadline(text)
-    return [Item(
+    if NOT_RUNNING.search(text):
+        return []
+    today = date.today()
+    item = Item(
         title=opts.get("title") or source.get("programme") or source["org"],
         source_url=source["url"],
         programme=source.get("programme"),
         summary=opts.get("summary"),
-        deadline=deadline,
-        deadline_text=snippet,
-        tags=opts.get("tags", []),
-    )]
+        kind=opts.get("kind"),
+        tags=list(opts.get("tags", [])),
+    )
+    opens, closes = find_window(text)
+    deadlines = find_deadlines(text)
+    future = sorted((d, s) for d, s in deadlines if d >= today)
+    if closes and closes >= today:
+        item.opens_on, item.deadline = opens, closes
+        item.deadline_text = "Application window published on the official page"
+    elif future:
+        item.deadline, item.deadline_text = future[0]
+    elif deadlines or closes:
+        # Last cycle: the first deadline the page gives for its latest year (later ones are
+        # usually secondary, e.g. "referee letters by ...").
+        dates = [d for d, _ in deadlines] + ([closes] if closes else [])
+        latest_year = max(d.year for d in dates)
+        last = next(d for d in dates if d.year == latest_year)
+        season = source.get("season") or []
+        when = (f" The call usually comes out around {_SEASON_NAMES.get(season[0], season[0])}." if season else "")
+        item.deadline_text = f"Last cycle closed on {last.strftime('%d %b %Y')}. Watch for the next call.{when}"
+        item.tags.append("next-cycle")
+    return [item]

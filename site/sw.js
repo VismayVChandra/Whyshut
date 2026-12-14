@@ -1,8 +1,6 @@
 // Whyshut service worker: makes the site installable and usable offline.
-// - App files (HTML/CSS/JS/icons): served from cache, refreshed in the background.
-// - Data (listings, tips, feeds index): network first, so it's always fresh online;
-//   the last copy is used when offline.
-const VERSION = "whyshut-v1";
+// Everything is network first: always the latest version online, the last saved copy offline.
+const VERSION = "whyshut-v2";
 const SHELL = [
   "./",
   "index.html",
@@ -48,16 +46,17 @@ self.addEventListener("fetch", (e) => {
     return;
   }
 
-  // app files: cache first, update in the background (stale-while-revalidate)
+  // app files: network first too, so a new version is used as soon as it's deployed
+  // (cache-first served old app.js with new data after an update); cache only when offline.
   e.respondWith(
-    caches.match(req, { ignoreSearch: true }).then((cached) => {
-      const fresh = fetch(req)
-        .then((res) => {
-          if (res.ok) caches.open(VERSION).then((c) => c.put(req, res.clone()));
-          return res;
-        })
-        .catch(() => cached);
-      return cached || fresh;
-    }),
+    fetch(req)
+      .then((res) => {
+        if (res.ok) {
+          const copy = res.clone();
+          caches.open(VERSION).then((c) => c.put(req, copy));
+        }
+        return res;
+      })
+      .catch(() => caches.match(req, { ignoreSearch: true })),
   );
 });

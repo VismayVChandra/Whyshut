@@ -122,7 +122,7 @@ function renderMeta(l, h) {
 
 function renderWeek() {
   const soon = all
-    .filter((x) => x.status !== "closed" && x.deadline && daysUntil(x.deadline) >= 0 && daysUntil(x.deadline) <= 7)
+    .filter((x) => !["closed", "upcoming"].includes(x.status) && x.deadline && daysUntil(x.deadline) >= 0 && daysUntil(x.deadline) <= 7)
     .sort((a, b) => a.deadline.localeCompare(b.deadline));
   $("week").hidden = soon.length === 0;
   const FIRST = 6;
@@ -279,6 +279,10 @@ function badges(x) {
   const out = [];
   if (isNewForYou(x)) out.push(`<span class="badge new">New since your last visit</span>`);
   if (x.gone) out.push(`<span class="badge closed">No longer listed</span>`);
+  else if (x.status === "upcoming" && x.opens_on) {
+    const d = daysUntil(x.opens_on);
+    out.push(`<span class="badge upcoming">Opens ${d <= 1 ? (d <= 0 ? "today" : "tomorrow") : fmt(x.opens_on, { day: "numeric", month: "short" })}</span>`);
+  } else if ((x.tags || []).includes("next-cycle")) out.push(`<span class="badge upcoming">Next cycle</span>`);
   else if (x.status === "closing_soon") {
     const d = daysUntil(x.deadline);
     out.push(`<span class="badge soon">${d <= 0 ? "Closes today" : `Closes in ${d} day${d === 1 ? "" : "s"}`}</span>`);
@@ -290,6 +294,12 @@ function badges(x) {
 }
 
 function deadlineLine(x) {
+  if (x.status === "upcoming" && x.opens_on && x.deadline) {
+    return `<div class="deadline">Applications open <strong>${fmt(x.opens_on)}</strong>, close <strong>${fmt(x.deadline)}</strong></div>`;
+  }
+  if ((x.tags || []).includes("next-cycle") && x.deadline_text) {
+    return `<div class="deadline">${esc(x.deadline_text)}</div>`;
+  }
   if (x.deadline) {
     const note = x.extraction?.needs_review ? ` <span class="note">read from the PDF: please double-check</span>` : "";
     const verb = x.status === "closed" ? "Closed" : "Apply by";
@@ -461,7 +471,7 @@ function downloadMyIcs() {
 // --- installable app (PWA) ----------------------------------------------------
 function setupApp() {
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});
   }
   // Android / desktop Chrome & Edge: show our own Install button.
   let deferred = null;

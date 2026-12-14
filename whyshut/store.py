@@ -48,14 +48,14 @@ def merge(old: list[dict], fresh: list[dict], ok_sources: set[str], now: datetim
             if x["source_id"] in ok_sources and (x.get("extraction", {}).get("method") != "manual" or x["source_id"] == "manual"):
                 x["status"] = "closed"
             elif x.get("deadline"):
-                x["status"] = derive_status(x["deadline"], None, today)
+                x["status"] = derive_status(x["deadline"], None, today, x.get("opens_on"))
         if x["status"] == "closed":
             last = datetime.fromisoformat(x["last_seen"])
             if now - last > timedelta(days=KEEP_CLOSED_DAYS):
                 continue
         out.append(x)
 
-    order = {"closing_soon": 0, "open": 1, "unknown": 2, "closed": 3}
+    order = {"closing_soon": 0, "open": 1, "upcoming": 2, "unknown": 3, "closed": 4}
     out.sort(key=lambda x: (order[x["status"]], x.get("deadline") or "9999", x["org"], x["title"]))
     return out
 

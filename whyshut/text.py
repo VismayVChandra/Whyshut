@@ -14,10 +14,13 @@ def clean(s: str | None) -> str:
 # --- dates ---------------------------------------------------------------
 
 _NUMERIC = re.compile(r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{4})\b")
+# Also tolerates the spacing seen on real pages: "September 29 th , 2026", "15th March, 2027".
 _WORDY = re.compile(
-    r"\b(\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\.?,?\s+\d{4}"
-    r"|[A-Za-z]{3,9}\.?\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4})\b"
+    r"\b(\d{1,2}\s?(?:st|nd|rd|th)?\s+(?:of\s+)?[A-Za-z]{3,9}\.?\s?,?\s+\d{4}"
+    r"|[A-Za-z]{3,9}\.?\s+\d{1,2}\s?(?:st|nd|rd|th)?\s?,?\s+\d{4})\b"
 )
+_MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], start=1)}
 
 
 def parse_date(text: str | None) -> date | None:
@@ -33,11 +36,63 @@ def parse_date(text: str | None) -> date | None:
             return None
     m = _WORDY.search(text)
     if m:
+        raw = re.sub(r"(?<=\d)\s?(st|nd|rd|th)\b", "", m.group(1)).replace(" of ", " ")
+        words = re.findall(r"[a-z]+", raw.lower())
+        if not any(w[:3] in _MONTHS for w in words):
+            return None  # e.g. "12 Nos 2026" isn't a date
         try:
-            return dparser.parse(re.sub(r"(st|nd|rd|th)\b", "", m.group(1)), dayfirst=True).date()
+            return dparser.parse(raw, dayfirst=True).date()
         except (ValueError, OverflowError):
             return None
     return None
+
+
+_WINDOW = re.compile(
+    r"(?:available|open|opens|accepted|invited|received)\s+(?:from|between)\s+"
+    r"(?P<start>\d{1,2}\s?(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\.?(?:,?\s+\d{4})?)\s*"
+    r"(?:-|–|—|to|and|till|until)\s*"
+    r"(?P<end>\d{1,2}\s?(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\.?,?\s+\d{4})",
+    re.I,
+)
+
+
+def find_window(text: str) -> tuple[date | None, date | None]:
+    """An application window like 'available from 16th February - 15th March, 2027'.
+
+    Returns (opens, closes). A start date without a year takes the end date's year.
+    """
+    best = (None, None)
+    for m in _WINDOW.finditer(text):
+        end = parse_date(m.group("end"))
+        if not end:
+            continue
+        start_txt = m.group("start")
+        start = parse_date(start_txt) or parse_date(f"{start_txt} {end.year}")
+        if start and start > end:
+            start = start.replace(year=end.year - 1)
+        if not best[1] or end > best[1]:
+            best = (start, end)
+    return best
+
+
+def find_deadlines(text: str) -> list[tuple[date, str]]:
+    """Every (date, snippet) that follows a deadline cue, in page order."""
+    out = []
+    for m in _DEADLINE_CUES.finditer(text):
+        snippet = text[m.start(): m.end() + 80]
+        d = parse_date(snippet[len(m.group(0)):])
+        if d:
+            out.append((d, clean(snippet)[:120]))
+    return out
+
+
+# A programme page saying it isn't running this cycle.
+NOT_RUNNING = re.compile(
+    r"will\s+not\s+be\s+(?:conducted|held|offered|organi[sz]ed)|"
+    r"(?:is|has been|stands)\s+(?:suspended|discontinued)|suspended\s+until\s+further\s+notice|"
+    r"not\s+being\s+(?:conducted|offered)\s+this\s+year",
+    re.I,
+)
 
 
 def all_dates(text: str | None) -> list[date]:
@@ -55,19 +110,15 @@ def all_dates(text: str | None) -> list[date]:
 
 _DEADLINE_CUES = re.compile(
     r"(last\s+date|closing\s+date|deadline|apply\s+(?:by|before)|end\s+date|"
-    r"applications?\s+(?:will\s+)?close|on\s+or\s+before|due\s+date)",
+    r"applications?\s+(?:will\s+)?close|on\s+or\s+before|due\s+date|extended\s+(?:till|until|up\s*to))",
     re.I,
 )
 
 
 def find_deadline(text: str) -> tuple[date | None, str | None]:
-    """Look for a date right after a deadline cue. Returns (date, the raw snippet)."""
-    for m in _DEADLINE_CUES.finditer(text):
-        snippet = text[m.start(): m.end() + 80]
-        d = parse_date(snippet[len(m.group(0)):])
-        if d:
-            return d, clean(snippet)[:120]
-    return None, None
+    """The first date that follows a deadline cue. Returns (date, the raw snippet)."""
+    found = find_deadlines(text)
+    return found[0] if found else (None, None)
 
 
 # --- relevance and kind --------------------------------------------------
@@ -86,7 +137,9 @@ NOT_FOR_STUDENTS = re.compile(
     r"live\s+stream|convocation|tender|interview\s+schedule|selected\s+candidates|"
     r"merit\s+list|admit\s+card|cancell|waitlist|provisionally\s+selected|list\s+of\s+(?:selected|candidates)|"
     r"eligible\s+(?:candidates|list)|\bfaculty\b|professor|director\b|registrar|medical\s+officer|"
-    r"syllabus|selection\s+process|call\s+letter|exam(?:ination)?\s+(?:schedule|date)|question\s+paper",
+    r"syllabus|selection\s+process|call\s+letter|exam(?:ination)?\s+(?:schedule|date)|question\s+paper|"
+    r"selection\s+list|\badmissions?\b|(?<!non-)(?<!non\s)\bteaching\s+positions|"
+    r"\b(?:ug|pg|ph\.?\s?d|m\.?\s?tech(?:\s*\(r\))?|b\.?\s?tech|m\.?\s?sc)\s+(?:research\s+)?programmes?\b",
     re.I,
 )
 

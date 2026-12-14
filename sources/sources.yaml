@@ -397,16 +397,24 @@ sources:
   - id: iucaa-home
     org: IUCAA
     org_type: research_institute
-    programme: Vacation Students Programme
+    programme: Vacation Students' Programme
     kind: internship
-    url: https://www.iucaa.in/
+    url: https://www.iucaa.in/en/education/summer-winter-programmes/vacation-students-programme
     format: html
     cadence: seasonal
-    season: null
-    priority: 3
-    access: timeout
+    season: [Mar, Apr]
+    priority: 1
+    access: ok
     last_checked: 2026-12-14
-    notes: Timed out on 2026-12-14.
+    notes: >
+      Reachable again on 2026-12-14 (it timed out earlier). The 2026 deadline was 6 April 2026.
+      Also see the Introductory Summer School and Student Projects pages on the same site.
+    scraper: programme_page
+    scraper_options:
+      title: "IUCAA Vacation Students' Programme (astronomy & astrophysics)"
+      kind: internship
+      tags: [summer, research, astronomy]
+    city: Pune
 
   - id: iirs-home
     org: IIRS (ISRO), Dehradun
@@ -571,3 +579,202 @@ sources:
       title: "PRL Summer Internship Programme"
       tags: [summer, research, space]
     city: Ahmedabad
+
+  # ---------- Internship programmes (added 2026-12-14, before the Jan–Mar season) ----------
+  - id: lpsc-internship
+    org: LPSC (ISRO)
+    org_type: space
+    programme: LPSC Internship
+    kind: internship
+    url: https://www.lpsc.gov.in/Internship.html
+    format: html
+    cadence: seasonal
+    season: [Feb, Mar]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Block periods with published application windows, e.g. on 2026-12-14: next block 1 May – 31 Jul 2027,
+      applications from 16 Feb to 15 Mar 2027. Linked from ISRO's internship directory.
+    scraper: programme_page
+    scraper_options:
+      title: "LPSC (ISRO) Internship: summer block"
+      kind: internship
+      summary: >
+        Internships at ISRO's Liquid Propulsion Systems Centre for Indian citizens studying science or
+        technology relevant to DOS/ISRO programmes. Places depend on available facilities.
+      tags: [space, summer]
+    city: Thiruvananthapuram
+
+  - id: iist-internship
+    org: IIST (Department of Space)
+    org_type: space
+    programme: IIST Internship
+    kind: internship
+    url: https://www.iist.ac.in/summer-internship
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Summer internships, year-round internships and projects for external students. No dates on the page.
+    scraper: programme_page
+    scraper_options:
+      title: "IIST internships: summer and year-round"
+      kind: internship
+      summary: >
+        The Indian Institute of Space Science and Technology offers summer internships, year-round
+        internships and projects to students from other institutions. See the page for how to apply.
+      tags: [space, rolling]
+    city: Thiruvananthapuram
+
+  - id: iitb-research-internship
+    org: IIT Bombay
+    org_type: iit
+    programme: IITB Research Internship Award
+    kind: internship
+    url: https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/
+    format: html
+    cadence: seasonal
+    season: [Aug, Sep]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Project-based, full-time 4–6 month internships. 2026 cycle: applications until 29 Sep 2026, joining in
+      the 4th week of January 2027. Dates are in a table with odd spacing ("September 29 th , 2026").
+    scraper: programme_page
+    scraper_options:
+      title: "IIT Bombay Research Internship Award (4–6 months)"
+      kind: internship
+      summary: Full-time research internships on specific IIT Bombay projects, for 4 to 6 months, with a monthly stipend.
+      tags: [research, long-term]
+    city: Mumbai
+
+  - id: iitbbs-summer-internship
+    org: IIT Bhubaneswar
+    org_type: iit
+    programme: IIT Bhubaneswar Summer Internship
+    kind: internship
+    url: https://www.iitbbs.ac.in/index.php/home/academics/internship-programme/
+    format: html
+    cadence: seasonal
+    season: [Mar, Apr]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: 2026 cycle closed 15 Apr 2026.
+    scraper: programme_page
+    scraper_options:
+      title: "IIT Bhubaneswar Summer Internship"
+      kind: internship
+      tags: [summer, research]
+    city: Bhubaneswar
+
+  - id: iitbbs-winter-internship
+    org: IIT Bhubaneswar
+    org_type: iit
+    programme: IIT Bhubaneswar Winter Internship
+    kind: internship
+    url: https://www.iitbbs.ac.in/index.php/home/academics/iit-bhubaneswar-winter-internship/
+    format: html
+    cadence: seasonal
+    season: [Oct, Nov]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: 2026 cycle closed 7 Nov 2026.
+    scraper: programme_page
+    scraper_options:
+      title: "IIT Bhubaneswar Winter Internship"
+      kind: internship
+      tags: [winter, research]
+    city: Bhubaneswar
+
+  - id: iia-vsp
+    org: Indian Institute of Astrophysics
+    org_type: research_institute
+    programme: Visiting Students Program (VSP)
+    kind: internship
+    url: https://www.iiap.res.in/opportunities/visiting-students/internships/
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: Undergraduate, Masters and graduate projects under the Visiting Students Program.
+    scraper: programme_page
+    scraper_options:
+      title: "IIA Visiting Students Program: astronomy internships"
+      kind: internship
+      summary: Undergraduate, Masters and graduate research projects in astronomy and astrophysics at IIA.
+      tags: [research, astronomy]
+    city: Bengaluru
+
+  - id: tifr-cam-internship
+    org: TIFR Centre for Applicable Mathematics
+    org_type: research_institute
+    programme: Summer Student Research Programme
+    kind: internship
+    url: https://www.math.tifrbng.res.in/academic/internships
+    format: html
+    cadence: seasonal
+    season: [Feb, Mar]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Found via TIFR's summer programmes page (TIFR-Mumbai's own VSRP is suspended). 2026 deadline: 29 Mar 2026.
+      Other links on that page (NCRA, TIFR-Hyderabad) were 404 on 2026-12-14; ICTS needs JavaScript.
+    scraper: programme_page
+    scraper_options:
+      title: "TIFR-CAM Summer Student Research Programme (mathematics)"
+      kind: internship
+      tags: [summer, research, mathematics]
+    city: Bengaluru
+
+  - id: iiserkol-summer
+    org: IISER Kolkata
+    org_type: iiser
+    programme: Summer Research Program
+    kind: internship
+    url: https://www.iiserkol.ac.in/~summer.research/
+    format: html
+    cadence: seasonal
+    season: [Feb, Mar]
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      On 2026-12-14 the page said the programme "will NOT be conducted in Summer 2026", so the scraper lists
+      nothing. It will appear automatically once the page announces a new cycle.
+    scraper: programme_page
+    scraper_options:
+      title: "IISER Kolkata Summer Research Program"
+      kind: internship
+      tags: [summer, research]
+    city: Kolkata
+
+  - id: nitk-announcements
+    org: NIT Karnataka, Surathkal
+    org_type: nit
+    programme: null
+    kind: mixed
+    url: https://www.nitk.ac.in/
+    format: html
+    cadence: weekly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-14
+    notes: >
+      Homepage announcements with a date before each title: student internships, project interns,
+      research assistants. Each item has a date link and a title link to the same page.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: nitk.ac.in/
+      row_dates: [published]
+      max_age_days: 60
+    city: Surathkal

@@ -36,13 +36,15 @@ def listing_id(source_id: str, source_url: str, title: str) -> str:
     return f"{source_id}:{hashlib.sha256(key.encode()).hexdigest()[:12]}"
 
 
-def derive_status(deadline: str | None, source_status: str | None, today: date) -> str:
+def derive_status(deadline: str | None, source_status: str | None, today: date, opens_on: str | None = None) -> str:
     if source_status == "closed":
         return "closed"
     if deadline:
         d = date.fromisoformat(deadline)
         if d < today:
             return "closed"
+        if opens_on and date.fromisoformat(opens_on) > today:
+            return "upcoming"  # a known application window that hasn't opened yet
         if (d - today).days <= 7:
             return "closing_soon"
         return "open"
@@ -70,6 +72,7 @@ def to_listing(item: Item, source: dict, now: datetime) -> dict:
         "tags": sorted(set(item.tags)),
         "first_seen": now.isoformat(timespec="seconds"),
         "last_seen": now.isoformat(timespec="seconds"),
-        "status": derive_status(item.deadline.isoformat() if item.deadline else None, item.source_status, now.date()),
+        "status": derive_status(item.deadline.isoformat() if item.deadline else None, item.source_status, now.date(),
+                                item.opens_on.isoformat() if item.opens_on else None),
         "extraction": {"method": item.method, "confidence": None, "needs_review": item.needs_review},
     }

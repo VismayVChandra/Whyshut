@@ -34,6 +34,8 @@ a { color: var(--accent); }
 .tag { margin: 6px 0 4px; font-size: 1.05rem; max-width: 60ch; }
 .meta { margin: 0; color: var(--muted); font-size: 0.9rem; }
 
+.controls { grid-template-columns: minmax(0, 1fr); }
+#org { max-width: 100%; min-width: 0; }
 .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 12px 0; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
 #q { width: 100%; padding: 12px 14px; font-size: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); }
 #q:focus, select:focus, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
@@ -56,6 +58,7 @@ select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); b
 .badge.new { background: var(--accent-soft); color: var(--accent); }
 .badge.soon { background: var(--warn-soft); color: var(--warn); }
 .badge.open { background: var(--ok-soft); color: var(--ok); }
+.badge.upcoming { background: var(--accent-soft); color: var(--accent); }
 .badge.closed { background: transparent; color: var(--closed); border: 1px solid var(--line); }
 .deadline { font-size: 0.9rem; }
 .deadline strong { font-weight: 650; }

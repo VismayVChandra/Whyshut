@@ -82,8 +82,8 @@
     "first_seen": { "type": "string", "format": "date-time", "description": "When a scraper first found it." },
     "last_seen": { "type": "string", "format": "date-time", "description": "Last time it was still on the source page." },
     "status": {
-      "enum": ["open", "closing_soon", "closed", "unknown"],
-      "description": "Derived: closing_soon = deadline within 7 days; closed = deadline passed or removed from source."
+      "enum": ["upcoming", "open", "closing_soon", "closed", "unknown"],
+      "description": "Derived: upcoming = a published application window that hasn't opened yet; closing_soon = deadline within 7 days; closed = deadline passed or removed from source."
     },
     "extraction": {
       "type": "object",
