@@ -1,0 +1,68 @@
+{
+ "checked_at": "2026-12-14T08:46:14+05:30",
+ "sources": [
+  {
+   "source_id": "isro-internship-scheme",
+   "org": "ISRO / Department of Space",
+   "scraper": "programme_page",
+   "status": "ok",
+   "items": 1,
+   "invalid": 0,
+   "seconds": 0.3
+  },
+  {
+   "source_id": "isro-careers",
+   "org": "ISRO / Department of Space",
+   "scraper": "isro_table",
+   "status": "ok",
+   "items": 2,
+   "invalid": 0,
+   "seconds": 1.0
+  },
+  {
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "scraper": "drdo_cards",
+   "status": "ok",
+   "items": 13,
+   "invalid": 0,
+   "seconds": 4.1
+  },
+  {
+   "source_id": "iitk-surge",
+   "org": "IIT Kanpur",
+   "scraper": "iitk_surge",
+   "status": "ok",
+   "items": 1,
+   "invalid": 0,
+   "seconds": 1.3
+  },
+  {
+   "source_id": "iitm-announcements",
+   "org": "IIT Madras",
+   "scraper": "generic_links",
+   "status": "ok",
+   "items": 0,
+   "invalid": 0,
+   "seconds": 1.5
+  },
+  {
+   "source_id": "iisc-project-staff",
+   "org": "IISc Bangalore",
+   "scraper": "iisc_table",
+   "status": "ok",
+   "items": 3,
+   "invalid": 0,
+   "seconds": 0.8
+  },
+  {
+   "source_id": "jncasr-announcements",
+   "org": "JNCASR",
+   "scraper": "generic_links",
+   "status": "ok",
+   "items": 3,
+   "invalid": 0,
+   "seconds": 3.6
+  }
+ ]
+}

@@ -5,31 +5,51 @@
 Many of the best opportunities for students are posted only on institute websites, often as a notice
 or a PDF. Whyshut watches those pages, turns the notices into clean listings, and alerts you before the deadline.
 
-> Status: **Wave 0 (foundations)**. See [docs/ROADMAP.md](docs/ROADMAP.md).
+> Status: **Wave 1 (first feed)**. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
-## Repo layout
+## How it works
 
 ```
-sources/sources.yaml          every page we watch, with priority and reachability
-schema/listing.schema.json    the shape of one listing (JSON Schema 2020-12)
-schema/example-listing.json   an example that validates against the schema
-docs/ROADMAP.md               vision and waves
-docs/sources.md               source research notes and findings
-docs/decisions/               architecture decisions (0001: tech stack)
-scripts/validate.py           checks sources.yaml and the schema
-scripts/check_sources.py      reruns the reachability check
+sources/sources.yaml ──► python -m whyshut ──► site/data/listings.json ──► site/ (static page)
+   what to watch          scrapers + merge         the feed data             search + filters
 ```
 
-## Setup
+GitHub Actions runs the scrapers at 06:30 and 18:30 IST, commits the updated data, and publishes `site/` to GitHub Pages.
+
+## Run it locally
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python scripts/validate.py
+pip install -r requirements-dev.txt
+python -m whyshut              # scrape all automated priority-1 sources
+python -m http.server 8765 --directory site   # then open http://localhost:8765
+```
+
+Useful flags: `python -m whyshut --dry-run` (print results, write nothing) and `--only <source-id>`.
+Before committing, run `python scripts/validate.py` and `python -m pytest -q tests`.
+
+## Adding a source
+
+1. Add an entry to `sources/sources.yaml`.
+2. If the page is a list of announcement links, use `scraper: generic_links` with a `link_pattern`. You don't need any new code.
+3. Otherwise, write a small scraper in `whyshut/scrapers/` and register it in `whyshut/scrapers/__init__.py`.
+4. Run `python -m whyshut --only <id> --dry-run` and check the output by eye.
+
+## Repo layout
+
+```
+sources/sources.yaml        every page we watch, with priority, reachability and scraper
+schema/listing.schema.json  the shape of one listing; every listing is validated against it
+whyshut/                    the pipeline: http, text helpers, model, store (merge), scrapers/
+site/                       the website (plain HTML/CSS/JS) and site/data/*.json
+tests/                      unit tests for dates, relevance, status and merge rules
+docs/                       roadmap, source notes, decisions
+.github/workflows/          the twice-daily scrape and publish job
 ```
 
 ## Rules we follow
-- Always link the official source, and never invent details.
-- Scrape politely: at most twice a day, with a timeout, respecting `robots.txt`.
+- Always link the official source, and never invent details. A deadline we can't find stays empty.
+- Scrape politely: at most twice a day, with a 1-second gap between requests and a timeout.
+- A scraper that fails never closes listings. Only a source that loads fine and no longer shows a post can close it.
 - If a site blocks us, track it manually instead of fighting the block.

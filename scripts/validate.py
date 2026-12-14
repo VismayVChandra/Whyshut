@@ -13,6 +13,8 @@ import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from whyshut.scrapers import SCRAPERS  # noqa: E402
 
 REQUIRED = {"id", "org", "org_type", "kind", "url", "format", "cadence", "priority", "access", "last_checked"}
 ENUMS = {
@@ -43,6 +45,8 @@ def check_sources() -> list[str]:
                 errors.append(f"{sid}: {field}={s[field]!r} not in {sorted(map(str, allowed))}")
         if not str(s.get("url", "")).startswith("https://"):
             errors.append(f"{sid}: url should be https")
+        if s.get("scraper") and s["scraper"] not in SCRAPERS:
+            errors.append(f"{sid}: unknown scraper {s['scraper']!r} (have {sorted(SCRAPERS)})")
     by_p = Counter(s.get("priority") for s in sources)
     by_a = Counter(s.get("access") for s in sources)
     print(f"sources: {len(sources)} | by priority {dict(sorted(by_p.items()))} | by access {dict(by_a)}")

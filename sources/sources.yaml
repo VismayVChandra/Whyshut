@@ -16,6 +16,9 @@
 #   access        ok | blocked_403 | timeout   (result of a plain scripted GET on last_checked)
 #   last_checked  date of the last reachability check
 #   notes         anything a scraper author needs to know
+#   scraper       which scraper runs it (see whyshut/scrapers/__init__.py); no scraper = not automated yet
+#   scraper_options  settings for that scraper
+#   city          default city for listings from this source
 # ------------------------------------------------------------------
 
 sources:
@@ -37,6 +40,14 @@ sources:
       Static description of the schemes (UG/PG/PhD, up to 45 days, min 60% / 6.32 CGPA).
       Rarely changes; watch for edits to eligibility. Actual openings are on the
       Internship page below and on individual centre sites.
+    scraper: programme_page
+    scraper_options:
+      title: "ISRO Internship & Student Project Trainee Scheme"
+      summary: >
+        Internships of up to 45 days for UG, PG and PhD students who are Indian citizens, in
+        science and technology disciplines. Minimum 60% or 6.32 CGPA. Places are given by
+        individual ISRO centres based on available projects.
+      tags: [rolling, govt, space]
 
   - id: isro-internship-portal
     org: ISRO / Department of Space
@@ -47,17 +58,19 @@ sources:
     format: html
     cadence: rolling
     season: null
-    priority: 1
+    priority: 2
     access: ok
     last_checked: 2026-12-14
-    notes: Entry page for internship applications. Confirm structure while writing the scraper.
+    notes: >
+      A directory of internship pages for each ISRO centre (SAC, PRL, NRSC, VSSC, URSC/ISAC, SCL,
+      IIST, NARL, IIRS). It holds no openings itself. Wave 3: add each centre page as its own source.
 
   - id: isro-careers
     org: ISRO / Department of Space
     org_type: space
     programme: null
     kind: mixed
-    url: https://www.isro.gov.in/CareerOpportunities.html
+    url: https://www.isro.gov.in/ViewAllOpportunities.html
     format: html
     cadence: weekly
     season: null
@@ -65,9 +78,10 @@ sources:
     access: ok
     last_checked: 2026-12-14
     notes: >
-      Lists centre-wise recruitment pages (SAC, URSC, LPSC, SDSC, ICRB, NESAC ...),
-      each as its own *Recruitment<N>.html link. New link = new opening. Mostly jobs
-      and apprentices, sometimes JRF / project roles.
+      A table (Location | Post | Adv No | Opening date | Last date | details button) with
+      years of history. The scraper keeps only rows that are still open. Mostly jobs and
+      apprentices, sometimes JRF / project roles.
+    scraper: isro_table
 
   - id: drdo-vacancies
     org: DRDO
@@ -85,6 +99,10 @@ sources:
       Lab-wise posts: JRF, apprentices (graduate/diploma/ITI), walk-in interviews.
       The site redirects to a Hindi IDN domain; use the /drdo/en/ path explicitly.
       Each post is a detail page, usually with a PDF advertisement attached.
+      Many posts are for retired officials; the scraper filters those out.
+    scraper: drdo_cards
+    scraper_options:
+      pages: 2
 
   - id: barc-student-corner
     org: BARC
@@ -95,10 +113,12 @@ sources:
     format: html+pdf
     cadence: seasonal
     season: null
-    priority: 1
+    priority: 2
     access: ok
     last_checked: 2026-12-14
-    notes: Student programmes and project training notices.
+    notes: >
+      As of 2026-12-14 the page only links a PDF with the status of practical-training
+      applications. There are no openings to list yet, so it isn't automated.
 
   - id: barc-recruitment
     org: BARC
@@ -129,14 +149,17 @@ sources:
     last_checked: 2026-12-14
     notes: >
       surge.iitk.ac.in redirects here. The Apply button carries
-      data-closed-label="Applications Closed", which makes a handy open/closed signal.
+      data-closed-label="Applications Closed". The real switch is `APPLICATIONS_OPEN = true|false`
+      in js/main.js, which the scraper reads.
+    scraper: iitk_surge
+    city: Kanpur
 
   - id: iitm-announcements
     org: IIT Madras
     org_type: iit
     programme: Summer Fellowship Programme (and other announcements)
     kind: mixed
-    url: https://www.iitm.ac.in/announcements/summer-fellowship-2026
+    url: https://www.iitm.ac.in/
     format: html
     cadence: seasonal
     season: [Dec, Jan, Feb]
@@ -144,37 +167,44 @@ sources:
     access: ok
     last_checked: 2026-12-14
     notes: >
-      Summer fellowship announcement; the slug changes each year (summer-fellowship-<year>),
-      so the scraper should find it from the homepage announcements list. The dedicated
-      sfp.iitm.ac.in portal timed out on 2026-12-14.
+      Watches the homepage announcements list, because the summer fellowship slug changes
+      every year (summer-fellowship-<year>). The dedicated sfp.iitm.ac.in portal timed out on 2026-12-14.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: /announcements/
+    city: Chennai
 
   - id: iitm-project-positions
     org: IIT Madras
     org_type: iit
     programme: null
     kind: project_position
-    url: https://www.iitm.ac.in/careers/project-positions
-    format: html
+    url: https://icandsr.iitm.ac.in/careers/
+    format: js_app
     cadence: weekly
     season: null
-    priority: 1
+    priority: 2
     access: ok
     last_checked: 2026-12-14
-    notes: Project associate / JRF / research staff roles on sponsored projects.
+    notes: >
+      iitm.ac.in/careers/project-positions links to the IC&SR careers portal, a JavaScript app.
+      It needs Playwright, or the JSON API behind it.
 
   - id: iitd-jobs
     org: IIT Delhi
     org_type: iit
     programme: null
     kind: mixed
-    url: https://home.iitd.ac.in/jobs-iitd/index.html
-    format: html+pdf
+    url: https://ird.iitd.ac.in/proj_positions
+    format: js_app
     cadence: weekly
     season: null
-    priority: 1
+    priority: 2
     access: ok
     last_checked: 2026-12-14
-    notes: Jobs@IITD, which includes project positions advertised by faculty.
+    notes: >
+      Jobs@IITD (home.iitd.ac.in/jobs-iitd) is mostly faculty posts. Project positions are on the
+      IRD portal, a JavaScript app ("This website needs JavaScript"). It needs Playwright, or the JSON API behind it.
 
   - id: iith-careers
     org: IIT Hyderabad
@@ -245,7 +275,11 @@ sources:
     priority: 1
     access: ok
     last_checked: 2026-12-14
-    notes: Contract and project staff roles, high volume. Good test of de-duplication.
+    notes: >
+      A table: Post | Department | Advertisement (PDF and/or apply link) | Closing date |
+      Status (Open/Closed). Rows marked Closed are skipped.
+    scraper: iisc_table
+    city: Bengaluru
 
   - id: jncasr-announcements
     org: JNCASR
@@ -262,6 +296,10 @@ sources:
     notes: >
       Applications for SRFP 2027 and NE-SRFP 2027 were open on 2026-12-14. The announcement
       list also carries postdoc and project positions.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: /announcements/
+    city: Bengaluru
 
   - id: ncbs-careers
     org: NCBS

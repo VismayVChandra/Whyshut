@@ -24,8 +24,17 @@ deadlines first · light-touch scraping · student-built, free core feed.
 
 **Done when:** the source list and schema are agreed by the team.
 
-### Wave 1: The first feed (2–3 weeks)
-Scrapers for the priority-1 sources, running on a schedule (twice a day), with de-duplication. A website sorted by deadline, with search and filters and "new" / "closing soon" labels.
+### Wave 1: The first feed 🚧 (started 2026-12-14)
+- [x] Pipeline: polite fetcher, listing model, merge rules (first/last seen, safe closing), schema validation
+- [x] 7 automated sources: ISRO scheme + opportunities table, DRDO vacancies, IIT Kanpur SURGE, IIT Madras announcements, IISc project staff, JNCASR announcements
+- [x] Website: feed sorted by deadline, search, type and organisation filters, "closing soon" / "new" labels, filters you can share in the URL
+- [x] GitHub Actions: scrape twice a day, commit the data, deploy to Pages
+- [ ] Push to GitHub and turn on Pages
+- [ ] Playwright for JS portals: IIT Madras IC&SR careers, IIT Delhi IRD, IIT Hyderabad
+- [ ] Manual entries for blocked sources (IAS-INSA-NASI SRFP, IIT Gandhinagar SRIP, NITI Aayog)
+- [ ] Read deadlines from PDFs (DRDO, IISc advertisements)
+
+First run: 23 listings, 21 still live, 7/7 sources OK.
 **Done when:** friends use it instead of checking the sites themselves.
 
 ### Wave 2: Never miss a deadline (about 2 weeks)

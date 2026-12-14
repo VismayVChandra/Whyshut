@@ -40,6 +40,17 @@ Checked on **2026-12-14** with a plain scripted HTTP GET from this machine. Full
 5. **Seasonality matters.** Many summer programmes open from Nov to Feb, and JNCASR's is open right now.
    Launching Wave 1 by mid-January catches the peak season.
 
+## Wave 1 update (2026-12-14)
+
+Building the scrapers changed the pilot:
+- **Automated now (7):** ISRO internship scheme, ISRO opportunities table (`ViewAllOpportunities.html`),
+  DRDO vacancies, IIT Kanpur SURGE, IIT Madras announcements, IISc project staff, JNCASR announcements.
+- **Moved to priority 2:** IIT Madras project positions and IIT Delhi project positions are JavaScript apps
+  (IC&SR portal, IRD portal), so they need Playwright. The ISRO internship page is only a directory of centre pages.
+  BARC's student corner currently lists no openings.
+- Many announcement pages have **no deadline** and just link to an application portal. The feed says
+  "Deadline not listed" instead of guessing.
+
 ## Still to find
 - TIFR VSRP page (vsrp.tifr.res.in timed out)
 - IIT Bombay research internship page

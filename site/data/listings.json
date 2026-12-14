@@ -1,0 +1,696 @@
+{
+ "generated_at": "2026-12-14T08:46:14+05:30",
+ "count": 23,
+ "listings": [
+  {
+   "id": "drdo-vacancies:b7ce131cbef9",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "LRDE, Bengaluru",
+   "title": "LRDE, Bengaluru invites applications for engaging Apprentice Trainees for the FY 2026-27",
+   "programme": null,
+   "kind": "apprenticeship",
+   "summary": "Advertisement no. LRDE/APP-TRG/2026-27/W-1",
+   "location": null,
+   "opens_on": "2026-11-26",
+   "deadline": "2026-12-16",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/lrde-bengaluru-invites-applications-engaging-apprentice-trainees-fy-2026-27",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:99eeeba6c0a9",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "PXE, Chandipur",
+   "title": "PXE, Chandipur invites application for the post of Research Associate (RA) and Junior Research Fellowship (JRF)",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": "Advertisement no. PXE/HRD/RF/01/2026",
+   "location": null,
+   "opens_on": "2026-11-18",
+   "deadline": "2026-12-16",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/pxe-chandipur-invites-application-post-research-associate-ra-and-junior",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:025b01783be6",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "NSTL, VISAKHAPATNAM",
+   "title": "NSTL, VISAKHAPATNAM invites application for Apprenticeship Training to Graduate/Diploma/ITI candidates",
+   "programme": null,
+   "kind": "apprenticeship",
+   "summary": "Advertisement no. NSTL/ESTT/GAD/003/APPREN/OCT/2026",
+   "location": null,
+   "opens_on": "2026-12-02",
+   "deadline": "2026-12-18",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/nstl-visakhapatnam-invites-application-apprenticeship-training",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:018caa3887fd",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "SAG, Delhi",
+   "title": "SAG, Delhi invites UG & PG Engineering/Science Students for 6 Month Paid Internship",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Advertisement no. SAG/HR/4205/Paid_Internship/2026/02",
+   "location": null,
+   "opens_on": "2026-12-08",
+   "deadline": "2026-12-18",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/sag-delhi-invites-ug-pg-engineeringscience-students-6-month-paid-internship",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iisc-project-staff:26bf2bed142e",
+   "source_id": "iisc-project-staff",
+   "org": "IISc Bangalore",
+   "unit": "EE",
+   "title": "Research Associate-I",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-20",
+   "deadline_text": "20.12.2026",
+   "apply_url": null,
+   "source_url": "https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf",
+   "attachments": [
+    {
+     "url": "https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:fdf83f4ed7d0",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "DEAL, Dehradun",
+   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
+   "location": null,
+   "opens_on": "2026-11-27",
+   "deadline": "2026-12-27",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:72665bae278d",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "INMAS, Delhi",
+   "title": "INMAS, Delhi invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Advertisement no. INMAS/I.R.A.C./PAIDINTERNSHIP/2026/03",
+   "location": null,
+   "opens_on": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internship-pursuing-enggscience-ugpg",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:99724e786bcc",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "CHESS, Hyderabad",
+   "title": "CHESS, Hyderabad invite applications for engagement of Diploma and Graduate Engineers",
+   "programme": null,
+   "kind": "job",
+   "summary": "Advertisement no. CHESS/75/75500/APPR/Advt-4/2026",
+   "location": null,
+   "opens_on": "2026-12-10",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/chess-hyderabad-invite-applications-engagement-diploma-and-graduate-engineers",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iisc-project-staff:1cab8a7a107b",
+   "source_id": "iisc-project-staff",
+   "org": "IISc Bangalore",
+   "unit": "ODAA",
+   "title": "Officer and Executive positions",
+   "programme": null,
+   "kind": "job",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-31",
+   "deadline_text": "31.12.2026",
+   "apply_url": "https://odaa.iisc.ac.in/jobs-at-odaa/",
+   "source_url": "https://www.iisc.ac.in/wp-content/uploads/2026/12/ODAA-IISc-Job-Advertisement_Officer_Executive.pdf",
+   "attachments": [
+    {
+     "url": "https://www.iisc.ac.in/wp-content/uploads/2026/12/ODAA-IISc-Job-Advertisement_Officer_Executive.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:bc91fb6f86c7",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "ARDE, Pune",
+   "title": "ARDE, Pune invites online applications from eligible Graduate, Diploma holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+   "programme": null,
+   "kind": "apprenticeship",
+   "summary": "Advertisement no. ARDE/HRD/NATS/2027/01",
+   "location": null,
+   "opens_on": "2026-12-09",
+   "deadline": "2027-01-01",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:85c3cf9a941e",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "ARDE, Pune",
+   "title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+   "programme": null,
+   "kind": "apprenticeship",
+   "summary": "Advertisement no. ARDE/HRD/NAPS/2027/01",
+   "location": null,
+   "opens_on": "2026-12-09",
+   "deadline": "2027-01-01",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:2b52b7e164d3",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "DRDE, Gwailor",
+   "title": "DRDE, Gwailor invites eligible candidates for walk-in-interview for the Selection of JRF with CSIR/UGC/DBT/ICMR Fellowship Holder",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": "Advertisement no. DRDE/HRD-15 (B)/JRF/2026-27/02",
+   "location": null,
+   "opens_on": "2026-12-01",
+   "deadline": "2027-01-06",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwailor-invites-eligible-candidates-walk-interview-selection-jrf",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:a6c4201ad8af",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "DRDE, Gwalior",
+   "title": "DRDE, Gwalior invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": "Advertisement no.  ",
+   "location": null,
+   "opens_on": "2026-11-25",
+   "deadline": "2027-01-06",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwalior-invites-applications-walk-interview-award-junior-research-fellow",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:6a136add4a20",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "CABS, Bengaluru",
+   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": "Advertisement no. CABS/JRF/2027/01",
+   "location": null,
+   "opens_on": "2026-11-27",
+   "deadline": "2027-01-29",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "drdo-vacancies:306b5b04f234",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": null,
+   "title": "CEPTAM-11 Advertisement for the post of STA-B and Technician-A",
+   "programme": null,
+   "kind": "job",
+   "summary": "Advertisement no. CEPTAM-11",
+   "location": null,
+   "opens_on": "2025-12-11",
+   "deadline": "2027-03-31",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/ceptam-11-advertisement-post-sta-b-and-technician",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "isro-careers:5be106c83921",
+   "source_id": "isro-careers",
+   "org": "ISRO / Department of Space",
+   "unit": "Department of Space (DOS)",
+   "title": "Application for the posts of Group-A and Group-B",
+   "programme": null,
+   "kind": "job",
+   "summary": "Advertisement no. A.26011/1/2025-I",
+   "location": null,
+   "opens_on": "2026-10-15",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.isro.gov.in/DOSRecruitment10.html",
+   "attachments": [],
+   "tags": [
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "isro-internship-scheme:a10837df565a",
+   "source_id": "isro-internship-scheme",
+   "org": "ISRO / Department of Space",
+   "unit": null,
+   "title": "ISRO Internship & Student Project Trainee Scheme",
+   "programme": "DoS/ISRO Internship & Student Project Trainee Schemes",
+   "kind": "internship",
+   "summary": "Internships of up to 45 days for UG, PG and PhD students who are Indian citizens, in science and technology disciplines. Minimum 60% or 6.32 CGPA. Places are given by individual ISRO centres based on available projects.\n",
+   "location": null,
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.isro.gov.in/InternshipAndProjects.html",
+   "attachments": [],
+   "tags": [
+    "govt",
+    "rolling",
+    "space"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "isro-careers:9093298fba65",
+   "source_id": "isro-careers",
+   "org": "ISRO / Department of Space",
+   "unit": "Department of Space (DOS)",
+   "title": "Recruitment to the post of Accounts Officer (Finance)",
+   "programme": null,
+   "kind": "job",
+   "summary": "Advertisement no. A.26012/1/2023-I (Vol.II)",
+   "location": null,
+   "opens_on": "2026-10-26",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.isro.gov.in/DOSRecruitment11.html",
+   "attachments": [],
+   "tags": [
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "jncasr-announcements:a657558dc027",
+   "source_id": "jncasr-announcements",
+   "org": "JNCASR",
+   "unit": null,
+   "title": "Advertisement for the Post-doc position in RAL Project",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.jncasr.ac.in/announcements/advertisement-post-doc-position-ral-project-0",
+   "attachments": [
+    {
+     "url": "https://www.jncasr.ac.in/sites/default/files/2026-12/RAL-Advt-Post%20doc_0.pdf",
+     "label": "RAL-Advt-Post doc_0.pdf"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "jncasr-announcements:84a5cc344b69",
+   "source_id": "jncasr-announcements",
+   "org": "JNCASR",
+   "unit": null,
+   "title": "Applications for (NE‑SRFP) 2027 opened",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": "https://nesrf.aitchnu.tech/landing",
+   "source_url": "https://www.jncasr.ac.in/announcements/applications-ne-srfp-2027-opened",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "jncasr-announcements:5d2583c3baa7",
+   "source_id": "jncasr-announcements",
+   "org": "JNCASR",
+   "unit": null,
+   "title": "Applications for SRFP 2027 opened",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": "https://srfp.aitchnu.tech/landing",
+   "source_url": "https://www.jncasr.ac.in/announcements/applications-srfp-2027-opened",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iisc-project-staff:def5cb7518ad",
+   "source_id": "iisc-project-staff",
+   "org": "IISc Bangalore",
+   "unit": "CeNSE",
+   "title": "Technology Manager (Systems Engineer)",
+   "programme": null,
+   "kind": "job",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-11",
+   "deadline_text": "11.12.2026",
+   "apply_url": null,
+   "source_url": "https://www.iisc.ac.in/wp-content/uploads/2026/11/JD_Technology-Manager-Systems-Engineer_PASF.pdf",
+   "attachments": [
+    {
+     "url": "https://www.iisc.ac.in/wp-content/uploads/2026/11/JD_Technology-Manager-Systems-Engineer_PASF.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iitk-surge:4ae557436dc5",
+   "source_id": "iitk-surge",
+   "org": "IIT Kanpur",
+   "unit": null,
+   "title": "SURGE: Summer Undergraduate Research Programme at IIT Kanpur",
+   "programme": "SURGE",
+   "kind": "internship",
+   "summary": "Summer research programme for undergraduates at IIT Kanpur. Projects run in May-July; see the official page for topics and fees.",
+   "location": {
+    "city": "Kanpur",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://iitk.ac.in/ooa/surge/",
+   "attachments": [],
+   "tags": [
+    "research",
+    "summer",
+    "ug"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-14T08:46:14+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  }
+ ]
+}

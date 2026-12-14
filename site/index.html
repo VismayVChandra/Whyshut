@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whyshut: openings the job sites miss</title>
+  <meta name="description" content="Internships, fellowships and project roles from IITs, ISRO, DRDO, IISc and more, in one feed with deadlines.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1 class="brand">Whyshut<span>!?</span></h1>
+      <p class="tag">Internships, fellowships and project roles from institute websites, the ones that never reach the job platforms.</p>
+      <p class="meta" id="meta">Loading…</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Filters">
+      <input id="q" type="search" placeholder="Search: JRF, Bengaluru, summer, DRDO…" aria-label="Search listings">
+      <div class="chips" id="kinds" role="group" aria-label="Type"></div>
+      <div class="row">
+        <select id="org" aria-label="Organisation"><option value="">All organisations</option></select>
+        <label class="toggle"><input type="checkbox" id="showClosed"> Show closed</label>
+      </div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <ol class="list" id="list"></ol>
+    <p class="empty" id="empty" hidden>Nothing matches. Try clearing a filter.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <details>
+      <summary>Sources we watch</summary>
+      <ul id="health"></ul>
+    </details>
+    <p>Always check the official notice before applying. Whyshut only links to it and may miss details.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
