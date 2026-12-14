@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: LPSC (ISRO)
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:lpsc-internship-1dbaeb7bc258@whyshut
+DTSTAMP:20261214T052517Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: LPSC (ISRO) Internship: summer block
+DESCRIPTION:LPSC (ISRO)\nOfficial notice: https://www.lpsc.gov.in/Internshi
+ p.html\nAlways check the official notice before applying.
+URL:https://www.lpsc.gov.in/Internship.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: LPSC (ISRO) Internship: summer block
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: LPSC (ISRO) Internship: summer block
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lpsc-internship-1dbaeb7bc258-opens@whyshut
+DTSTAMP:20261214T052517Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Applications open: LPSC (ISRO) Internship: summer block
+DESCRIPTION:LPSC (ISRO)\nOfficial notice: https://www.lpsc.gov.in/Internshi
+ p.html\nAlways check the official notice before applying.
+URL:https://www.lpsc.gov.in/Internship.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Applications open today: LPSC (ISRO) Internship: summer block
+END:VALARM
+END:VEVENT
+END:VCALENDAR

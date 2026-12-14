@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T10:53:04+05:30",
- "count": 74,
+ "generated_at": "2026-12-14T10:55:17+05:30",
+ "count": 97,
  "listings": [
   {
    "id": "iitd-jobs:e1ffc605e3e1",
@@ -30,7 +30,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -66,7 +66,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -102,7 +102,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -138,7 +138,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -175,7 +175,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -211,7 +211,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -247,7 +247,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -283,7 +283,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -370,7 +370,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -406,7 +406,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -435,7 +435,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -464,7 +464,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -493,7 +493,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -529,7 +529,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -565,7 +565,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -601,7 +601,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -695,7 +695,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -731,7 +731,91 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:97d92ce0cd2e",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Appointment of Library Trainee at the Central Library",
+   "programme": null,
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-04",
+   "deadline": "2026-12-18",
+   "deadline_text": "extended till 18/12/2026 ) ************************************************* Appointment of L",
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/appointment-of-library-trainee-at-the-central-library",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:8ec35c3e42cf",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Non-Teaching Positions",
+   "programme": null,
+   "kind": "other",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-18",
+   "deadline_text": "extended till 18/12/2026 ) ***************************************************** Appointment",
+   "apply_url": "https://recruitment.nitk.ac.in/",
+   "source_url": "https://www.nitk.ac.in/recruitment-notification-for-non-teaching-positions",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -760,7 +844,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -794,7 +878,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -830,7 +914,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -866,7 +950,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -895,7 +979,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -931,7 +1015,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -967,7 +1051,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1003,7 +1087,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1039,7 +1123,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1075,7 +1159,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1111,7 +1195,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1147,7 +1231,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1183,7 +1267,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1212,7 +1296,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1248,7 +1332,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1282,7 +1366,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1347,7 +1431,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1434,7 +1518,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1468,7 +1552,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1497,7 +1581,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1526,7 +1610,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1562,7 +1646,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1745,6 +1829,169 @@
    }
   },
   {
+   "id": "lpsc-internship:1dbaeb7bc258",
+   "source_id": "lpsc-internship",
+   "org": "LPSC (ISRO)",
+   "unit": null,
+   "title": "LPSC (ISRO) Internship: summer block",
+   "programme": "LPSC Internship",
+   "kind": "internship",
+   "summary": "Internships at ISRO's Liquid Propulsion Systems Centre for Indian citizens studying science or technology relevant to DOS/ISRO programmes. Places depend on available facilities.\n",
+   "location": {
+    "city": "Thiruvananthapuram",
+    "mode": "onsite"
+   },
+   "opens_on": "2027-02-16",
+   "deadline": "2027-03-15",
+   "deadline_text": "Application window published on the official page",
+   "apply_url": null,
+   "source_url": "https://www.lpsc.gov.in/Internship.html",
+   "attachments": [],
+   "tags": [
+    "space",
+    "summer"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "upcoming",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iist-internship:25eb1798c500",
+   "source_id": "iist-internship",
+   "org": "IIST (Department of Space)",
+   "unit": null,
+   "title": "IIST internships: summer and year-round",
+   "programme": "IIST Internship",
+   "kind": "internship",
+   "summary": "The Indian Institute of Space Science and Technology offers summer internships, year-round internships and projects to students from other institutions. See the page for how to apply.\n",
+   "location": {
+    "city": "Thiruvananthapuram",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.iist.ac.in/summer-internship",
+   "attachments": [],
+   "tags": [
+    "rolling",
+    "space"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iitbbs-summer-internship:5a21703e2cde",
+   "source_id": "iitbbs-summer-internship",
+   "org": "IIT Bhubaneswar",
+   "unit": null,
+   "title": "IIT Bhubaneswar Summer Internship",
+   "programme": "IIT Bhubaneswar Summer Internship",
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "Last cycle closed on 15 Apr 2026. Watch for the next call. The call usually comes out around March.",
+   "apply_url": null,
+   "source_url": "https://www.iitbbs.ac.in/index.php/home/academics/internship-programme/",
+   "attachments": [],
+   "tags": [
+    "next-cycle",
+    "research",
+    "summer"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iitbbs-winter-internship:440d595f9d19",
+   "source_id": "iitbbs-winter-internship",
+   "org": "IIT Bhubaneswar",
+   "unit": null,
+   "title": "IIT Bhubaneswar Winter Internship",
+   "programme": "IIT Bhubaneswar Winter Internship",
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "Last cycle closed on 07 Nov 2026. Watch for the next call. The call usually comes out around October.",
+   "apply_url": null,
+   "source_url": "https://www.iitbbs.ac.in/index.php/home/academics/iit-bhubaneswar-winter-internship/",
+   "attachments": [],
+   "tags": [
+    "next-cycle",
+    "research",
+    "winter"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iitb-research-internship:5fba77a88908",
+   "source_id": "iitb-research-internship",
+   "org": "IIT Bombay",
+   "unit": null,
+   "title": "IIT Bombay Research Internship Award (4–6 months)",
+   "programme": "IITB Research Internship Award",
+   "kind": "internship",
+   "summary": "Full-time research internships on specific IIT Bombay projects, for 4 to 6 months, with a monthly stipend.",
+   "location": {
+    "city": "Mumbai",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "Last cycle closed on 29 Sep 2026. Watch for the next call. The call usually comes out around August.",
+   "apply_url": null,
+   "source_url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
+   "attachments": [],
+   "tags": [
+    "long-term",
+    "next-cycle",
+    "research"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
    "id": "iitg-project-positions:683c250f829a",
    "source_id": "iitg-project-positions",
    "org": "IIT Guwahati",
@@ -1765,7 +2012,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1794,7 +2041,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1823,7 +2070,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1852,7 +2099,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1881,7 +2128,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1910,7 +2157,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1938,7 +2185,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1968,7 +2215,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1996,7 +2243,73 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iucaa-home:077d065667cb",
+   "source_id": "iucaa-home",
+   "org": "IUCAA",
+   "unit": null,
+   "title": "IUCAA Vacation Students' Programme (astronomy & astrophysics)",
+   "programme": "Vacation Students' Programme",
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Pune",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "Last cycle closed on 06 Apr 2026. Watch for the next call. The call usually comes out around March.",
+   "apply_url": null,
+   "source_url": "https://www.iucaa.in/en/education/summer-winter-programmes/vacation-students-programme",
+   "attachments": [],
+   "tags": [
+    "astronomy",
+    "next-cycle",
+    "research",
+    "summer"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iia-vsp:8cb168702e83",
+   "source_id": "iia-vsp",
+   "org": "Indian Institute of Astrophysics",
+   "unit": null,
+   "title": "IIA Visiting Students Program: astronomy internships",
+   "programme": "Visiting Students Program (VSP)",
+   "kind": "internship",
+   "summary": "Undergraduate, Masters and graduate research projects in astronomy and astrophysics at IIA.",
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.iiap.res.in/opportunities/visiting-students/internships/",
+   "attachments": [],
+   "tags": [
+    "astronomy",
+    "research"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2025,7 +2338,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2054,7 +2367,485 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:6255e64a822d",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for Junior Research Fellow (JRF) (Contractual)",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-08",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-junior-research-fellow-jrf-contractual",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:ad2a2728a076",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for Project Research Scientist I (Non-Medical)",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-11-18",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-project-research-scientist-i-non-medical",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:ff21acd3b695",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for student Internship",
+   "programme": null,
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-11-03",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-student-internship%204-11-2026",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:81f37a157b00",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for the Post of Project Assistant",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-10-23",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-the-postn-of-project-assistant-",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:826a63fd510c",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for the position of Project Associate",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-11-09",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-the-postition-of-project-associate",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:d660408e65ff",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for the post of Junior Research Fellow(JRF) in CSE dept.",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-11-27",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-the-post-of-junior-research-fellowjrf-in-cse-dept",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:d68c3d7b5640",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for the post of Project Intern(Adaptive Nebuliser Project)",
+   "programme": null,
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-11-09",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-the-post-of-project-internadaptive-nebuliser-project",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:9cfcd7496a69",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for the post of Project Technical Staff (ICMR project)",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-10-27",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-the-post-of-project-technical-staff-icmr-project",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:e7adbd02fe7f",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Advertisement for the post of Research Assistant & Project Intern",
+   "programme": null,
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-11-09",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/advertisement-for-the-post-of-research-assistant--project-intern-",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:fc6d0e1e4a66",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Non Teaching Staff Recruitment",
+   "programme": null,
+   "kind": "job",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "http://recruitment.nitk.ac.in/",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:7c1dcc12a9c4",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Recruitment of Civil Engineer ( Diploma/Graduate) on Contract",
+   "programme": null,
+   "kind": "job",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-10-30",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/recruitment-of-civil-engineer--diplomagraduate-on-contract-",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "nitk-announcements:09abd9bc1238",
+   "source_id": "nitk-announcements",
+   "org": "NIT Karnataka, Surathkal",
+   "unit": null,
+   "title": "Visvesvaraya PhD Scheme Phase II: Post-Doctoral Fellowship recruitment",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Surathkal",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-10",
+   "deadline": null,
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://www.nitk.ac.in/visvesvaraya-phd-scheme-phase-ii-post-doctoral-fellowship-recruitment",
+   "attachments": [
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf",
+     "label": "Institute Brochure"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9416/Organisation_Structure.pdf",
+     "label": "Organizational Chart"
+    },
+    {
+     "url": "https://www.nitk.ac.in/document/attachments/9915/NITK_BWC_members_%28as_on_14.07.2026%29.pdf",
+     "label": "Building and Works Committee"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2083,7 +2874,75 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "prl-summer-internship:ed993e1bf34c",
+   "source_id": "prl-summer-internship",
+   "org": "PRL (ISRO), Ahmedabad",
+   "unit": null,
+   "title": "PRL Summer Internship Programme",
+   "programme": "PRL Summer Internship Programme",
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Ahmedabad",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "Last cycle closed on 03 Apr 2026. Watch for the next call.",
+   "apply_url": null,
+   "source_url": "https://www.prl.res.in/prl-eng/opportunities/summer_internship_program",
+   "attachments": [],
+   "tags": [
+    "next-cycle",
+    "research",
+    "space",
+    "summer"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "tifr-cam-internship:e7f6b05291b1",
+   "source_id": "tifr-cam-internship",
+   "org": "TIFR Centre for Applicable Mathematics",
+   "unit": null,
+   "title": "TIFR-CAM Summer Student Research Programme (mathematics)",
+   "programme": "Summer Student Research Programme",
+   "kind": "internship",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "Last cycle closed on 29 Mar 2026. Watch for the next call. The call usually comes out around February.",
+   "apply_url": null,
+   "source_url": "https://www.math.tifrbng.res.in/academic/internships",
+   "attachments": [],
+   "tags": [
+    "mathematics",
+    "next-cycle",
+    "research",
+    "summer"
+   ],
+   "first_seen": "2026-12-14T10:55:17+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2150,7 +3009,7 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-14T10:00:13+05:30",
+   "last_seen": "2026-12-14T10:55:17+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",
