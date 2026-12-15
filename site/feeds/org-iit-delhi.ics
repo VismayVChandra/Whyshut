@@ -10,194 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iitd-jobs-e1ffc605e3e1@whyshut
-DTSTAMP:20261214T163834Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: Project position: Center of Excellence: Raman Technology 
- Diagnostics INDIA
-DESCRIPTION:IIT Delhi · Department of Physics\nOfficial notice: https://ir
- d.iitd.ac.in/api/uploadsProjectPositions/project_position_1796192828532_eh
- ch5rt-cc2a0768.pdf\nAlways check the official notice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 6192828532_ehch5rt-cc2a0768.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Center of Excellence: Raman Tech
- nology Diagnostics INDIA
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Center of Excellence: Raman Technol
- ogy Diagnostics INDIA
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-2e218e36f84b@whyshut
-DTSTAMP:20261214T163834Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: Project position: Developing Digital Public Infrastructur
- e for Social Good. (
-DESCRIPTION:IIT Delhi · Department of Computer Science & Engineering\nOffi
- cial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_po
- sition_1795762509314_wb6lzu0-54766eda.pdf\nAlways check the official notic
- e before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 5762509314_wb6lzu0-54766eda.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Developing Digital Public Infras
- tructure for Social Good. (
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Developing Digital Public Infrastru
- cture for Social Good. (
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-918d5322e87b@whyshut
-DTSTAMP:20261214T163834Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: Project position: MI Project for operating DDF budget at 
- Civil Engg. deptt
-DESCRIPTION:IIT Delhi · Department of Civil Engineering\nOfficial notice: 
- https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179576
- 2981331_xzgyo0g-655042f2.pdf\nAlways check the official notice before appl
- ying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 5762981331_xzgyo0g-655042f2.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: MI Project for operating DDF bud
- get at Civil Engg. deptt
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: MI Project for operating DDF budget
-  at Civil Engg. deptt
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-36aca838fa50@whyshut
-DTSTAMP:20261214T163834Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: Project position: Maintenance of the Network facilities a
- t the IIT Delhi
-DESCRIPTION:IIT Delhi · Computer Services Centre\nOfficial notice: https:/
- /ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1795761800726
- _mg5we1l-b3b48e40.pdf\nAlways check the official notice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 5761800726_mg5we1l-b3b48e40.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Maintenance of the Network facil
- ities at the IIT Delhi
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Maintenance of the Network faciliti
- es at the IIT Delhi
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-1eda85a37c76@whyshut
-DTSTAMP:20261214T163834Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: Project position: Namah - A platform for translation of M
- edTech Products
-DESCRIPTION:IIT Delhi · Centre for Biomedical Engineering\nOfficial notice
- : https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796
- 124740153_xabi3jh-a15fbf34.pdf\nAlways check the official notice before ap
- plying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 6124740153_xabi3jh-a15fbf34.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Namah - A platform for translati
- on of MedTech Products
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Namah - A platform for translation 
- of MedTech Products
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-18c2cdad81b7@whyshut
-DTSTAMP:20261214T163834Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: Project position: Predicting Microbial Response to Geneti
- c and Environmental Perturbations
-DESCRIPTION:IIT Delhi · Dept. of Biochemical Engineering & Biotechnology\n
- Official notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/projec
- t_position_1796193323674_v6iw361-31be29e4.pdf\nAlways check the official n
- otice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 6193323674_v6iw361-31be29e4.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Predicting Microbial Response to
-  Genetic and Environmental Per
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Predicting Microbial Response to Ge
- netic and Environmental Per
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-8ce8e2a74f3e@whyshut
-DTSTAMP:20261214T163834Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: Project position: Record of staff hired by IRD to work un
- der GATE/JAM Office
-DESCRIPTION:IIT Delhi · G.A.T.E. Office\nOfficial notice: https://ird.iitd
- .ac.in/api/uploadsProjectPositions/project_position_1796121979166_xljxrcm-
- 5a13dc6b.pdf\nAlways check the official notice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 6121979166_xljxrcm-5a13dc6b.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Record of staff hired by IRD to 
- work under GATE/JAM Office
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Record of staff hired by IRD to wor
- k under GATE/JAM Office
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iitd-jobs-670d0a171d4a@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Development of an Indigenous Low-Cost D
@@ -224,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e20f2db5c406@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Dual-responive non-invasivehigh-through
@@ -251,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3f48e7e99520@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
@@ -278,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d6be203f8516@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Centre for Academic Communication
@@ -303,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-34f42d67d324@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -329,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-74135329e4cb@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
@@ -355,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-7869d0675858@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
@@ -382,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3b266b634653@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: National Facility for High Temperature 
@@ -409,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-56cc59e4c176@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Building new science to monitor and pre
@@ -436,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e0c690fd291a@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Synthesis of C-103 alloy powders and it
@@ -463,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20261214T163834Z
+DTSTAMP:20261215T165139Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
