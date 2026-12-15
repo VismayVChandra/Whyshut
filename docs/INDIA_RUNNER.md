@@ -8,7 +8,7 @@ other source.
 ```
 India machine (6:00 am / 6:00 pm IST)          GitHub
   python -m whyshut.remote --push  ──push──▶  state/remote/drdo-vacancies.json
-                                               └─▶ quick publish: site, feeds and API updated
+                                               └─▶ full scrape: every source, site, feeds and API updated
 ```
 
 - Which sources: those with `runs_on: india` in `sources/sources.yaml` (now only `drdo-vacancies`).
@@ -16,6 +16,8 @@ India machine (6:00 am / 6:00 pm IST)          GitHub
 - If the machine stops reporting for 36 hours, the source counts as failing and the usual
   "Scraper broken" issue opens. When it comes back, the issue closes by itself.
 - It pulls before each run, so fixes to scrapers reach it automatically.
+- Each push starts a full scrape of every source, so the machine is also a backup clock:
+  if GitHub skips a scheduled run (it sometimes does), the site still updates twice a day.
 
 ## What you need
 

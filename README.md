@@ -25,7 +25,8 @@ GitHub Actions runs the scrapers at about 06:47 and 18:47 IST (GitHub can start 
 It also runs on every push to `main`: a **full scrape** if scrapers or `sources/sources.yaml` changed (new sources go live
 within minutes), otherwise a **quick publish** (site, tips, manual entries) without scraping. You never need to run it by hand.
 DRDO blocks connections from abroad, so it is scraped by a small machine in India that pushes its results
-(`python -m whyshut.remote --push`, setup in [docs/INDIA_RUNNER.md](docs/INDIA_RUNNER.md)).
+(`python -m whyshut.remote --push`, setup in [docs/INDIA_RUNNER.md](docs/INDIA_RUNNER.md)). Each of its pushes
+also starts a full scrape, so it is a backup clock for the days GitHub skips a scheduled run.
 
 ## Run it locally
 
