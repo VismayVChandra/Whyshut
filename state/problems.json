@@ -1,11 +1,1 @@
-[
- {
-  "source_id": "iitd-jobs",
-  "org": "IIT Delhi",
-  "url": "https://ird.iitd.ac.in/current-openings",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 3 runs in a row. Last error: ConnectTimeout: timed out",
-  "last_ok": "2026-12-14T22:08:34+05:30"
- }
-]
+[]

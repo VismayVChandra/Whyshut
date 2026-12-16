@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitd-jobs-670d0a171d4a@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Development of an Indigenous Low-Cost D
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e20f2db5c406@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Dual-responive non-invasivehigh-through
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3f48e7e99520@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d6be203f8516@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Centre for Academic Communication
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-34f42d67d324@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -142,17 +142,17 @@ DESCRIPTION:Last day: Project position: Development of On-Demand Single Pho
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:iitd-jobs-74135329e4cb@whyshut
-DTSTAMP:20261215T170100Z
+UID:iitd-jobs-1954f34316ff@whyshut
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
   porous material-modified electrodes
 DESCRIPTION:IIT Delhi · Department of Chemistry\nOfficial notice: https://
- ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796904197871_
- k72vmhq-2bb1dc3f.pdf\nAlways check the official notice before applying.
+ ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797318004400_
+ sy492tj-b291b0c6.pdf\nAlways check the official notice before applying.
 URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 6904197871_k72vmhq-2bb1dc3f.pdf
+ 7318004400_sy492tj-b291b0c6.pdf
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -169,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-7869d0675858@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
@@ -196,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3b266b634653@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: National Facility for High Temperature 
@@ -223,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-56cc59e4c176@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Building new science to monitor and pre
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e0c690fd291a@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Synthesis of C-103 alloy powders and it
@@ -276,8 +276,61 @@ DESCRIPTION:Last day: Project position: Synthesis of C-103 alloy powders an
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-d9511fe73643@whyshut
+DTSTAMP:20261216T033123Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Project position: Expansion and Scale-up of Medtech Innov
+ ation Training Programme: School of International Biodesign (Si
+DESCRIPTION:IIT Delhi · Centre for Biomedical Engineering\nOfficial notice
+ : https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797
+ 319146278_6et81pt-0ffd8235.pdf\nAlways check the official notice before ap
+ plying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7319146278_6et81pt-0ffd8235.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Expansion and Scale-up of Medtec
+ h Innovation Training Programm
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Expansion and Scale-up of Medtech I
+ nnovation Training Programm
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-53fa89c7c432@whyshut
+DTSTAMP:20261216T033123Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Project position: Investigation of the role of an ionizin
+ g radiation-induced small RNA DrsS in Mn (II) homeostasis in De
+DESCRIPTION:IIT Delhi · Department of Chemistry\nOfficial notice: https://
+ ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797318335856_
+ ddrflau-935ae51b.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7318335856_ddrflau-935ae51b.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Investigation of the role of an 
+ ionizing radiation-induced sma
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Investigation of the role of an ion
+ izing radiation-induced sma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20261215T170100Z
+DTSTAMP:20261216T033123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 

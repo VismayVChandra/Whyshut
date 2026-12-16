@@ -9,32 +9,4 @@ X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
 X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:iitg-project-positions-793f9b0f1acf@whyshut
-DTSTAMP:20261215T170100Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: Advertisement for Project Positions in the Department Mat
- hematics \, IIT Guwahati. (MATHPDRxDST1119DBDE002_TSA(Hybrid)_43
-DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
- _details.php?p=4605/advertisement-for-project-positions-in-the-department-
- mathematics-iit-guwahati-mathpdrxdst1119dbde002-tsa-hybrid-4305-\nAlways c
- heck the official notice before applying.
-URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4605/advertisement-for-p
- roject-positions-in-the-department-mathematics-iit-guwahati-mathpdrxdst111
- 9dbde002-tsa-hybrid-4305-
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for Project Positions in the Departm
- ent Mathematics \, IIT Guwahati
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for Project Positions in the Department
-  Mathematics \, IIT Guwahati
-END:VALARM
-END:VEVENT
 END:VCALENDAR

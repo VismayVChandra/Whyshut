@@ -14,7 +14,7 @@
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
-  "deadlines": 13
+  "deadlines": 12
  },
  {
   "slug": "kind-internship",
@@ -38,7 +38,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 26
+  "deadlines": 27
  },
  {
   "slug": "org-drdo",
@@ -80,13 +80,13 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 11
+  "deadlines": 13
  },
  {
   "slug": "org-iit-guwahati",
   "title": "IIT Guwahati",
   "org": "IIT Guwahati",
-  "deadlines": 1
+  "deadlines": 0
  },
  {
   "slug": "org-iit-hyderabad",
@@ -104,7 +104,7 @@
   "slug": "org-iit-madras",
   "title": "IIT Madras",
   "org": "IIT Madras",
-  "deadlines": 13
+  "deadlines": 12
  },
  {
   "slug": "org-isro-department-of-space",
