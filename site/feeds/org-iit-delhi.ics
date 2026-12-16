@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitd-jobs-670d0a171d4a@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Development of an Indigenous Low-Cost D
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e20f2db5c406@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Dual-responive non-invasivehigh-through
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3f48e7e99520@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d6be203f8516@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Centre for Academic Communication
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-34f42d67d324@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -143,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-1954f34316ff@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
@@ -169,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-7869d0675858@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
@@ -196,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3b266b634653@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: National Facility for High Temperature 
@@ -223,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-56cc59e4c176@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Building new science to monitor and pre
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e0c690fd291a@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Synthesis of C-103 alloy powders and it
@@ -276,8 +276,62 @@ DESCRIPTION:Last day: Project position: Synthesis of C-103 alloy powders an
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-58502e3b16a5@whyshut
+DTSTAMP:20261216T122635Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Project position: Municipal Solid Waste Management: A Mul
+ tifaceted Approach Based on Circularity
+DESCRIPTION:IIT Delhi · Centre for Rural Development & Technology (CRDT)\n
+ Official notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/projec
+ t_position_1797418401684_kkgqbsl-6af03f5c.pdf\nAlways check the official n
+ otice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7418401684_kkgqbsl-6af03f5c.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Municipal Solid Waste Management
+ : A Multifaceted Approach Base
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Municipal Solid Waste Management: A
+  Multifaceted Approach Base
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-641144f57611@whyshut
+DTSTAMP:20261216T122635Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Project position: Design and Development of Light-weight 
+ and Smart Composite Pressure Vessels for Enhancing Safety in Hy
+DESCRIPTION:IIT Delhi · Department of Textile & Fibre Engineering\nOfficia
+ l notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_posit
+ ion_1797419623018_9ggyswu-010f35ca.pdf\nAlways check the official notice b
+ efore applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7419623018_9ggyswu-010f35ca.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Design and Development of Light-
+ weight and Smart Composite Pre
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Design and Development of Light-wei
+ ght and Smart Composite Pre
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-d9511fe73643@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Expansion and Scale-up of Medtech Innov
@@ -304,7 +358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-53fa89c7c432@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Investigation of the role of an ionizin
@@ -329,8 +383,35 @@ DESCRIPTION:Last day: Project position: Investigation of the role of an ion
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-c7bbaa2af3dc@whyshut
+DTSTAMP:20261216T122635Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Project position: A Circular Approach for the Development
+  of Durable Antibacterial and Moisture Management Polyester Fib
+DESCRIPTION:IIT Delhi · Department of Textile & Fibre Engineering\nOfficia
+ l notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_posit
+ ion_1797400390735_2i82tzo-bef6bd23.pdf\nAlways check the official notice b
+ efore applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7400390735_2i82tzo-bef6bd23.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: A Circular Approach for the Deve
+ lopment of Durable Antibacteri
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: A Circular Approach for the Develop
+ ment of Durable Antibacteri
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20261216T033123Z
+DTSTAMP:20261216T122635Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
@@ -353,6 +434,32 @@ ACTION:DISPLAY
 TRIGGER:-PT15H
 DESCRIPTION:Last day: Project position: Development of flexible supercapaci
  tor components from textile
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-721d08748b86@whyshut
+DTSTAMP:20261216T122635Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Project position: Academic Exchange for examining develop
+ ment compatible pathways to achieve Net-Zero in India
+DESCRIPTION:IIT Delhi · School of Public Policy\nOfficial notice: https://
+ ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797419181318_
+ rrn967u-89e8bba2.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7419181318_rrn967u-89e8bba2.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Academic Exchange for examining 
+ development compatible pathway
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Academic Exchange for examining dev
+ elopment compatible pathway
 END:VALARM
 END:VEVENT
 END:VCALENDAR

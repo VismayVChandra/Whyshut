@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T09:01:23+05:30",
+ "checked_at": "2026-12-16T17:56:35+05:30",
  "sources": [
   {
    "source_id": "isro-internship-scheme",
@@ -8,12 +8,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 0.4,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 0.6,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "isro-careers",
@@ -22,12 +22,12 @@
    "status": "ok",
    "items": 2,
    "invalid": 0,
-   "seconds": 2.3,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 1.9,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "drdo-vacancies",
@@ -38,11 +38,11 @@
    "items": 13,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitk-surge",
@@ -51,12 +51,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.7,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 1.9,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitm-announcements",
@@ -65,12 +65,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 2.6,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.4,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitm-project-positions",
@@ -79,26 +79,26 @@
    "status": "ok",
    "items": 12,
    "invalid": 0,
-   "seconds": 2.3,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 1.9,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitd-jobs",
    "org": "IIT Delhi",
    "scraper": "iitd_ird",
    "status": "ok",
-   "items": 13,
+   "items": 17,
    "invalid": 0,
-   "seconds": 2.8,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 3.5,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iisc-project-staff",
@@ -108,11 +108,11 @@
    "items": 2,
    "invalid": 0,
    "seconds": 1.5,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "jncasr-announcements",
@@ -123,11 +123,11 @@
    "items": 3,
    "invalid": 0,
    "seconds": 3.5,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iucaa-home",
@@ -136,12 +136,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 4.3,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 4.6,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iith-project-staff",
@@ -149,28 +149,29 @@
    "scraper": "generic_links",
    "deadlines_from_pdf": 2,
    "status": "ok",
-   "items": 10,
+   "items": 11,
    "invalid": 0,
-   "seconds": 1.3,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 1.5,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitg-project-positions",
    "org": "IIT Guwahati",
    "scraper": "generic_links",
-   "status": "error",
-   "items": 0,
-   "error": "ReadTimeout: The read operation timed out",
-   "seconds": 67.7,
-   "checked_at": "2026-12-16T09:01:23+05:30",
-   "fail_streak": 1,
+   "deadlines_from_pdf": 9,
+   "status": "ok",
+   "items": 1,
+   "invalid": 0,
+   "seconds": 21.1,
+   "checked_at": "2026-12-16T17:56:35+05:30",
+   "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-15T22:31:00+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "nitt-jobs",
@@ -180,12 +181,12 @@
    "status": "ok",
    "items": 3,
    "invalid": 0,
-   "seconds": 1.8,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.2,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iisertvm-openings",
@@ -194,12 +195,12 @@
    "status": "ok",
    "items": 2,
    "invalid": 0,
-   "seconds": 2.2,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.3,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "prl-advertisements",
@@ -208,12 +209,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 1.9,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.3,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
-   "empty_streak": 9,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "empty_streak": 10,
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "prl-summer-internship",
@@ -222,12 +223,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 0.4,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 1.5,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "lpsc-internship",
@@ -236,12 +237,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.2,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 0.1,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iist-internship",
@@ -250,12 +251,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.2,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.2,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitb-research-internship",
@@ -265,11 +266,11 @@
    "items": 1,
    "invalid": 0,
    "seconds": 1.4,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitbbs-summer-internship",
@@ -278,12 +279,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 4.8,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.6,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iitbbs-winter-internship",
@@ -292,12 +293,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.3,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 1.8,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iia-vsp",
@@ -306,12 +307,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.6,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.0,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "tifr-cam-internship",
@@ -320,12 +321,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.9,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 2.2,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "iiserkol-summer",
@@ -334,26 +335,26 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 1.2,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 1.4,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   },
   {
    "source_id": "nitk-announcements",
    "org": "NIT Karnataka, Surathkal",
    "scraper": "generic_links",
    "status": "ok",
-   "items": 16,
+   "items": 17,
    "invalid": 0,
-   "seconds": 14.0,
-   "checked_at": "2026-12-16T09:01:23+05:30",
+   "seconds": 14.5,
+   "checked_at": "2026-12-16T17:56:35+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-16T09:01:23+05:30"
+   "last_ok": "2026-12-16T17:56:35+05:30"
   }
  ]
 }
