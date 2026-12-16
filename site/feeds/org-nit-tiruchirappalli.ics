@@ -10,33 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:nitt-jobs-78c73d950dcd@whyshut
-DTSTAMP:20261216T123046Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Deadline: Advertisement for the post of Junior Research Fellow (JRF
- ) in the Department of Electrical and Electronics Engineering\, 
-DESCRIPTION:NIT Tiruchirappalli\nOfficial notice: https://www.nitt.edu/home
- /other/jobs/ANRF_RESPOND_JRF_ADVT.pdf\nAlways check the official notice be
- fore applying.
-URL:https://www.nitt.edu/home/other/jobs/ANRF_RESPOND_JRF_ADVT.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for the post of Junior Research Fell
- ow (JRF) in the Department of 
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for the post of Junior Research Fellow 
- (JRF) in the Department of 
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nitt-jobs-6c666834dc9e@whyshut
-DTSTAMP:20261216T123046Z
+DTSTAMP:20261216T214532Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Inviting applications for the post of JRF in the Departme

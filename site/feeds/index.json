@@ -2,19 +2,19 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 60
+  "deadlines": 56
  },
  {
   "slug": "kind-apprenticeship",
   "title": "Apprenticeships",
   "kind": "apprenticeship",
-  "deadlines": 4
+  "deadlines": 3
  },
  {
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
-  "deadlines": 12
+  "deadlines": 11
  },
  {
   "slug": "kind-internship",
@@ -38,19 +38,19 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 33
+  "deadlines": 31
  },
  {
   "slug": "org-drdo",
   "title": "DRDO",
   "org": "DRDO",
-  "deadlines": 13
+  "deadlines": 11
  },
  {
   "slug": "org-iiser-thiruvananthapuram",
   "title": "IISER Thiruvananthapuram",
   "org": "IISER Thiruvananthapuram",
-  "deadlines": 2
+  "deadlines": 3
  },
  {
   "slug": "org-iist-department-of-space",
@@ -92,7 +92,7 @@
   "slug": "org-iit-hyderabad",
   "title": "IIT Hyderabad",
   "org": "IIT Hyderabad",
-  "deadlines": 8
+  "deadlines": 7
  },
  {
   "slug": "org-iit-kanpur",
@@ -104,7 +104,7 @@
   "slug": "org-iit-madras",
   "title": "IIT Madras",
   "org": "IIT Madras",
-  "deadlines": 12
+  "deadlines": 11
  },
  {
   "slug": "org-isro-department-of-space",
@@ -146,7 +146,7 @@
   "slug": "org-nit-tiruchirappalli",
   "title": "NIT Tiruchirappalli",
   "org": "NIT Tiruchirappalli",
-  "deadlines": 2
+  "deadlines": 1
  },
  {
   "slug": "org-prl-isro-ahmedabad",
