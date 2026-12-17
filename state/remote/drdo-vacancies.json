@@ -1,8 +1,50 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-16T18:00:14+05:30",
+ "fetched_at": "2026-12-17T18:00:13+05:30",
  "status": "ok",
  "items": [
+  {
+   "title": "HEMRL, Pune invites application for paid internships from pursuing Engineering/ Science UG/PG Students",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/hemrl-pune-invites-application-paid-internships-pursuing-engineering-science",
+   "kind": null,
+   "unit": "HEMRL, Pune",
+   "programme": null,
+   "summary": "Advertisement no. HEMRL/HRD/PDINTERN/2026-27",
+   "deadline": "2026-12-27",
+   "deadline_text": null,
+   "opens_on": "2026-12-17",
+   "apply_url": null,
+   "city": null,
+   "attachments": [],
+   "tags": [
+    "govt",
+    "defence"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "DEBEL, Bengaluru invites applications for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/debel-bengaluru-invites-applications-award-junior-research-fellow-jrf",
+   "kind": null,
+   "unit": "DEBEL, Bengaluru",
+   "programme": null,
+   "summary": "Advertisement no. DEBEL/HRD/2/JRF-2/2026",
+   "deadline": "2027-01-07",
+   "deadline_text": null,
+   "opens_on": "2026-12-17",
+   "apply_url": null,
+   "city": null,
+   "attachments": [],
+   "tags": [
+    "govt",
+    "defence"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
   {
    "title": "ISSA, Delhi invites application for the post of Junior Research Fellowship (JRF)",
    "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/issa-delhi-invites-application-post-junior-research-fellowship-jrf",
@@ -193,27 +235,6 @@
    "method": "parser"
   },
   {
-   "title": "LRDE, Bengaluru invites applications for engaging Apprentice Trainees for the FY 2026-27",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/lrde-bengaluru-invites-applications-engaging-apprentice-trainees-fy-2026-27",
-   "kind": null,
-   "unit": "LRDE, Bengaluru",
-   "programme": null,
-   "summary": "Advertisement no. LRDE/APP-TRG/2026-27/W-1",
-   "deadline": "2026-12-16",
-   "deadline_text": null,
-   "opens_on": "2026-11-26",
-   "apply_url": null,
-   "city": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
    "title": "DRDE, Gwalior invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
    "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwalior-invites-applications-walk-interview-award-junior-research-fellow",
    "kind": null,
@@ -223,27 +244,6 @@
    "deadline": "2027-01-06",
    "deadline_text": null,
    "opens_on": "2026-11-25",
-   "apply_url": null,
-   "city": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
-   "title": "PXE, Chandipur invites application for the post of Research Associate (RA) and Junior Research Fellowship (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/pxe-chandipur-invites-application-post-research-associate-ra-and-junior",
-   "kind": null,
-   "unit": "PXE, Chandipur",
-   "programme": null,
-   "summary": "Advertisement no. PXE/HRD/RF/01/2026",
-   "deadline": "2026-12-16",
-   "deadline_text": null,
-   "opens_on": "2026-11-18",
    "apply_url": null,
    "city": null,
    "attachments": [],
