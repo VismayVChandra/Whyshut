@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitd-jobs-670d0a171d4a@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Development of an Indigenous Low-Cost D
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e20f2db5c406@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Project position: Dual-responive non-invasivehigh-through
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3f48e7e99520@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d6be203f8516@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Centre for Academic Communication
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-34f42d67d324@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -143,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-1954f34316ff@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
@@ -169,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-7869d0675858@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
@@ -196,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3b266b634653@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: National Facility for High Temperature 
@@ -223,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-56cc59e4c176@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Building new science to monitor and pre
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e0c690fd291a@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Synthesis of C-103 alloy powders and it
@@ -277,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-58502e3b16a5@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Project position: Municipal Solid Waste Management: A Mul
@@ -303,8 +303,34 @@ DESCRIPTION:Last day: Project position: Municipal Solid Waste Management: A
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-76f373eefd0a@whyshut
+DTSTAMP:20261217T123048Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Project position: Record of staff hired by IRD to work un
+ der GATE/JAM Office
+DESCRIPTION:IIT Delhi · GATE Office\nOfficial notice: https://ird.iitd.ac.
+ in/api/uploadsProjectPositions/project_position_1797506722857_oq21k1o-aaad
+ c9ce.pdf\nAlways check the official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7506722857_oq21k1o-aaadc9ce.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Record of staff hired by IRD to 
+ work under GATE/JAM Office
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Record of staff hired by IRD to wor
+ k under GATE/JAM Office
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-641144f57611@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Design and Development of Light-weight 
@@ -331,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d9511fe73643@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Expansion and Scale-up of Medtech Innov
@@ -358,7 +384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-98410975c350@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Integrated quantum light sources using 
@@ -385,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-53fa89c7c432@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Investigation of the role of an ionizin
@@ -411,7 +437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-bb6f84d760a3@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: MI Project for OCS Manpower. IM00065G)
@@ -437,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-c7bbaa2af3dc@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Project position: A Circular Approach for the Development
@@ -463,8 +489,35 @@ DESCRIPTION:Last day: Project position: A Circular Approach for the Develop
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-8976d932e4ff@whyshut
+DTSTAMP:20261217T123048Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Project position: Quantum Technology Enhanced 6G Wireless
+  Communications (DST-INSPIRE Faculty Fellowship to Prof. Neel K
+DESCRIPTION:IIT Delhi · Centre for Applied Research in Electronics (CARE)\
+ nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/proje
+ ct_position_1797497875676_n7bu3o2-ac634f43.pdf\nAlways check the official 
+ notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7497875676_n7bu3o2-ac634f43.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Quantum Technology Enhanced 6G W
+ ireless Communications (DST-IN
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Quantum Technology Enhanced 6G Wire
+ less Communications (DST-IN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
@@ -491,7 +544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-721d08748b86@whyshut
-DTSTAMP:20261217T071932Z
+DTSTAMP:20261217T123048Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Project position: Academic Exchange for examining develop

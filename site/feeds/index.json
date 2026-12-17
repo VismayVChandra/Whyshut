@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 58
+  "deadlines": 62
  },
  {
   "slug": "kind-apprenticeship",
@@ -14,13 +14,13 @@
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
-  "deadlines": 11
+  "deadlines": 12
  },
  {
   "slug": "kind-internship",
   "title": "Internships",
   "kind": "internship",
-  "deadlines": 4
+  "deadlines": 5
  },
  {
   "slug": "kind-job",
@@ -38,13 +38,13 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 33
+  "deadlines": 35
  },
  {
   "slug": "org-drdo",
   "title": "DRDO",
   "org": "DRDO",
-  "deadlines": 11
+  "deadlines": 13
  },
  {
   "slug": "org-iiser-thiruvananthapuram",
@@ -80,7 +80,7 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 19
+  "deadlines": 21
  },
  {
   "slug": "org-iit-guwahati",
