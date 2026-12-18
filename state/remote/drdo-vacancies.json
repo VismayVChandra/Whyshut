@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-17T18:00:13+05:30",
+ "fetched_at": "2026-12-18T18:00:17+05:30",
  "status": "ok",
  "items": [
   {
@@ -193,13 +193,13 @@
    "method": "parser"
   },
   {
-   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
+   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
    "kind": null,
-   "unit": "DEAL, Dehradun",
+   "unit": "CABS, Bengaluru",
    "programme": null,
-   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
-   "deadline": "2026-12-27",
+   "summary": "Advertisement no. CABS/JRF/2027/01",
+   "deadline": "2027-01-29",
    "deadline_text": null,
    "opens_on": "2026-11-27",
    "apply_url": null,
@@ -214,13 +214,13 @@
    "method": "parser"
   },
   {
-   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
+   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
    "kind": null,
-   "unit": "CABS, Bengaluru",
+   "unit": "DEAL, Dehradun",
    "programme": null,
-   "summary": "Advertisement no. CABS/JRF/2027/01",
-   "deadline": "2027-01-29",
+   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
+   "deadline": "2026-12-27",
    "deadline_text": null,
    "opens_on": "2026-11-27",
    "apply_url": null,
