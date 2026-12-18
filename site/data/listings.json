@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T12:06:46+05:30",
- "count": 126,
+ "generated_at": "2026-12-18T18:00:54+05:30",
+ "count": 131,
  "listings": [
   {
    "id": "drdo-vacancies:025b01783be6",
@@ -23,7 +23,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -52,7 +52,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -88,7 +88,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -124,7 +124,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -166,7 +166,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -208,7 +208,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -237,7 +237,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -271,7 +271,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -300,7 +300,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -336,7 +336,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -372,7 +372,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -401,7 +401,36 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iisertvm-openings:4b7a9e60a97b",
+   "source_id": "iisertvm-openings",
+   "org": "IISER Thiruvananthapuram",
+   "unit": null,
+   "title": "Recruitment for the post of Senior Research Fellow on an externally funded project \"Development of Protective Fuel-proof coating on self-healing mechanism\"",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Thiruvananthapuram",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-24",
+   "deadline_text": "Last date December 24, 2026 How to apply Interested candidates are requested to write dir",
+   "apply_url": null,
+   "source_url": "https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-post-of-senior-research-fellow-on-an-externally-funded-project-development-of-protective-fuel-proof-coating-on-self-healing-mechanism-2",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-18T18:00:54+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -437,7 +466,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -473,7 +502,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -509,7 +538,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -545,7 +574,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -581,7 +610,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -617,7 +646,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -653,7 +682,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -689,7 +718,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -718,7 +747,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -747,7 +776,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-17T03:15:32+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -783,7 +812,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -819,7 +848,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -853,7 +882,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -882,7 +911,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -911,7 +940,36 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iith-project-staff:75992db9f2f7",
+   "source_id": "iith-project-staff",
+   "org": "IIT Hyderabad",
+   "unit": null,
+   "title": "Advertisement for the post of Project Research Scientist-II (Non-Medical) (No. of Posts: One) in an ICMR funded project, Department of Biotechnology, IIT Hyderabad.",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Hyderabad",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-18",
+   "deadline": "2026-12-27",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientist-II_NonMedical_BT_ICMR-Dec2026.pdf",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-18T18:00:54+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -947,7 +1005,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -983,7 +1041,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1019,7 +1077,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1055,7 +1113,7 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1091,7 +1149,7 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1120,7 +1178,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1156,7 +1214,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1192,7 +1250,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1228,7 +1286,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1264,7 +1322,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1300,7 +1358,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1329,7 +1387,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1358,7 +1416,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1387,7 +1445,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1421,7 +1479,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1458,7 +1516,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1494,7 +1552,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1523,7 +1581,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1552,7 +1610,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1588,7 +1646,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1617,7 +1675,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1646,7 +1704,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1682,7 +1740,79 @@
     "project"
    ],
    "first_seen": "2026-12-18T12:06:46+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iitm-project-positions:a435e9e18114",
+   "source_id": "iitm-project-positions",
+   "org": "IIT Madras",
+   "unit": "Applied Mechanics and Biomedical Engineering",
+   "title": "Junior Research Fellow (Applied Mechanics and Biomedical Engineering)",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": "Advt. no. Advt.256/2026 · Qualifications: B.E, B.Sc, B.Tech, GATE, National level exam by Central Govt · Vacancies: 1",
+   "location": {
+    "city": "Chennai",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-18",
+   "deadline": "2027-01-01",
+   "deadline_text": null,
+   "apply_url": "https://icandsr.iitm.ac.in/careers/",
+   "source_url": "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDIucGRm",
+   "attachments": [
+    {
+     "url": "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDIucGRm",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-18T18:00:54+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   }
+  },
+  {
+   "id": "iitm-project-positions:78934f7ec8ca",
+   "source_id": "iitm-project-positions",
+   "org": "IIT Madras",
+   "unit": "Data Science And Artificial Intelligence",
+   "title": "Project Manager-Venture (Data Science And Artificial Intelligence)",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. Advt.257/2026 · Qualifications: B.A, B.B.A, B.C.A, B.Com, B.E, B.Sc, M.B.A, M.C.A, M.E, MPH, M.Sc, M.Tech · Experience: 6 years · Vacancies: 1",
+   "location": {
+    "city": "Chennai",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-18",
+   "deadline": "2027-01-01",
+   "deadline_text": null,
+   "apply_url": "https://icandsr.iitm.ac.in/careers/",
+   "source_url": "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDMucGRm",
+   "attachments": [
+    {
+     "url": "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDMucGRm",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-18T18:00:54+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1719,7 +1849,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1748,7 +1878,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T22:08:34+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1777,7 +1907,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1806,7 +1936,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1842,12 +1972,41 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   }
+  },
+  {
+   "id": "prl-advertisements:676fd4c01cdc",
+   "source_id": "prl-advertisements",
+   "org": "PRL (ISRO), Ahmedabad",
+   "unit": null,
+   "title": "ADVT. NO.18/2026 RECRUITMENT FOR PROJECT ASSISTANT IN PRL, AHMEDABAD UNDER GMDC, GOVERNMENT OF GUJARAT PROJECT",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Ahmedabad",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-18",
+   "deadline": "2027-01-15",
+   "deadline_text": "Read from the PDF: “Last Date of receipt of applications: 15th January, 2027 Terms and Conditions The positio”",
+   "apply_url": null,
+   "source_url": "https://www.prl.res.in/~notices/websitedocs/2026/12/18/PRL_website_advt_182026_Project_Assistant-18-12-2026-15-55-19.pdf",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-18T18:00:54+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": true
    }
   },
   {
@@ -1871,7 +2030,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1900,7 +2059,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1932,7 +2091,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "upcoming",
    "extraction": {
     "method": "parser",
@@ -1964,7 +2123,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -1997,7 +2156,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2030,7 +2189,7 @@
     "winter"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2063,7 +2222,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2092,7 +2251,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2121,7 +2280,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2150,7 +2309,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2179,7 +2338,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2209,7 +2368,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2237,7 +2396,7 @@
     "govt"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2265,7 +2424,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2299,7 +2458,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2331,7 +2490,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2360,7 +2519,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2389,7 +2548,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2418,7 +2577,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2460,7 +2619,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2502,7 +2661,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2544,7 +2703,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2573,7 +2732,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2602,7 +2761,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2644,7 +2803,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2686,7 +2845,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2728,7 +2887,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2770,7 +2929,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2812,7 +2971,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2841,7 +3000,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2870,7 +3029,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2912,7 +3071,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2941,7 +3100,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2970,7 +3129,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3012,7 +3171,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3041,7 +3200,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3075,7 +3234,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3109,7 +3268,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3940,7 +4099,7 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-18T12:06:46+05:30",
+   "last_seen": "2026-12-18T18:00:54+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",

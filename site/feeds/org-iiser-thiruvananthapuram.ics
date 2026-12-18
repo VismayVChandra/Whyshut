@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iisertvm-openings-3b0bd35937ca@whyshut
-DTSTAMP:20261218T063646Z
+DTSTAMP:20261218T123054Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Recruitment for the post of RA on an externally funded pr
@@ -38,8 +38,37 @@ DESCRIPTION:Last day: Recruitment for the post of RA on an externally funde
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iisertvm-openings-4b7a9e60a97b@whyshut
+DTSTAMP:20261218T123054Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deadline: Recruitment for the post of Senior Research Fellow on an 
+ externally funded project "Development of Protective Fuel-proof
+DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
+ .ac.in/openings/read/openings-recruitment-for-the-post-of-senior-research-
+ fellow-on-an-externally-funded-project-development-of-protective-fuel-proo
+ f-coating-on-self-healing-mechanism-2\nAlways check the official notice be
+ fore applying.
+URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
+ ost-of-senior-research-fellow-on-an-externally-funded-project-development-
+ of-protective-fuel-proof-coating-on-self-healing-mechanism-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Recruitment for the post of Senior Research Fellow
+  on an externally funded proje
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Recruitment for the post of Senior Research Fellow on
+  an externally funded proje
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iisertvm-openings-3b540dccba4a@whyshut
-DTSTAMP:20261218T063646Z
+DTSTAMP:20261218T123054Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
@@ -69,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-a55e6845aede@whyshut
-DTSTAMP:20261218T063646Z
+DTSTAMP:20261218T123054Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
