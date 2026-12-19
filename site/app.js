@@ -136,8 +136,62 @@ const fieldMatch = (x, p = profile) =>
 // "next-cycle" = a programme whose last call has closed but that usually comes back (e.g. summer internships).
 const nextCycle = (x) => (x.tags || []).includes("next-cycle");
 const forYou = (x) => x.status !== "closed" && fit(x)?.ok && fieldMatch(x);
-const inSpace = (x) => forYou(x) && !nextCycle(x);   // can apply now
-const laterInSpace = (x) => forYou(x) && nextCycle(x); // will be able to apply next time
+// "Coming up": announced but not open yet (a known opening date), or back next cycle.
+const comingUp = (x) => x.status === "upcoming" || nextCycle(x);
+const inSpace = (x) => forYou(x) && !comingUp(x);    // can apply now
+const laterInSpace = (x) => forYou(x) && comingUp(x); // can apply once it opens
+
+// --- kind of role: full-time / on-site / duration / paid (whyshut/work.py) -------
+function workParts(x) {
+  const w = x.work;
+  if (!w) return [];
+  const u = new Set(w.usual || []);
+  const say = (key, word) => (u.has(key) ? `Usually ${word.toLowerCase()}` : word);
+  const parts = [];
+  if (w.time) parts.push(say("time", { full_time: "Full-time", part_time: "Part-time" }[w.time]));
+  if (w.mode) parts.push(say("mode", { onsite: "On-site", remote: "Remote", hybrid: "Hybrid" }[w.mode]));
+  if (w.paid === true) parts.push(say("paid", "Paid"));
+  else if (w.paid === false) parts.push("Unpaid");
+  return parts;
+}
+function workLine(x) {
+  const parts = workParts(x);
+  if (!parts.length) return "";
+  const guessed = (x.work.usual || []).length ? ` title="“Usually” means the notice doesn't say; it's what is normal for this kind of post"` : "";
+  return `<div class="work"${guessed}>🧭 ${esc(parts.join(" · "))}</div>`;
+}
+
+// --- sharing on WhatsApp ----------------------------------------------------------
+const siteBase = () => location.origin + location.pathname;
+const cardLink = (x) => `${siteBase()}#card=${encodeURIComponent(x.id)}`;
+const plain = (t, n = 100) => { const s = String(t).replace(/[*_~`]/g, "").replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1) + "…" : s; };
+function whenText(x) {
+  if (x.status === "upcoming" && x.opens_on) return `opens ${fmt(x.opens_on, { day: "numeric", month: "short" })}`;
+  if (x.deadline) return `apply by ${fmt(x.deadline, { day: "numeric", month: "short" })}`;
+  return "";
+}
+function shareText(x) {
+  const lines = [`*${plain(x.title, 140)}*`, plain(x.org + (x.unit ? ", " + x.unit : ""), 120)];
+  const when = whenText(x);
+  if (when) lines.push(`📅 ${when[0].toUpperCase() + when.slice(1)}`);
+  if (x.work?.duration) lines.push(`⏳ Duration: ${x.work.duration}`);
+  const parts = workParts(x);
+  if (parts.length) lines.push(`🧭 ${parts.join(" · ")}`);
+  lines.push(`🔗 Official notice: ${x.source_url}`, "", `Found on Whyshut (more openings + deadline reminders): ${cardLink(x)}`);
+  return lines.join("\n");
+}
+const waHref = (text) => "https://wa.me/?text=" + encodeURIComponent(text);
+let pendingCard = null;
+function jumpToCard() {
+  const id = pendingCard;
+  pendingCard = null;
+  update();  // shows the opening and tidies the address bar
+  const el = document.getElementById("card-" + cssId(id));
+  if (!el) return;
+  el.scrollIntoView({ block: "center" });
+  el.classList.add("flash");
+  setTimeout(() => el.classList.remove("flash"), 2400);
+}
 
 // --- last visit: "new since your last visit" survives reloads within the same session ---
 function trackVisit() {
@@ -175,7 +229,15 @@ async function load() {
     setupProfile();
     render();
     setupCalendar();
-    if (!profile && !localStorage.getItem(KEY.skipped)) openSetup();
+    setupDigest();
+    if (pendingCard) jumpToCard();
+    else if (!profile && !localStorage.getItem(KEY.skipped)) openSetup();
+    // a shared link opened while the site is already open only changes the hash
+    window.addEventListener("hashchange", () => {
+      if (!new URLSearchParams(location.hash.slice(1)).get("card")) return;
+      readFilters();
+      jumpToCard();
+    });
   } catch (e) {
     console.error(e);
     $("meta").textContent = "Couldn't load listings. If you opened this file directly, serve the folder instead (see README).";
@@ -305,6 +367,14 @@ function renderControls() {
 function readFilters() {
   const src = location.hash.slice(1) || localStorage.getItem(KEY.filters) || "";
   const p = new URLSearchParams(src);
+  if (p.get("card")) {
+    // a shared link to one opening: show it in Explore all with no filters, then scroll to it
+    pendingCard = p.get("card");
+    Object.assign(state, { q: "", kind: "", org: "", field: "", fitOnly: false, view: "all", mine: false, mineStatus: "",
+      showClosed: all.some((x) => x.id === pendingCard && x.status === "closed") });
+    $("q").value = ""; $("org").value = ""; $("field").value = ""; $("fitOnly").checked = false; $("showClosed").checked = state.showClosed;
+    return;
+  }
   state.q = p.get("q") || "";
   state.kind = p.get("kind") || "";
   state.org = p.get("org") || "";
@@ -348,7 +418,9 @@ function matches(x, later = false) {
     if (state.view !== "space" && state.fitOnly && profile && !fit(x).ok) return false;
     if (!state.showClosed && x.status === "closed") return false;
   }
-  if (state.field && !(x.audience?.fields || []).includes(state.field)) return false;
+  // A subject filter keeps openings that are open to any branch (no subject stated), e.g. most internships.
+  const xf = x.audience?.fields || [];
+  if (state.field && xf.length && !xf.includes(state.field)) return false;
   if (state.kind && x.kind !== state.kind) return false;
   if (state.org && x.org !== state.org) return false;
   if (state.q) {
@@ -383,7 +455,8 @@ function tipsBlock(x) {
 function badges(x) {
   const out = [];
   const f = !x.gone && x.status !== "closed" ? fit(x) : null;
-  const why = f && f.ok && nextCycle(x) ? "You can apply next time it opens" : f?.why;
+  const why = f && f.ok && nextCycle(x) ? "You can apply next time it opens"
+    : f && f.ok && x.status === "upcoming" ? "You can apply once it opens" : f?.why;
   if (f) out.push(`<span class="badge ${f.ok ? (f.check ? "check" : "fit") : "nofit"}" title="Read from the notice's text: the notice decides">${f.ok ? (f.check ? "⚠ " : "✓ ") : "✕ "}${esc(why)}</span>`);
   if (isNewForYou(x)) out.push(`<span class="badge new">New since your last visit</span>`);
   if (x.gone) out.push(`<span class="badge closed">No longer listed</span>`);
@@ -396,6 +469,7 @@ function badges(x) {
     out.push(`<span class="badge soon">${d <= 0 ? "Closes today" : `Closes in ${d} day${d === 1 ? "" : "s"}`}</span>`);
   } else if (x.status === "open") out.push(`<span class="badge open">Open</span>`);
   else if (x.status === "closed") out.push(`<span class="badge closed">Closed</span>`);
+  if (x.work?.duration) out.push(`<span class="badge dur" title="How long it lasts, as stated on the official page or PDF">⏳ ${esc(x.work.duration)}</span>`);
   out.push(`<span class="badge">${esc(KINDS[x.kind] || x.kind)}</span>`);
   if (x.location?.city) out.push(`<span class="badge">${esc(x.location.city)}</span>`);
   return out.join("");
@@ -436,6 +510,7 @@ function card(x) {
   for (const a of (x.attachments || []).slice(0, 2)) {
     if (a.url !== x.source_url) links.push(`<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.label || "PDF")} (PDF)</a>`);
   }
+  if (!x.gone) links.push(`<a class="wa" href="${esc(waHref(shareText(x)))}" target="_blank" rel="noopener" aria-label="Share on WhatsApp: ${esc(x.title)}">Share on WhatsApp</a>`);
   const on = Boolean(track[x.id]);
   return `<li class="card${x.status === "closed" ? " is-closed" : ""}${on ? " is-mine" : ""}" id="card-${cssId(x.id)}">
     <div class="cardtop">
@@ -446,6 +521,7 @@ function card(x) {
     ${x.summary ? `<p class="summary">${esc(x.summary)}</p>` : ""}
     <div class="badges">${badges(x)}</div>
     ${deadlineLine(x)}
+    ${workLine(x)}
     <div class="links">${links.join("")}</div>
     ${tipsBlock(x)}
     ${trackerRow(x)}
@@ -482,21 +558,24 @@ function render() {
   // In My Space, sure matches come before "check the notice" ones (the sort is stable, so deadlines stay in order).
   if (space) shown.sort((a, b) => fit(a).check - fit(b).check);
   $("list").innerHTML = shown.map(card).join("");
-  const later = space ? all.filter((x) => matches(x, true)) : [];
+  const soonFirst = (a, b) => (a.status === "upcoming" ? 0 : 1) - (b.status === "upcoming" ? 0 : 1) || (a.opens_on || "9999").localeCompare(b.opens_on || "9999");
+  const later = space ? all.filter((x) => matches(x, true)).sort(soonFirst) : [];
   $("later").hidden = !later.length;
   $("laterList").innerHTML = later.map(card).join("");
   $("count").textContent = state.mine
     ? `${shown.length} in my list`
     : `${shown.length} ${shown.length === 1 ? "opening" : "openings"}${space ? " you can apply for" : ""}`;
   if (space) {
-    const eligible = all.filter((x) => x.status !== "closed" && !nextCycle(x) && fit(x).ok).length;
+    const eligible = all.filter((x) => x.status !== "closed" && !comingUp(x) && fit(x).ok).length;
     const other = eligible - all.filter(inSpace).length;
     $("spaceHelp").textContent = (other > 0 ? `${other} more you can apply for are in other subjects. ` : "") +
       "Openings you can't apply for yet are hidden here; see them in Explore all.";
   }
   $("empty").textContent = state.mine
     ? "Your list is empty. Tap ☆ on an opening to keep it here and track your application."
-    : space ? "Nothing open for you right now. Add more subjects (Edit above), or look in Explore all; new openings arrive twice a day."
+    : space ? (later.length
+      ? `Nothing open for you right now, but ${later.length} ${later.length === 1 ? "is" : "are"} coming up below. Tap ☆ to keep one and get reminded.`
+      : "Nothing open for you right now. Add more subjects (Edit above), or look in Explore all; new openings arrive twice a day.")
     : "Nothing matches. Try clearing a filter.";
   $("empty").hidden = shown.length > 0;
   $("savedIcs").hidden = !(state.mine && shown.some((x) => x.deadline && x.status !== "closed"));
@@ -599,6 +678,62 @@ function setupProfile() {
       localStorage.setItem(KEY.skipped, "1");  // don't ask again on every visit; the nudge stays
     }
     $("setup").returnValue = "";
+  });
+}
+
+// --- weekly digest for WhatsApp groups ------------------------------------------
+function digestText(scope) {
+  const pick = {
+    students: (x) => x.audience?.who === "students",
+    space: (x) => inSpace(x),
+    all: () => true,
+  }[scope] || (() => true);
+  const pool = all.filter((x) => x.status !== "closed" && !nextCycle(x) && pick(x));
+  const weekAgo = Date.now() - 7 * 864e5;
+  const byDate = (a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999");
+  const fresh = pool.filter((x) => new Date(x.first_seen) >= weekAgo).sort(byDate);
+  const closing = pool.filter((x) => !fresh.includes(x) && x.deadline && daysUntil(x.deadline) >= 0 && daysUntil(x.deadline) <= 7).sort(byDate);
+  const MAX = 8;
+  const item = (x) => {
+    const when = whenText(x);
+    const info = [x.work?.duration, when].filter(Boolean).join(", ");
+    return `• *${plain(x.org, 40)}*: ${plain(x.title, 90)}${info ? ` (${info})` : ""}\n  ${cardLink(x)}`;
+  };
+  const section = (title, list) => list.length
+    ? [`${title} (${list.length})`, ...list.slice(0, MAX).map(item), ...(list.length > MAX ? [`  …and ${list.length - MAX} more on the site`] : []), ""]
+    : [];
+  const who = { students: "for students", space: profile ? `for ${profileText(profile)}` : "", all: "" }[scope];
+  const today = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+  const lines = [
+    `*Whyshut weekly${who ? " " + who : ""}* 📣 ${today}`,
+    "Internships and openings from IITs, ISRO, DRDO and more, the ones that never reach job sites.",
+    "",
+    ...section("🆕 *New this week*", fresh),
+    ...section("⏰ *Closing in the next 7 days*", closing),
+  ];
+  if (!fresh.length && !closing.length) lines.push("Nothing new this week. Programmes that open again soon are on the site.", "");
+  lines.push(`👉 All openings, your own My Space and free deadline reminders: ${siteBase()}`);
+  return lines.join("\n");
+}
+function setupDigest() {
+  const dlg = $("digest");
+  const fill = () => {
+    const text = digestText($("digestScope").value);
+    $("digestText").value = text;
+    $("digestWa").href = waHref(text);
+  };
+  $("openDigest").addEventListener("click", () => {
+    const spaceOpt = $("digestScope").querySelector('[value="space"]');
+    spaceOpt.hidden = spaceOpt.disabled = !profile;
+    if (!profile && $("digestScope").value === "space") $("digestScope").value = "students";
+    fill();
+    dlg.showModal();
+  });
+  $("digestScope").addEventListener("change", fill);
+  $("digestCopy").addEventListener("click", async () => {
+    await navigator.clipboard.writeText($("digestText").value);
+    $("digestCopy").textContent = "Copied ✓";
+    setTimeout(() => ($("digestCopy").textContent = "Copy text"), 1500);
   });
 }
 

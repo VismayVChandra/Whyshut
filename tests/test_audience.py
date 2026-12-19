@@ -51,3 +51,8 @@ def test_years():
     assert years_of("pre-final year B.Tech students") == ["prefinal"]
     assert years_of("final year students may apply") == ["final"]
     assert years_of("2nd to 4th year") == [2, 3, 4]
+
+
+def test_isro_is_not_only_aerospace():
+    assert who("ISRO Internship & Student Project Trainee Scheme", "internship")["fields"] == []
+    assert {"aero", "mech"} <= set(who("LPSC (ISRO) Internship", "internship", unit="Liquid Propulsion Systems Centre")["fields"])

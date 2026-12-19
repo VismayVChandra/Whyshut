@@ -20,6 +20,11 @@ student doesn't see posts that need a degree or a master's; a final-year does, m
 and the subjects are read from each notice by [whyshut/audience.py](whyshut/audience.py); the profile stays in the
 student's browser.
 
+**Sharing:** every opening has a **Share on WhatsApp** button. The message includes a link that opens the site
+on that exact opening. **📣 Weekly digest** builds a ready-to-paste message for a class group, with this week's
+new openings and the ones closing soon. Each card also says what kind of role it is (full-/part-time, on-site or
+remote, duration, paid), read by [whyshut/work.py](whyshut/work.py). "Usually" marks parts the notice doesn't state.
+
 ## How it works
 
 ```

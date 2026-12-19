@@ -25,12 +25,12 @@ FIELDS: dict[str, tuple[str, str]] = {
     "ece": ("Electronics & Communication", r"electronics|communication engineering|wireless|\b[56]G\b|VLSI|signal processing"
             r"|embedded|semiconductor|\bECE\b|antenna|microwave|photonic chip"),
     "eee": ("Electrical", r"electrical|power system|power electronics|\bEEE\b|smart grid|battery|batteries|energy storage"),
-    "mech": ("Mechanical", r"mechanical|manufacturing|thermal|fluid|robotic|applied mechanics|automobile|prototyp|pressure vessel"
+    "mech": ("Mechanical", r"mechanical|manufacturing|thermal|fluid|robotic|applied mechanics|automobile|prototyp|pressure vessel|propulsion"
              r"|tribolog|\bCAD\b"),
     "civil": ("Civil / Environmental", r"\bcivil\b|structural|geotechn|transportation engineering|environmental|water resources"
               r"|solid waste|sustainab|\bGIS\b|urban"),
     "chemeng": ("Chemical Engineering", r"chemical engineering|process engineering"),
-    "aero": ("Aerospace / Space", r"aerospace|aeronautic|propulsion|space science|space tech|rocket|satellite|avionics|\bISRO\b"),
+    "aero": ("Aerospace / Space", r"aerospace|aeronautic|propulsion|space science|space tech|rocket|satellite|avionics"),
     "materials": ("Materials / Metallurgy", r"materials? science|materials engineering|metallurg|alloy|composite|ceramic|polymer|textile"
                   r"|nano|high temperature materials"),
     "bio": ("Biology / Biotech / Medical", r"biolog|biotech|biomedical|bio-?engineering|medical|medtech|clinical|microb|\bRNA\b|\bDNA\b"

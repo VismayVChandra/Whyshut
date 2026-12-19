@@ -166,3 +166,15 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 .later { margin-top: 28px; padding-top: 16px; border-top: 1px dashed var(--line); }
 .later h2 { margin: 0 0 4px; font-size: 1.05rem; }
 .later .spacehelp { margin: 0 0 10px; color: var(--muted); font-size: 0.88rem; }
+
+/* Kind of role, WhatsApp sharing, weekly digest */
+.work { font-size: 0.88rem; color: var(--muted); }
+.links .wa { color: #128c4a; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .links .wa { color: #4fd18b; } }
+.links .wa::before { content: "💬 "; }
+#digestText { width: 100%; font: 0.85rem/1.4 ui-monospace, Consolas, monospace; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); resize: vertical; }
+/* On phones the filter block is too tall to stick to the top: it would cover half the screen. */
+@media (max-width: 600px) { .controls { position: static; } }
+.dlg > * { min-width: 0; }
+#digest select { width: 100%; max-width: 100%; }
+.badge.dur { background: var(--accent-soft); color: var(--accent); }

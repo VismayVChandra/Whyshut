@@ -22,6 +22,7 @@ class Item:
     opens_on: date | None = None
     apply_url: str | None = None
     city: str | None = None
+    duration: str | None = None  # how long the role lasts, if the page or its PDF says
     attachments: list[dict] = field(default_factory=list)
     tags: list[str] = field(default_factory=list)
     # What the source itself says, when it says it (e.g. IISc's "Open"/"Closed" column).
@@ -66,6 +67,7 @@ def to_listing(item: Item, source: dict, now: datetime) -> dict:
         "opens_on": item.opens_on.isoformat() if item.opens_on else None,
         "deadline": item.deadline.isoformat() if item.deadline else None,
         "deadline_text": item.deadline_text,
+        "duration": item.duration,
         "apply_url": item.apply_url,
         "source_url": item.source_url,
         "attachments": item.attachments,

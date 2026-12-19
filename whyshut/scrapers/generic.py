@@ -18,6 +18,7 @@ from urllib.parse import quote, urljoin
 
 from ..http import Fetcher
 from ..model import Item
+from ..work import duration_of
 from ..text import (NOT_RUNNING, all_dates, clean, find_deadline, find_deadlines, find_window, is_opportunity,
                     is_stale, parse_date)
 
@@ -148,7 +149,9 @@ def links(source: dict, fetch: Fetcher) -> list[Item]:
                 main = _main(fetch.soup(href))
                 item.attachments = _pdfs(main, href)
                 item.apply_url = _apply_link(main, href)
-                d, snippet = find_deadline(clean(main.get_text(" ")))
+                page = clean(main.get_text(" "))
+                item.duration = duration_of(page)
+                d, snippet = find_deadline(page)
                 if d:
                     item.deadline, item.deadline_text = d, snippet
             except Exception:
@@ -188,6 +191,7 @@ def programme_page(source: dict, fetch: Fetcher) -> list[Item]:
         kind=opts.get("kind"),
         tags=list(opts.get("tags", [])),
     )
+    item.duration = duration_of(text)
     opens, closes = find_window(text)
     deadlines = find_deadlines(text)
     future = sorted((d, s) for d, s in deadlines if d >= today)

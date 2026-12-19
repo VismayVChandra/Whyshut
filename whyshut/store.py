@@ -14,7 +14,7 @@ import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import audience
+from . import audience, work
 from .model import derive_status
 
 KEEP_CLOSED_DAYS = 30
@@ -57,6 +57,7 @@ def merge(old: list[dict], fresh: list[dict], ok_sources: set[str], now: datetim
         out.append(x)
 
     audience.tag(out)  # who can apply + subjects, for "My Space" on the site
+    work.tag(out)      # full-/part-time, on-site/remote, duration, paid
     order = {"closing_soon": 0, "open": 1, "upcoming": 2, "unknown": 3, "closed": 4}
     out.sort(key=lambda x: (order[x["status"]], x.get("deadline") or "9999", x["org"], x["title"]))
     return out

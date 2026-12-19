@@ -51,6 +51,21 @@
       }
     },
 
+    "duration": { "type": ["string", "null"], "description": "How long the role lasts, found on the detail page or in the PDF, e.g. '3–4 weeks'." },
+
+    "work": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Kind of role, read by whyshut/work.py. Parts named in `usual` were not in the notice: they are what is usual for this kind of post.",
+      "properties": {
+        "time": { "enum": ["full_time", "part_time", null] },
+        "mode": { "enum": ["onsite", "remote", "hybrid", null] },
+        "duration": { "type": ["string", "null"] },
+        "paid": { "type": ["boolean", "null"] },
+        "usual": { "type": "array", "items": { "enum": ["time", "mode", "paid"] }, "uniqueItems": true }
+      }
+    },
+
     "stipend": {
       "type": ["object", "null"],
       "additionalProperties": false,

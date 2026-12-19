@@ -18,6 +18,7 @@
         <h1 class="brand">Whyshut<span>!?</span></h1>
         <div class="toprow">
           <button class="btn" id="installBtn" type="button" hidden>📲 Install app</button>
+          <button class="btn" id="openDigest" type="button">📣 Weekly digest</button>
           <button class="btn primary" id="openCal" type="button">🔔 Get deadline reminders</button>
         </div>
       </div>
@@ -80,9 +81,9 @@
     <p class="empty" id="empty" hidden>Nothing matches. Try clearing a filter.</p>
 
     <section class="later" id="later" hidden aria-labelledby="laterTitle">
-      <h2 id="laterTitle">Opens again later</h2>
-      <p class="spacehelp">These programmes have closed for this year but usually come back. Tap ☆ to keep one in your list
-        so you remember to check when the next call is out.</p>
+      <h2 id="laterTitle">⏳ Coming up</h2>
+      <p class="spacehelp">Not open yet: some open on a date already announced, others come back every year. Tap ☆ to keep
+        one in your list so you remember when applications open.</p>
       <ol class="list" id="laterList"></ol>
     </section>
   </main>
@@ -135,6 +136,29 @@
         </ol>
         <p>Apple Calendar and Outlook show reminders 3 days before and on the last day without extra setup.</p>
       </details>
+    </form>
+  </dialog>
+
+  <dialog id="digest" aria-labelledby="digestTitle">
+    <form method="dialog" class="dlg">
+      <div class="dlg-head">
+        <h2 id="digestTitle">Weekly digest for your groups</h2>
+        <button class="x" value="close" aria-label="Close">×</button>
+      </div>
+      <p>A ready-made message with this week's new openings and the ones closing soon. Send it to your class or
+        club group on WhatsApp, or copy it anywhere.</p>
+      <label class="field">Which openings?
+        <select id="digestScope">
+          <option value="students" selected>For students (internships and student programmes)</option>
+          <option value="space">My Space (what I can apply for)</option>
+          <option value="all">Everything</option>
+        </select>
+      </label>
+      <textarea id="digestText" rows="12" readonly aria-label="Digest text"></textarea>
+      <div class="actions">
+        <a class="btn primary" id="digestWa" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <button class="btn" id="digestCopy" type="button">Copy text</button>
+      </div>
     </form>
   </dialog>
 

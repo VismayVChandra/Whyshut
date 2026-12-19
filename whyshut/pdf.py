@@ -23,6 +23,7 @@ _PRIVATE_USE = re.compile("[\ue000-\uf8ff]")
 from .http import Fetcher
 from .model import Item
 from .text import clean, find_deadline
+from .work import duration_of
 
 MAX_BYTES = 8 * 1024 * 1024
 MAX_PAGES = 4
@@ -37,8 +38,10 @@ class PdfReader:
         self.used: set[str] = set()
 
     def _read(self, fetch: Fetcher, url: str) -> dict:
-        if url in self.cache:
-            return self.cache[url]
+        rec = self.cache.get(url)
+        # Entries cached before durations were read have no "duration" key: read those PDFs once more.
+        if rec is not None and ("duration" in rec or rec.get("error") or rec.get("no_text")):
+            return rec
         if self.downloads >= MAX_NEW_PER_RUN:
             return {}
         self.downloads += 1
@@ -56,16 +59,17 @@ class PdfReader:
                     d, snippet = find_deadline(text)
                     rec["deadline"] = d.isoformat() if d else None
                     rec["snippet"] = snippet
+                    rec["duration"] = duration_of(text)
         except Exception as e:
             rec["error"] = f"{type(e).__name__}"[:80]
         self.cache[url] = rec
         return rec
 
     def enrich(self, items: list[Item], fetch: Fetcher) -> int:
-        """Fill missing deadlines from PDFs. Returns how many items got one."""
+        """Fill missing deadlines and durations from PDFs. Returns how many items got a deadline."""
         filled = 0
         for it in items:
-            if it.deadline:
+            if it.deadline and it.duration:
                 continue
             urls = [a["url"] for a in it.attachments]
             if it.source_url.lower().split("?")[0].endswith(".pdf"):
@@ -73,6 +77,10 @@ class PdfReader:
             for url in urls[:2]:
                 self.used.add(url)
                 rec = self._read(fetch, url)
+                if not it.duration and rec.get("duration"):
+                    it.duration = rec["duration"]
+                if it.deadline:
+                    continue
                 if rec.get("deadline"):
                     it.deadline = date.fromisoformat(rec["deadline"])
                     it.deadline_text = f"Read from the PDF: “{rec.get('snippet', '')}”"
