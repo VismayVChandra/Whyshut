@@ -2,13 +2,13 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 63
+  "deadlines": 57
  },
  {
   "slug": "kind-apprenticeship",
   "title": "Apprenticeships",
   "kind": "apprenticeship",
-  "deadlines": 3
+  "deadlines": 2
  },
  {
   "slug": "kind-fellowship",
@@ -20,7 +20,7 @@
   "slug": "kind-internship",
   "title": "Internships",
   "kind": "internship",
-  "deadlines": 5
+  "deadlines": 3
  },
  {
   "slug": "kind-job",
@@ -32,19 +32,19 @@
   "slug": "kind-other",
   "title": "Other",
   "kind": "other",
-  "deadlines": 1
+  "deadlines": 0
  },
  {
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 38
+  "deadlines": 36
  },
  {
   "slug": "org-drdo",
   "title": "DRDO",
   "org": "DRDO",
-  "deadlines": 13
+  "deadlines": 11
  },
  {
   "slug": "org-iiser-thiruvananthapuram",
@@ -80,7 +80,7 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 22
+  "deadlines": 20
  },
  {
   "slug": "org-iit-guwahati",
@@ -140,7 +140,7 @@
   "slug": "org-nit-karnataka-surathkal",
   "title": "NIT Karnataka, Surathkal",
   "org": "NIT Karnataka, Surathkal",
-  "deadlines": 2
+  "deadlines": 0
  },
  {
   "slug": "org-nit-tiruchirappalli",
