@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:49:34+05:30",
+ "generated_at": "2026-12-19T10:24:22+05:30",
  "count": 131,
  "listings": [
   {
@@ -23,12 +23,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -57,12 +68,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -86,12 +106,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -122,12 +153,23 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 10,
+    "fields": [
+     "mgmt"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -158,12 +200,23 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "chemeng"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -187,12 +240,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "mgmt"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -216,12 +280,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -252,12 +325,25 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "ece",
+     "mech"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -288,12 +374,24 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil",
+     "mgmt"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -324,12 +422,25 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "ece",
+     "materials",
+     "physics"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -360,12 +471,23 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "chem"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -396,12 +518,24 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "materials"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -432,12 +566,23 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -468,12 +613,23 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 2,
+    "fields": [
+     "mgmt"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -504,12 +660,24 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 15,
+    "fields": [
+     "bio",
+     "mech"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -533,12 +701,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": true
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -562,12 +741,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-17T03:15:32+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -598,12 +786,24 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "chemeng"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -634,12 +834,25 @@
     "project"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "chem",
+     "materials",
+     "mech"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -668,12 +881,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": true
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -697,12 +919,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -726,12 +957,24 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -755,12 +998,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -791,12 +1045,23 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -827,12 +1092,21 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -863,12 +1137,23 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 3,
+    "fields": [
+     "cse"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -899,12 +1184,23 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -935,12 +1231,23 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -964,12 +1271,24 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -1000,12 +1319,24 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials",
+     "mech"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1036,12 +1367,23 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1072,12 +1414,24 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse",
+     "physics"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1108,12 +1462,24 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "chem"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1144,12 +1510,23 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1173,12 +1550,24 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero",
+     "mech"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -1202,12 +1591,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1231,12 +1629,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1265,12 +1672,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1302,12 +1718,23 @@
     "walk-in"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1338,12 +1765,24 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "ece",
+     "physics"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1367,12 +1806,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -1396,12 +1846,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -1432,12 +1893,23 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 2,
+    "fields": [
+     "civil"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1461,12 +1933,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1490,12 +1971,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1526,12 +2016,25 @@
     "project"
    ],
    "first_seen": "2026-12-18T12:06:46+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse",
+     "ece",
+     "physics"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1562,12 +2065,24 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "mech"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1598,12 +2113,23 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 6,
+    "fields": [
+     "cse"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1635,12 +2161,23 @@
     "walk-in"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1664,12 +2201,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T22:08:34+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1693,12 +2239,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1722,12 +2277,21 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1758,12 +2322,23 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "mgmt"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1787,12 +2362,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": true
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1816,12 +2400,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1845,12 +2438,21 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -1877,12 +2479,23 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "upcoming",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1909,12 +2522,23 @@
     "space"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -1942,12 +2566,21 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -1975,12 +2608,21 @@
     "winter"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2008,12 +2650,21 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2037,12 +2688,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-18T23:38:32+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "design"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -2066,12 +2728,24 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse",
+     "earth"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -2095,12 +2769,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "chemeng"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -2124,12 +2809,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2154,12 +2848,27 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug",
+     "pg",
+     "phd"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -2182,12 +2891,21 @@
     "govt"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2210,12 +2928,23 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "mgmt"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -2244,12 +2973,23 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "physics"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -2276,12 +3016,26 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "physics"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -2305,12 +3059,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2334,12 +3097,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2363,12 +3135,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -2405,12 +3188,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2447,12 +3239,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2489,12 +3290,23 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -2518,12 +3330,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2547,12 +3368,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2589,12 +3419,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2631,12 +3470,23 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -2673,12 +3523,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2715,12 +3574,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2757,12 +3625,23 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -2786,12 +3665,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2815,12 +3703,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2857,12 +3754,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -2886,12 +3792,21 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2915,12 +3830,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -2957,12 +3883,21 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -2986,12 +3921,23 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -3020,12 +3966,21 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -3054,12 +4009,23 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "maths"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3094,6 +4060,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -3130,6 +4105,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "physics"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3166,6 +4152,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3202,6 +4199,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3238,6 +4246,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -3275,6 +4292,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3311,6 +4339,19 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "chemeng",
+     "civil"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3347,6 +4388,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -3381,6 +4431,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": true
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "maths"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3417,6 +4478,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3446,6 +4518,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -3475,6 +4556,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "postgrads",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "ece"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -3504,6 +4596,18 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero",
+     "mech"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -3540,6 +4644,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 5,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -3569,6 +4682,18 @@
     "method": "parser",
     "confidence": null,
     "needs_review": true
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "ece",
+     "eee"
+    ],
+    "basis": "role"
    }
   },
   {
@@ -3598,6 +4723,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "eee"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3627,6 +4763,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -3663,6 +4808,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3699,6 +4855,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "earth"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3735,6 +4902,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "experienced",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": 2,
+    "fields": [
+     "civil"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3764,6 +4942,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -3793,6 +4980,18 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -3829,6 +5028,18 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "chemeng"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3865,6 +5076,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -3907,6 +5129,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "kind"
    }
   },
   {
@@ -3949,6 +5180,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -3985,6 +5225,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "chem"
+    ],
+    "basis": "text"
    }
   },
   {
@@ -4014,6 +5265,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -4043,6 +5303,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -4072,6 +5341,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -4099,12 +5377,23 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T08:49:34+05:30",
+   "last_seen": "2026-12-19T10:24:22+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -4133,6 +5422,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -4162,6 +5460,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "kind"
    }
   },
   {
@@ -4191,6 +5498,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
    }
   },
   {
@@ -4220,6 +5536,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
    }
   },
   {
@@ -4249,6 +5574,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "kind"
    }
   },
   {
@@ -4278,6 +5612,17 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "ece"
+    ],
+    "basis": "kind"
    }
   },
   {
@@ -4307,6 +5652,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "kind"
    }
   },
   {
@@ -4336,6 +5690,15 @@
     "method": "parser",
     "confidence": null,
     "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "kind"
    }
   }
  ]
