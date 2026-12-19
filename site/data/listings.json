@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:09:25+05:30",
+ "generated_at": "2026-12-19T23:23:34+05:30",
  "count": 131,
  "listings": [
   {
@@ -491,6 +491,53 @@
    }
   },
   {
+   "id": "iitd-jobs:74135329e4cb",
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "unit": "Department of Chemistry",
+   "title": "Project position: Electrochemical ammonia synthesis using porous material-modified electrodes",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. IITD-IRD-339-2026 · PI: Biswarup Chakraborty · See the advertisement for the posts, eligibility and pay.",
+   "location": {
+    "city": "New Delhi",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-24",
+   "deadline_text": null,
+   "apply_url": null,
+   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796904197871_k72vmhq-2bb1dc3f.pdf",
+   "attachments": [
+    {
+     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796904197871_k72vmhq-2bb1dc3f.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-14T09:51:38+05:30",
+   "last_seen": "2026-12-14T22:08:34+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "chem"
+    ],
+    "basis": "text"
+   }
+  },
+  {
    "id": "iitd-jobs:7869d0675858",
    "source_id": "iitd-jobs",
    "org": "IIT Delhi",
@@ -919,7 +966,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -957,7 +1004,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1271,7 +1318,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1591,7 +1638,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1933,7 +1980,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1971,7 +2018,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2201,7 +2248,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T22:08:34+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2239,7 +2286,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2277,7 +2324,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2400,7 +2447,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2438,7 +2485,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-19T23:09:25+05:30",
+   "last_seen": "2026-12-19T23:23:34+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -5189,53 +5236,6 @@
     "experience_years": null,
     "fields": [],
     "basis": "role"
-   }
-  },
-  {
-   "id": "iitd-jobs:74135329e4cb",
-   "source_id": "iitd-jobs",
-   "org": "IIT Delhi",
-   "unit": "Department of Chemistry",
-   "title": "Project position: Electrochemical ammonia synthesis using porous material-modified electrodes",
-   "programme": null,
-   "kind": "project_position",
-   "summary": "Advt. no. IITD-IRD-339-2026 · PI: Biswarup Chakraborty · See the advertisement for the posts, eligibility and pay.",
-   "location": {
-    "city": "New Delhi",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": "2026-12-24",
-   "deadline_text": null,
-   "apply_url": null,
-   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796904197871_k72vmhq-2bb1dc3f.pdf",
-   "attachments": [
-    {
-     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796904197871_k72vmhq-2bb1dc3f.pdf",
-     "label": "Advertisement"
-    }
-   ],
-   "tags": [
-    "project"
-   ],
-   "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-14T22:08:34+05:30",
-   "status": "closed",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "unknown",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "chem"
-    ],
-    "basis": "text"
    }
   },
   {
