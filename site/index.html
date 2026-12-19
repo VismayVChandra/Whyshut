@@ -30,6 +30,20 @@
   </header>
 
   <main class="wrap">
+    <nav class="tabs" id="tabs" aria-label="View">
+      <button class="tab" id="tabSpace" type="button" aria-pressed="false">✨ My Space</button>
+      <button class="tab" id="tabAll" type="button" aria-pressed="false">🔭 Explore all</button>
+    </nav>
+
+    <section class="space" id="spaceBar" hidden aria-label="My Space">
+      <p class="who"><span id="spaceWho"></span> <button class="link" id="editProfile" type="button">Edit</button></p>
+      <p class="spacehelp" id="spaceHelp"></p>
+    </section>
+    <section class="space setupnudge" id="setupNudge" hidden>
+      <p>Tell us your year and branch, and <b>My Space</b> will show only the openings you can apply for.
+        <button class="btn primary" id="startSetup" type="button">Set up My Space</button></p>
+    </section>
+
     <section class="week" id="week" hidden aria-labelledby="weekTitle">
       <h2 id="weekTitle">Closing in the next 7 days</h2>
       <ul id="weekList"></ul>
@@ -41,6 +55,8 @@
       <div class="chips" id="kinds" role="group" aria-label="Type"></div>
       <div class="row">
         <select id="org" aria-label="Organisation"><option value="">All organisations</option></select>
+        <select id="field" aria-label="Subject"><option value="">All subjects</option></select>
+        <label class="toggle" id="fitOnlyWrap" hidden><input type="checkbox" id="fitOnly"> Only ones I can apply for</label>
         <button class="chip" id="mineBtn" type="button" aria-pressed="false">★ My list <span id="mineCount">0</span></button>
         <label class="toggle"><input type="checkbox" id="showClosed"> Show closed</label>
       </div>
@@ -75,7 +91,8 @@
       <ul id="health"></ul>
     </details>
     <p>Always check the official notice before applying. Whyshut only links to it and may miss details.
-      Your list, notes and last visit are stored only in this browser. Tips are shared by past applicants and checked by
+      Your profile, list, notes and last visit are stored only in this browser.
+      "Can apply" badges are read from each notice's text and can be wrong: the official notice decides. Tips are shared by past applicants and checked by
       volunteers; they're personal experiences, not official information.</p>
   </footer>
 
@@ -111,6 +128,41 @@
         </ol>
         <p>Apple Calendar and Outlook show reminders 3 days before and on the last day without extra setup.</p>
       </details>
+    </form>
+  </dialog>
+
+  <dialog id="setup" aria-labelledby="setupTitle">
+    <form method="dialog" class="dlg" id="setupForm">
+      <div class="dlg-head">
+        <h2 id="setupTitle">Set up My Space</h2>
+        <button class="x" value="cancel" aria-label="Close">×</button>
+      </div>
+      <p>Three quick questions, so My Space shows only what you can apply for. You can still explore everything else.</p>
+
+      <fieldset class="step">
+        <legend>1. Where are you right now?</legend>
+        <div class="chips" id="pLevel" role="radiogroup"></div>
+      </fieldset>
+
+      <fieldset class="step" id="degreeStep">
+        <legend>2. Your course and year</legend>
+        <div class="row">
+          <select id="pDegree" aria-label="Course"></select>
+          <select id="pYear" aria-label="Year of study"></select>
+        </div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend><span id="fieldsNum">3</span>. What are you interested in? <small>Pick any; none means everything.</small></legend>
+        <div class="chips" id="pFields"></div>
+      </fieldset>
+
+      <p class="note">Saved only on this device. Whyshut never sees it.</p>
+      <div class="actions">
+        <button class="btn primary" id="saveProfile" value="save">Show my space</button>
+        <button class="btn ghost" id="skipSetup" value="skip" formnovalidate>Skip, show everything</button>
+        <button class="link" id="clearProfile" type="button" hidden>Forget my profile</button>
+      </div>
     </form>
   </dialog>
 

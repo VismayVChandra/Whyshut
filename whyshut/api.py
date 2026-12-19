@@ -20,7 +20,7 @@ from .feeds import slug
 VERSION = 1
 FIELDS = (
     "id", "org", "unit", "title", "programme", "kind", "status", "deadline", "opens_on",
-    "summary", "source_url", "apply_url", "tags", "first_seen", "last_seen",
+    "summary", "source_url", "apply_url", "tags", "audience", "first_seen", "last_seen",
 )
 
 

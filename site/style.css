@@ -25,6 +25,7 @@
 
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.45; }
+[hidden] { display: none !important; }
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
 a { color: var(--accent); }
 
@@ -135,3 +136,28 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 .foot { color: var(--muted); font-size: 0.85rem; padding-bottom: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
 .foot ul { padding-left: 18px; }
 .foot .err { color: var(--accent); }
+
+/* My Space / Explore tabs */
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 14px 0 4px; background: var(--line); padding: 4px; border-radius: var(--radius); }
+.tab { border: 0; background: transparent; color: var(--muted); padding: 10px 8px; border-radius: 9px; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
+.tab[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
+.tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.space { margin: 8px 0 0; padding: 10px 14px; border-radius: var(--radius); background: var(--accent-soft); }
+.space p { margin: 0; }
+.space .who { font-size: 0.95rem; }
+.space .spacehelp { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+.setupnudge p { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 0.92rem; }
+#field { max-width: 100%; }
+
+/* "Can I apply?" badges */
+.badge.fit { background: var(--ok-soft); color: var(--ok); }
+.badge.check { background: var(--warn-soft); color: var(--warn); }
+.badge.nofit { background: transparent; color: var(--closed); border: 1px dashed var(--line); font-weight: 500; }
+
+/* Setup dialog */
+#setup .step { border: 0; padding: 0; margin: 14px 0 0; min-width: 0; }
+#setup legend { font-weight: 600; margin-bottom: 8px; padding: 0; }
+#setup legend small { font-weight: 400; color: var(--muted); }
+#setup .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+#setup select { max-width: 100%; }
+#setup .note { color: var(--muted); font-size: 0.85rem; margin: 14px 0 0; }

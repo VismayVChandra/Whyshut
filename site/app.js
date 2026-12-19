@@ -18,11 +18,31 @@ const STATUSES = {
   rejected: "Not selected",
   skipped: "Not applying",
 };
+// Subject ids come from whyshut/audience.py (FIELDS); keep the two lists in step.
+const FIELDS = {
+  cse: "Computer Science / AI", ece: "Electronics & Communication", eee: "Electrical", mech: "Mechanical",
+  civil: "Civil / Environmental", chemeng: "Chemical Engineering", aero: "Aerospace / Space",
+  materials: "Materials / Metallurgy", bio: "Biology / Biotech / Medical", physics: "Physics / Astronomy",
+  chem: "Chemistry", maths: "Maths / Statistics", earth: "Earth, Climate & Ocean", design: "Design",
+  mgmt: "Management / Humanities / Law",
+};
+const LEVELS = {
+  ug: "Doing my bachelor's", grad: "Finished my bachelor's", pg: "Doing my master's",
+  pgdone: "Finished my master's", phd: "Doing a PhD",
+};
+// course id -> [label, length in years]
+const DEGREES = {
+  btech: ["B.Tech / B.E.", 4], bsc: ["B.Sc / BCA / B.Com / B.A.", 3], bs: ["B.S. (4 years)", 4],
+  dual: ["BS-MS / Integrated M.Sc / Dual degree / B.Arch", 5], diploma: ["Diploma", 3],
+  mtech: ["M.Tech / M.E. / M.S.", 2], msc: ["M.Sc / MCA / MBA / M.A.", 2],
+};
+const UG_DEGREES = ["btech", "bsc", "bs", "dual", "diploma"];
+const PG_DEGREES = ["mtech", "msc"];
 const KEY = {
   track: "whyshut:track", saved: "whyshut:saved", lastVisit: "whyshut:lastVisit",
-  filters: "whyshut:filters", prev: "whyshut:prevVisit",
+  filters: "whyshut:filters", prev: "whyshut:prevVisit", profile: "whyshut:profile", skipped: "whyshut:setupSkipped",
 };
-const state = { q: "", kind: "", org: "", showClosed: false, mine: false, mineStatus: "" };
+const state = { q: "", kind: "", org: "", field: "", fitOnly: false, view: "", showClosed: false, mine: false, mineStatus: "" };
 let all = [];
 let feeds = [];
 let tips = [];
@@ -62,6 +82,59 @@ function ghosts() {
     .map(([id, t]) => ({ id, ...t.snap, status: "closed", gone: true, tags: [], attachments: [], extraction: {} }));
 }
 
+// --- your profile and "My Space" ------------------------------------------------
+// profile = { level, degree, year, fields: [] }, stored only in this browser.
+let profile = JSON.parse(localStorage.getItem(KEY.profile) || "null");
+const ordinal = (n) => n + (["th", "st", "nd", "rd"][n % 10 > 3 || Math.floor(n / 10) === 1 ? 0 : n % 10] || "th");
+function profileText(p) {
+  if (!p) return "";
+  const deg = DEGREES[p.degree]?.[0];
+  const where = ["ug", "pg"].includes(p.level) && deg
+    ? `${ordinal(p.year)}-year ${deg.split(" / ")[0]}` : LEVELS[p.level];
+  const f = p.fields.length ? p.fields.map((k) => FIELDS[k]).join(", ") : "any subject";
+  return `${where} · ${f}`;
+}
+// Can someone with this profile apply? -> { ok, check, why }
+function fit(x, p = profile) {
+  if (!p) return null;
+  const a = x.audience || { who: "unknown", levels: [], years: [], fields: [] };
+  const len = DEGREES[p.degree]?.[1] || (p.level === "pg" ? 2 : 4);
+  const studying = ["ug", "pg", "phd"].includes(p.level);
+  const finalYear = ["ug", "pg"].includes(p.level) && p.year >= len;
+  const yes = (why, check = false) => ({ ok: true, check, why });
+  const no = (why) => ({ ok: false, check: false, why });
+  switch (a.who) {
+    case "students": {
+      if (!studying) return no("For current students");
+      if (a.levels.length && !a.levels.includes(p.level)) {
+        const names = { ug: "bachelor's", pg: "master's", phd: "PhD" };
+        return no(`For ${a.levels.map((l) => names[l]).join(" / ")} students`);
+      }
+      if (p.level === "ug" && a.years.length) {
+        const ys = a.years.map((y) => (y === "final" ? len : y === "prefinal" ? len - 1 : y));
+        return ys.includes(p.year) ? yes(`Open to ${ordinal(p.year)}-years`) : no(`Not open to ${ordinal(p.year)}-years`);
+      }
+      return a.basis === "kind" ? yes("For students: check the year and branch rules", true) : yes("For students like you");
+    }
+    case "graduates":
+      if (["grad", "pg", "pgdone", "phd"].includes(p.level)) return yes("Needs a bachelor's degree: you have one");
+      if (p.level === "ug" && finalYear) return a.final_year_ok ? yes("Final-years may apply") : yes("Needs a degree: final-years can often apply", true);
+      return no("Needs a finished degree");
+    case "postgrads":
+      if (["pgdone", "phd"].includes(p.level)) return yes("Needs a master's or PhD: you qualify");
+      if (p.level === "pg" && finalYear) return yes("Needs a master's: final-years can often apply", true);
+      return no("Needs a master's or PhD");
+    case "experienced":
+      return no(a.experience_years ? `Needs ${a.experience_years}+ years' experience` : "Needs work experience");
+    default:
+      if (p.level === "ug" && !finalYear) return no("Eligibility not stated: usually needs a degree");
+      return yes("Eligibility not stated: check the notice", true);
+  }
+}
+const fieldMatch = (x, p = profile) =>
+  !p || !p.fields.length || !(x.audience?.fields || []).length || x.audience.fields.some((f) => p.fields.includes(f));
+const inSpace = (x) => x.status !== "closed" && fit(x)?.ok && fieldMatch(x);
+
 // --- last visit: "new since your last visit" survives reloads within the same session ---
 function trackVisit() {
   const inSession = sessionStorage.getItem(KEY.prev);
@@ -92,11 +165,13 @@ async function load() {
     for (const x of all) if (track[x.id]) track[x.id].snap = snap(x);
     persistTrack();
     renderMeta(l, h);
-    renderWeek();
+    setupWeek();
     renderControls();
     readFilters();
+    setupProfile();
     render();
     setupCalendar();
+    if (!profile && !localStorage.getItem(KEY.skipped)) openSetup();
   } catch (e) {
     console.error(e);
     $("meta").textContent = "Couldn't load listings. If you opened this file directly, serve the folder instead (see README).";
@@ -121,7 +196,7 @@ function renderMeta(l, h) {
 }
 
 function renderWeek() {
-  const soon = all
+  const soon = (state.view === "space" && profile ? all.filter(inSpace) : all)
     .filter((x) => !["closed", "upcoming"].includes(x.status) && x.deadline && daysUntil(x.deadline) >= 0 && daysUntil(x.deadline) <= 7)
     .sort((a, b) => a.deadline.localeCompare(b.deadline));
   $("week").hidden = soon.length === 0;
@@ -141,12 +216,15 @@ function renderWeek() {
         <span class="t">${esc(x.title)}${mine}</span><span class="o">${esc(x.org)}</span></a></li>`;
     })
     .join("");
+  $("weekTitle").textContent = state.view === "space" && profile ? "Closing in the next 7 days, for you" : "Closing in the next 7 days";
+}
+function setupWeek() {
   $("weekList").addEventListener("click", (e) => {
     const a = e.target.closest("[data-jump]");
     if (!a) return;
     e.preventDefault();
-    Object.assign(state, { q: "", kind: "", org: "", mine: false, mineStatus: "" });
-    $("q").value = ""; $("org").value = "";
+    Object.assign(state, { q: "", kind: "", org: "", field: "", mine: false, mineStatus: "" });
+    $("q").value = ""; $("org").value = ""; $("field").value = "";
     update();
     const el = document.getElementById("card-" + cssId(a.dataset.jump));
     el?.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -168,6 +246,16 @@ function renderControls() {
   const orgs = [...new Set(all.map((x) => x.org))].sort();
   $("org").insertAdjacentHTML("beforeend", orgs.map((o) => `<option>${esc(o)}</option>`).join(""));
   $("org").addEventListener("change", (e) => { state.org = e.target.value; update(); });
+  const fieldsPresent = new Set(all.flatMap((x) => x.audience?.fields || []));
+  $("field").insertAdjacentHTML("beforeend", Object.entries(FIELDS).filter(([k]) => fieldsPresent.has(k))
+    .map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join(""));
+  $("field").addEventListener("change", (e) => { state.field = e.target.value; update(); });
+  $("fitOnly").addEventListener("change", (e) => { state.fitOnly = e.target.checked; update(); });
+  $("tabSpace").addEventListener("click", () => {
+    if (!profile) return openSetup();
+    state.view = "space"; state.mine = false; update();
+  });
+  $("tabAll").addEventListener("click", () => { state.view = "all"; state.mine = false; update(); });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; update(); });
   $("showClosed").addEventListener("change", (e) => { state.showClosed = e.target.checked; update(); });
   $("mineBtn").addEventListener("click", () => { state.mine = !state.mine; state.mineStatus = ""; update(); });
@@ -216,12 +304,17 @@ function readFilters() {
   state.q = p.get("q") || "";
   state.kind = p.get("kind") || "";
   state.org = p.get("org") || "";
+  state.field = FIELDS[p.get("field")] ? p.get("field") : "";
+  state.fitOnly = p.get("fit") === "1";
+  state.view = p.get("view") === "all" || !profile ? "all" : "space";
   state.showClosed = p.get("closed") === "1";
   state.mine = p.get("mine") === "1" || p.get("saved") === "1";
   state.mineStatus = STATUSES[p.get("status")] ? p.get("status") : "";
   if (state.org && !all.some((x) => x.org === state.org)) state.org = "";
   $("q").value = state.q;
   $("org").value = state.org;
+  $("field").value = state.field;
+  $("fitOnly").checked = state.fitOnly;
   $("showClosed").checked = state.showClosed;
 }
 function update() {
@@ -229,6 +322,9 @@ function update() {
   if (state.q) p.set("q", state.q);
   if (state.kind) p.set("kind", state.kind);
   if (state.org) p.set("org", state.org);
+  if (state.field) p.set("field", state.field);
+  if (state.fitOnly) p.set("fit", "1");
+  if (state.view === "all" && profile) p.set("view", "all");
   if (state.showClosed) p.set("closed", "1");
   if (state.mine) p.set("mine", "1");
   if (state.mine && state.mineStatus) p.set("status", state.mineStatus);
@@ -243,7 +339,12 @@ function matches(x) {
   if (state.mine) {
     if (!track[x.id]) return false;
     if (state.mineStatus && track[x.id].status !== state.mineStatus) return false;
-  } else if (!state.showClosed && x.status === "closed") return false;
+  } else {
+    if (state.view === "space" && profile && !inSpace(x)) return false;
+    if (state.view !== "space" && state.fitOnly && profile && !fit(x).ok) return false;
+    if (!state.showClosed && x.status === "closed") return false;
+  }
+  if (state.field && !(x.audience?.fields || []).includes(state.field)) return false;
   if (state.kind && x.kind !== state.kind) return false;
   if (state.org && x.org !== state.org) return false;
   if (state.q) {
@@ -277,6 +378,8 @@ function tipsBlock(x) {
 // --- cards ---------------------------------------------------------------------
 function badges(x) {
   const out = [];
+  const f = !x.gone && x.status !== "closed" ? fit(x) : null;
+  if (f) out.push(`<span class="badge ${f.ok ? (f.check ? "check" : "fit") : "nofit"}" title="Read from the notice's text: the notice decides">${f.ok ? (f.check ? "⚠ " : "✓ ") : "✕ "}${esc(f.why)}</span>`);
   if (isNewForYou(x)) out.push(`<span class="badge new">New since your last visit</span>`);
   if (x.gone) out.push(`<span class="badge closed">No longer listed</span>`);
   else if (x.status === "upcoming" && x.opens_on) {
@@ -360,15 +463,32 @@ function renderMineBar() {
 function render() {
   document.querySelectorAll("#kinds .chip").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.kind === state.kind)));
   $("mineBtn").setAttribute("aria-pressed", String(state.mine));
+  const space = state.view === "space" && profile && !state.mine;
+  $("tabSpace").setAttribute("aria-pressed", String(Boolean(space)));
+  $("tabAll").setAttribute("aria-pressed", String(state.view !== "space" && !state.mine));
+  $("spaceBar").hidden = !space;
+  $("setupNudge").hidden = Boolean(profile) || state.mine;
+  $("fitOnlyWrap").hidden = !profile || Boolean(space);
+  if (profile) $("spaceWho").innerHTML = `For you: <b>${esc(profileText(profile))}</b>`;
+  renderWeek();
   renderMineBar();
   const pool = state.mine ? [...all, ...ghosts()] : all;
   const shown = pool.filter(matches);
+  // In My Space, sure matches come before "check the notice" ones (the sort is stable, so deadlines stay in order).
+  if (space) shown.sort((a, b) => fit(a).check - fit(b).check);
   $("list").innerHTML = shown.map(card).join("");
   $("count").textContent = state.mine
     ? `${shown.length} in my list`
-    : `${shown.length} ${shown.length === 1 ? "opening" : "openings"}`;
+    : `${shown.length} ${shown.length === 1 ? "opening" : "openings"}${space ? " you can apply for" : ""}`;
+  if (space) {
+    const eligible = all.filter((x) => x.status !== "closed" && fit(x).ok).length;
+    const other = eligible - all.filter(inSpace).length;
+    $("spaceHelp").textContent = (other > 0 ? `${other} more you can apply for are in other subjects. ` : "") +
+      "Openings you can't apply for yet are hidden here; see them in Explore all.";
+  }
   $("empty").textContent = state.mine
     ? "Your list is empty. Tap ☆ on an opening to keep it here and track your application."
+    : space ? "Nothing open for you right now. Add more subjects (Edit above), or look in Explore all; new openings arrive twice a day."
     : "Nothing matches. Try clearing a filter.";
   $("empty").hidden = shown.length > 0;
   $("savedIcs").hidden = !(state.mine && shown.some((x) => x.deadline && x.status !== "closed"));
@@ -404,6 +524,74 @@ async function importList(e) {
     $("importMsg").textContent = "That file isn't a Whyshut list export.";
   }
   e.target.value = "";
+}
+
+// --- setup ("introduction") dialog --------------------------------------------
+const draft = { level: "ug", degree: "btech", year: 1, fields: [] };
+function openSetup() {
+  Object.assign(draft, profile ? { ...profile, fields: [...profile.fields] } : { level: "ug", degree: "btech", year: 1, fields: [] });
+  draft.degree ||= "btech";
+  draft.year ||= 1;
+  $("clearProfile").hidden = !profile;
+  drawSetup();
+  $("setup").showModal();
+}
+function drawSetup() {
+  $("pLevel").innerHTML = Object.entries(LEVELS)
+    .map(([k, v]) => `<button type="button" class="chip" role="radio" data-level="${k}" aria-checked="${draft.level === k}" aria-pressed="${draft.level === k}">${esc(v)}</button>`)
+    .join("");
+  const studying = ["ug", "pg"].includes(draft.level);
+  $("degreeStep").hidden = !studying;
+  $("fieldsNum").textContent = studying ? "3" : "2";
+  if (studying) {
+    const list = draft.level === "ug" ? UG_DEGREES : PG_DEGREES;
+    if (!list.includes(draft.degree)) draft.degree = list[0];
+    $("pDegree").innerHTML = list.map((k) => `<option value="${k}"${draft.degree === k ? " selected" : ""}>${esc(DEGREES[k][0])}</option>`).join("");
+    const len = DEGREES[draft.degree][1];
+    draft.year = Math.min(Math.max(1, draft.year), len);
+    $("pYear").innerHTML = Array.from({ length: len }, (_, i) => i + 1)
+      .map((y) => `<option value="${y}"${draft.year === y ? " selected" : ""}>${ordinal(y)} year${y === len ? " (final)" : ""}</option>`).join("");
+  }
+  $("pFields").innerHTML = Object.entries(FIELDS)
+    .map(([k, v]) => `<button type="button" class="chip" data-field="${k}" aria-pressed="${draft.fields.includes(k)}">${esc(v)}</button>`)
+    .join("");
+}
+function setupProfile() {
+  $("pLevel").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-level]");
+    if (b) { draft.level = b.dataset.level; drawSetup(); }
+  });
+  $("pDegree").addEventListener("change", (e) => { draft.degree = e.target.value; drawSetup(); });
+  $("pYear").addEventListener("change", (e) => { draft.year = Number(e.target.value); });
+  $("pFields").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-field]");
+    if (!b) return;
+    const k = b.dataset.field;
+    draft.fields = draft.fields.includes(k) ? draft.fields.filter((f) => f !== k) : [...draft.fields, k];
+    b.setAttribute("aria-pressed", String(draft.fields.includes(k)));
+  });
+  $("editProfile").addEventListener("click", openSetup);
+  $("startSetup").addEventListener("click", openSetup);
+  $("clearProfile").addEventListener("click", () => {
+    profile = null;
+    localStorage.removeItem(KEY.profile);
+    $("setup").close();
+    state.view = "all";
+    update();
+  });
+  $("setup").addEventListener("close", () => {
+    const v = $("setup").returnValue;
+    if (v === "save") {
+      const studying = ["ug", "pg"].includes(draft.level);
+      profile = { level: draft.level, degree: studying ? draft.degree : null, year: studying ? draft.year : null, fields: draft.fields };
+      localStorage.setItem(KEY.profile, JSON.stringify(profile));
+      state.view = "space"; state.mine = false; state.fitOnly = false;
+      update();
+    } else if (!profile) {
+      localStorage.setItem(KEY.skipped, "1");  // don't ask again on every visit; the nudge stays
+    }
+    $("setup").returnValue = "";
+  });
 }
 
 // --- calendar ---------------------------------------------------------------

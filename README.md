@@ -13,6 +13,13 @@ or a PDF. Whyshut watches those pages, turns the notices into clean listings, an
 Google, Apple or Outlook calendar and every deadline shows up with reminders. Saved openings, "new since your last
 visit" and filters are stored in the student's own browser. Whyshut collects no personal data.
 
+**My Space, for students:** on the first visit the site asks three questions (bachelor's/master's, course and
+year, subjects of interest) and then shows only the openings that student can apply for. A 3rd-year B.Tech
+student doesn't see posts that need a degree or a master's; a final-year does, marked "check the notice".
+**Explore all** shows everything, with a subject filter and a "can I apply?" badge on each card. Who can apply
+and the subjects are read from each notice by [whyshut/audience.py](whyshut/audience.py); the profile stays in the
+student's browser.
+
 ## How it works
 
 ```

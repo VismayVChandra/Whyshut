@@ -36,6 +36,21 @@
       }
     },
 
+    "audience": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Who can apply and which subjects it is about, read by whyshut/audience.py. A heuristic: the official notice decides.",
+      "properties": {
+        "who": { "enum": ["students", "graduates", "postgrads", "experienced", "unknown"] },
+        "levels": { "type": "array", "items": { "enum": ["ug", "pg", "phd"] }, "uniqueItems": true },
+        "years": { "type": "array", "items": { "anyOf": [{ "type": "integer", "minimum": 1, "maximum": 5 }, { "enum": ["prefinal", "final"] }] } },
+        "final_year_ok": { "type": "boolean" },
+        "experience_years": { "type": ["integer", "null"] },
+        "fields": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "basis": { "enum": ["text", "role", "kind"] }
+      }
+    },
+
     "stipend": {
       "type": ["object", "null"],
       "additionalProperties": false,
