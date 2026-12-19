@@ -1,11 +1,1 @@
-[
- {
-  "source_id": "tifr-cam-internship",
-  "org": "TIFR Centre for Applicable Mathematics",
-  "url": "https://www.math.tifrbng.res.in/academic/internships",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: ConnectTimeout: timed out",
-  "last_ok": "2026-12-19T10:24:22+05:30"
- }
-]
+[]
