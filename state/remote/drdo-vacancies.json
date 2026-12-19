@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-18T18:05:38+05:30",
+ "fetched_at": "2026-12-19T08:48:46+05:30",
  "status": "ok",
  "items": [
   {
@@ -130,48 +130,6 @@
    "method": "parser"
   },
   {
-   "title": "SAG, Delhi invites UG & PG Engineering/Science Students for 6 Month Paid Internship",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/sag-delhi-invites-ug-pg-engineeringscience-students-6-month-paid-internship",
-   "kind": null,
-   "unit": "SAG, Delhi",
-   "programme": null,
-   "summary": "Advertisement no. SAG/HR/4205/Paid_Internship/2026/02",
-   "deadline": "2026-12-18",
-   "deadline_text": null,
-   "opens_on": "2026-12-08",
-   "apply_url": null,
-   "city": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
-   "title": "NSTL, VISAKHAPATNAM invites application for Apprenticeship Training to Graduate/Diploma/ITI candidates",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/nstl-visakhapatnam-invites-application-apprenticeship-training",
-   "kind": null,
-   "unit": "NSTL, VISAKHAPATNAM",
-   "programme": null,
-   "summary": "Advertisement no. NSTL/ESTT/GAD/003/APPREN/OCT/2026",
-   "deadline": "2026-12-18",
-   "deadline_text": null,
-   "opens_on": "2026-12-02",
-   "apply_url": null,
-   "city": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
    "title": "INMAS, Delhi invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
    "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internship-pursuing-enggscience-ugpg",
    "kind": null,
@@ -193,13 +151,13 @@
    "method": "parser"
   },
   {
-   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
+   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
    "kind": null,
-   "unit": "CABS, Bengaluru",
+   "unit": "DEAL, Dehradun",
    "programme": null,
-   "summary": "Advertisement no. CABS/JRF/2027/01",
-   "deadline": "2027-01-29",
+   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
+   "deadline": "2026-12-27",
    "deadline_text": null,
    "opens_on": "2026-11-27",
    "apply_url": null,
@@ -214,13 +172,13 @@
    "method": "parser"
   },
   {
-   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
+   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
    "kind": null,
-   "unit": "DEAL, Dehradun",
+   "unit": "CABS, Bengaluru",
    "programme": null,
-   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
-   "deadline": "2026-12-27",
+   "summary": "Advertisement no. CABS/JRF/2027/01",
+   "deadline": "2027-01-29",
    "deadline_text": null,
    "opens_on": "2026-11-27",
    "apply_url": null,
