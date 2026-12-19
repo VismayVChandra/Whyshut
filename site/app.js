@@ -133,7 +133,11 @@ function fit(x, p = profile) {
 }
 const fieldMatch = (x, p = profile) =>
   !p || !p.fields.length || !(x.audience?.fields || []).length || x.audience.fields.some((f) => p.fields.includes(f));
-const inSpace = (x) => x.status !== "closed" && fit(x)?.ok && fieldMatch(x);
+// "next-cycle" = a programme whose last call has closed but that usually comes back (e.g. summer internships).
+const nextCycle = (x) => (x.tags || []).includes("next-cycle");
+const forYou = (x) => x.status !== "closed" && fit(x)?.ok && fieldMatch(x);
+const inSpace = (x) => forYou(x) && !nextCycle(x);   // can apply now
+const laterInSpace = (x) => forYou(x) && nextCycle(x); // will be able to apply next time
 
 // --- last visit: "new since your last visit" survives reloads within the same session ---
 function trackVisit() {
@@ -270,14 +274,14 @@ function renderControls() {
   $("importFile").addEventListener("change", importList);
 
   // Card interactions (event delegation, since cards are re-rendered)
-  $("list").addEventListener("click", (e) => {
+  for (const el of [$("list"), $("laterList")]) el.addEventListener("click", (e) => {
     const star = e.target.closest(".star");
     if (star) {
       setStatus(star.dataset.id, track[star.dataset.id] ? null : "saved");
       render();
     }
   });
-  $("list").addEventListener("change", (e) => {
+  for (const el of [$("list"), $("laterList")]) el.addEventListener("change", (e) => {
     const sel = e.target.closest(".status");
     if (sel) {
       setStatus(sel.dataset.id, sel.value || null);
@@ -285,7 +289,7 @@ function renderControls() {
     }
   });
   let t;
-  $("list").addEventListener("input", (e) => {
+  for (const el of [$("list"), $("laterList")]) el.addEventListener("input", (e) => {
     const ta = e.target.closest(".note-input");
     if (!ta || !track[ta.dataset.id]) return;
     clearTimeout(t);
@@ -335,12 +339,12 @@ function update() {
   syncFeedPick();
 }
 
-function matches(x) {
+function matches(x, later = false) {
   if (state.mine) {
     if (!track[x.id]) return false;
     if (state.mineStatus && track[x.id].status !== state.mineStatus) return false;
   } else {
-    if (state.view === "space" && profile && !inSpace(x)) return false;
+    if (state.view === "space" && profile && !(later ? laterInSpace(x) : inSpace(x))) return false;
     if (state.view !== "space" && state.fitOnly && profile && !fit(x).ok) return false;
     if (!state.showClosed && x.status === "closed") return false;
   }
@@ -379,7 +383,8 @@ function tipsBlock(x) {
 function badges(x) {
   const out = [];
   const f = !x.gone && x.status !== "closed" ? fit(x) : null;
-  if (f) out.push(`<span class="badge ${f.ok ? (f.check ? "check" : "fit") : "nofit"}" title="Read from the notice's text: the notice decides">${f.ok ? (f.check ? "⚠ " : "✓ ") : "✕ "}${esc(f.why)}</span>`);
+  const why = f && f.ok && nextCycle(x) ? "You can apply next time it opens" : f?.why;
+  if (f) out.push(`<span class="badge ${f.ok ? (f.check ? "check" : "fit") : "nofit"}" title="Read from the notice's text: the notice decides">${f.ok ? (f.check ? "⚠ " : "✓ ") : "✕ "}${esc(why)}</span>`);
   if (isNewForYou(x)) out.push(`<span class="badge new">New since your last visit</span>`);
   if (x.gone) out.push(`<span class="badge closed">No longer listed</span>`);
   else if (x.status === "upcoming" && x.opens_on) {
@@ -473,15 +478,18 @@ function render() {
   renderWeek();
   renderMineBar();
   const pool = state.mine ? [...all, ...ghosts()] : all;
-  const shown = pool.filter(matches);
+  const shown = pool.filter((x) => matches(x));
   // In My Space, sure matches come before "check the notice" ones (the sort is stable, so deadlines stay in order).
   if (space) shown.sort((a, b) => fit(a).check - fit(b).check);
   $("list").innerHTML = shown.map(card).join("");
+  const later = space ? all.filter((x) => matches(x, true)) : [];
+  $("later").hidden = !later.length;
+  $("laterList").innerHTML = later.map(card).join("");
   $("count").textContent = state.mine
     ? `${shown.length} in my list`
     : `${shown.length} ${shown.length === 1 ? "opening" : "openings"}${space ? " you can apply for" : ""}`;
   if (space) {
-    const eligible = all.filter((x) => x.status !== "closed" && fit(x).ok).length;
+    const eligible = all.filter((x) => x.status !== "closed" && !nextCycle(x) && fit(x).ok).length;
     const other = eligible - all.filter(inSpace).length;
     $("spaceHelp").textContent = (other > 0 ? `${other} more you can apply for are in other subjects. ` : "") +
       "Openings you can't apply for yet are hidden here; see them in Explore all.";
