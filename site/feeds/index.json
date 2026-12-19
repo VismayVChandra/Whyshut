@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 58
+  "deadlines": 57
  },
  {
   "slug": "kind-apprenticeship",
@@ -38,7 +38,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 37
+  "deadlines": 36
  },
  {
   "slug": "org-drdo",
@@ -80,7 +80,7 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 21
+  "deadlines": 20
  },
  {
   "slug": "org-iit-guwahati",
