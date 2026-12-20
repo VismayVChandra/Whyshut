@@ -41,6 +41,18 @@
   "deadlines": 36
  },
  {
+  "slug": "org-abb",
+  "title": "ABB",
+  "org": "ABB",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-airbus",
+  "title": "Airbus",
+  "org": "Airbus",
+  "deadlines": 0
+ },
+ {
   "slug": "org-beml",
   "title": "BEML",
   "org": "BEML",
@@ -149,6 +161,12 @@
   "deadlines": 1
  },
  {
+  "slug": "org-magna",
+  "title": "Magna",
+  "org": "Magna",
+  "deadlines": 0
+ },
+ {
   "slug": "org-nit-karnataka-surathkal",
   "title": "NIT Karnataka, Surathkal",
   "org": "NIT Karnataka, Surathkal",
@@ -170,6 +188,12 @@
   "slug": "org-tifr-centre-for-applicable-mathematics",
   "title": "TIFR Centre for Applicable Mathematics",
   "org": "TIFR Centre for Applicable Mathematics",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-thales",
+  "title": "Thales",
+  "org": "Thales",
   "deadlines": 0
  }
 ]
