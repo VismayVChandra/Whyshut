@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 58
+  "deadlines": 60
  },
  {
   "slug": "kind-apprenticeship",
@@ -20,7 +20,7 @@
   "slug": "kind-internship",
   "title": "Internships",
   "kind": "internship",
-  "deadlines": 3
+  "deadlines": 5
  },
  {
   "slug": "kind-job",
@@ -63,6 +63,12 @@
   "title": "Bajaj Auto",
   "org": "Bajaj Auto",
   "deadlines": 0
+ },
+ {
+  "slug": "org-cochin-shipyard",
+  "title": "Cochin Shipyard",
+  "org": "Cochin Shipyard",
+  "deadlines": 2
  },
  {
   "slug": "org-drdo",
