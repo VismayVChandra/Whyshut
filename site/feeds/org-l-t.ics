@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Whyshut//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whyshut: L&T
+X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
+ tes.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:manual-24be1bd00781@whyshut
+DTSTAMP:20261220T042347Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: L&T Build India Scholarship 2027: sponsored M.Tech + job 
+ at L&T
+DESCRIPTION:L&T\nOfficial notice: https://www.larsentoubro.com/careers/buil
+ d-india-scholarship/\nApply: https://bis.lntedutech.com/candidate/registra
+ tion-form\nAlways check the official notice before applying.
+URL:https://www.larsentoubro.com/careers/build-india-scholarship/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: L&T Build India Scholarship 2027: sponsored M.Tech
+  + job at L&T
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: L&T Build India Scholarship 2027: sponsored M.Tech + 
+ job at L&T
+END:VALARM
+END:VEVENT
+END:VCALENDAR

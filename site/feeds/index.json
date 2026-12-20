@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 57
+  "deadlines": 58
  },
  {
   "slug": "kind-apprenticeship",
@@ -14,7 +14,7 @@
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
-  "deadlines": 11
+  "deadlines": 12
  },
  {
   "slug": "kind-internship",
@@ -69,6 +69,24 @@
   "title": "DRDO",
   "org": "DRDO",
   "deadlines": 11
+ },
+ {
+  "slug": "org-emerson",
+  "title": "Emerson",
+  "org": "Emerson",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-hitachi-energy",
+  "title": "Hitachi Energy",
+  "org": "Hitachi Energy",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-honeywell",
+  "title": "Honeywell",
+  "org": "Honeywell",
+  "deadlines": 0
  },
  {
   "slug": "org-iiser-thiruvananthapuram",
@@ -155,6 +173,12 @@
   "deadlines": 1
  },
  {
+  "slug": "org-l-t",
+  "title": "L&T",
+  "org": "L&T",
+  "deadlines": 1
+ },
+ {
   "slug": "org-lpsc-isro",
   "title": "LPSC (ISRO)",
   "org": "LPSC (ISRO)",
@@ -194,6 +218,12 @@
   "slug": "org-thales",
   "title": "Thales",
   "org": "Thales",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-wabtec",
+  "title": "Wabtec",
+  "org": "Wabtec",
   "deadlines": 0
  }
 ]
