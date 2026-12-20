@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-19T18:00:13+05:30",
+ "fetched_at": "2026-12-20T09:17:58+05:30",
  "status": "ok",
  "items": [
   {
@@ -15,6 +15,7 @@
    "opens_on": "2026-12-17",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -36,6 +37,7 @@
    "opens_on": "2026-12-17",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -57,6 +59,7 @@
    "opens_on": "2026-12-14",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -78,6 +81,7 @@
    "opens_on": "2026-12-10",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -99,6 +103,7 @@
    "opens_on": "2026-12-09",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -120,6 +125,7 @@
    "opens_on": "2026-12-09",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -141,27 +147,7 @@
    "opens_on": "2026-11-30",
    "apply_url": null,
    "city": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
-   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
-   "kind": null,
-   "unit": "CABS, Bengaluru",
-   "programme": null,
-   "summary": "Advertisement no. CABS/JRF/2027/01",
-   "deadline": "2027-01-29",
-   "deadline_text": null,
-   "opens_on": "2026-11-27",
-   "apply_url": null,
-   "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -183,6 +169,29 @@
    "opens_on": "2026-11-27",
    "apply_url": null,
    "city": null,
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "govt",
+    "defence"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
+   "kind": null,
+   "unit": "CABS, Bengaluru",
+   "programme": null,
+   "summary": "Advertisement no. CABS/JRF/2027/01",
+   "deadline": "2027-01-29",
+   "deadline_text": null,
+   "opens_on": "2026-11-27",
+   "apply_url": null,
+   "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -204,6 +213,7 @@
    "opens_on": "2026-11-25",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
@@ -225,6 +235,7 @@
    "opens_on": "2025-12-11",
    "apply_url": null,
    "city": null,
+   "duration": null,
    "attachments": [],
    "tags": [
     "govt",
