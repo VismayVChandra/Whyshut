@@ -48,6 +48,15 @@ class Fetcher:
             time.sleep(wait)
         self._last = time.monotonic()
         r = self.client.post(url, json=payload) if payload is not None else self.client.get(url)
+        if r.status_code == 429:
+            # "Too many requests": do as asked and wait (Retry-After, at most 90 s), then try once more.
+            try:
+                pause = min(float(r.headers.get("Retry-After", 45)), 90)
+            except ValueError:
+                pause = 45
+            time.sleep(pause)
+            self._last = time.monotonic()
+            r = self.client.post(url, json=payload) if payload is not None else self.client.get(url)
         r.raise_for_status()
         return r.json()
 

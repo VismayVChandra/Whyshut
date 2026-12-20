@@ -53,3 +53,17 @@ def test_oracle_filters_to_india_and_student_roles():
 
 def test_chemical_eng_abbreviation():
     assert fields_of("Intern Bachelors Chemical Eng") == ["chemeng"]
+
+
+def test_workday_reuses_postings_seen_last_run():
+    host = "https://co.wd3.myworkdayjobs.com"
+    search = {"facets": [], "jobPostings": [{"title": "Mechanical Intern", "externalPath": "/job/Pune/Mech-Intern_1",
+                                            "locationsText": "Pune, India"}]}
+    known = {f"{host}/en-US/Site/job/Pune/Mech-Intern_1": {
+        "title": "Mechanical Intern", "source_url": f"{host}/en-US/Site/job/Pune/Mech-Intern_1", "kind": "internship",
+        "summary": "Six months in Pune", "duration": "6 months", "city": "Pune", "tags": ["company"]}}
+    f = FakeFetch([("/jobs", search)])  # a detail request would raise: no route for it
+    src = {"org": "Co", "_known": known, "scraper_options": {"tenant": "co", "wd": 3, "site": "Site", "terms": ["intern"]}}
+    items = ats.workday(src, f)
+    assert [i.duration for i in items] == ["6 months"]
+    assert not any("/job/Pune" in u and "/jobs" not in u for u in f.calls)

@@ -18,6 +18,7 @@ import argparse
 import json
 import subprocess
 import sys
+import time
 import traceback
 from dataclasses import asdict, fields
 from datetime import date, datetime, timedelta, timezone
@@ -35,6 +36,7 @@ REMOTE_DIR = ROOT / "state" / "remote"
 IST = timezone(timedelta(hours=5, minutes=30))
 # Two missed runs (12 h apart) plus slack: after this, results count as a failure.
 MAX_AGE = timedelta(hours=36)
+PAUSE = 15  # seconds between sources
 _DATES = {"deadline", "opens_on"}
 
 
@@ -73,9 +75,19 @@ def read(src: dict, now: datetime, folder: Path = REMOTE_DIR) -> list[Item]:
     return [decode(x) for x in data.get("items", [])]
 
 
+def known_items(source_id: str, folder: Path = REMOTE_DIR) -> dict[str, dict]:
+    """Postings found by the last good run, by link, so scrapers needn't open them again."""
+    p = path_for(source_id, folder)
+    if not p.exists():
+        return {}
+    data = json.loads(p.read_text(encoding="utf-8"))
+    return {x["source_url"]: x for x in data.get("items", [])} if data.get("status") == "ok" else {}
+
+
 def run(src: dict, fetch: Fetcher, pdfs: PdfReader, now: datetime) -> dict:
     out = {"source_id": src["id"], "fetched_at": now.isoformat()}
     try:
+        src = {**src, "_known": known_items(src["id"])}
         items = SCRAPERS[src["scraper"]](src, fetch)
         pdfs.enrich(items, fetch)  # the PDFs are on the same blocked site, so read them here too
         out.update(status="ok", items=[encode(it) for it in items])
@@ -115,7 +127,9 @@ def main() -> int:
     fetch = Fetcher()
     pdfs = PdfReader(REMOTE_DIR / "pdf_cache.json")
     failed = 0
-    for src in chosen:
+    for i, src in enumerate(chosen):
+        if i:
+            time.sleep(PAUSE)  # several sources share one host (Workday): don't hit it back to back
         res = run(src, fetch, pdfs, now)
         path_for(src["id"]).write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         failed += res["status"] != "ok"

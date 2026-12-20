@@ -1,7 +1,6 @@
 {
  "source_id": "ge-aerospace-india",
- "fetched_at": "2026-12-20T18:00:14+05:30",
- "status": "error",
- "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+ "fetched_at": "2026-12-20T20:08:53+05:30",
+ "status": "ok",
  "items": []
 }

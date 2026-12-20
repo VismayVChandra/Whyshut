@@ -22,6 +22,7 @@ back to the company's own posting. Options in sources.yaml:
 from __future__ import annotations
 
 import re
+from dataclasses import fields
 from datetime import date
 from urllib.parse import urljoin
 
@@ -32,6 +33,8 @@ from ..model import Item
 from ..text import clean
 from ..work import duration_of
 
+_ITEM_FIELDS = {f.name for f in fields(Item)}
+_ITEM_DATES = {"deadline", "opens_on"}  # workday items carry no dates; keep them out of reuse
 TERMS = ["intern", "apprentice", "trainee", "graduate"]
 # Titles we keep: roles for students and fresh graduates, not "Internal Auditor" or "Senior Manager".
 _STUDENT_ROLE = re.compile(r"\bintern(?:s|ship)?\b|\bapprentice(?:ship)?\b|\btrainee\b|\bworking student\b|\bco-?op\b"
@@ -110,8 +113,13 @@ def workday(source: dict, fetch: Fetcher) -> list[Item]:
             if len(posts) < 20 or (not india and offset >= 40):
                 break
 
+    known = source.get("_known") or {}  # what the last run found (India runner), by link
     items = []
     for path, p in list(found.items())[: o.get("max_jobs", 40)]:
+        link = f"{host}/en-US/{site}{path}"
+        if link in known:
+            items.append(Item(**{k: v for k, v in known[link].items() if k in _ITEM_FIELDS and k not in _ITEM_DATES}))
+            continue
         title = clean(p["title"])
         desc, place, time_type = "", p.get("locationsText") or "", ""
         try:
@@ -124,7 +132,7 @@ def workday(source: dict, fetch: Fetcher) -> list[Item]:
         city = re.split(r"[,(]", str(place).replace("IND - ", ""))[0].strip() or None
         items.append(Item(
             title=title,
-            source_url=f"{host}/en-US/{site}{path}",
+            source_url=link,
             kind=_kind(title),
             unit=city and f"{source['org']} India",
             summary=_summary(time_type, place, _role_part(desc)),
