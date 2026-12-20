@@ -1,0 +1,30 @@
+{
+ "source_id": "abb-india",
+ "fetched_at": "2026-12-20T09:28:09+05:30",
+ "status": "ok",
+ "items": [
+  {
+   "title": "ITI - Trainee",
+   "source_url": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Vadodara-Gujarat-India/ITI---Trainee_JR00001300",
+   "kind": "job",
+   "unit": "ABB India",
+   "programme": null,
+   "summary": "Vadodara, Gujarat, India · and responsibilities In this role, you will have the opportunity to support the Production Technician in defining processes. Each day, you will learn to accomplish relevant tasks through on-the-job training and applying this knowledge to support production. You will also showcase your expertise by optimizing the cost, quality, and on-time delivery of products. You will be mainly accountable for: Supporting the implementation, delivery, and continuous improvement of products and services within the defined area as directed. Monitoring (under the…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Vadodara",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:robotics",
+    "sector:eee"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  }
+ ]
+}

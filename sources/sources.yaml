@@ -797,6 +797,7 @@ sources:
     notes: >
       Bengaluru engineering centre: airframe, systems, digital. Internships and apprentices, mostly Jan–May. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: ag
       wd: 3
@@ -817,6 +818,7 @@ sources:
     notes: >
       Boeing India Engineering & Technology Center, Bengaluru. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: boeing
       wd: 1
@@ -837,6 +839,7 @@ sources:
     notes: >
       Jet engines (Bengaluru, Pune). No country filter on this site: Indian cities are matched instead. Runs development programmes for graduates. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: geaerospace
       wd: 5
@@ -857,6 +860,7 @@ sources:
     notes: >
       Bengaluru and Noida: avionics, defence, mechanical, hardware and software interns. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: thales
       wd: 3
@@ -877,6 +881,7 @@ sources:
     notes: >
       Engines and heavy machines: Chennai/Thiruvallur, Hosur, Bengaluru, Pune. College interns, mostly in summer. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: cat
       wd: 5
@@ -897,6 +902,7 @@ sources:
     notes: >
       Robotics, motion and electrification: Bengaluru, Vadodara, Nashik. Interns and ITI/diploma trainees. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: abb
       wd: 3
@@ -917,6 +923,7 @@ sources:
     notes: >
       HVAC and building systems: Pune, Bengaluru. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: jci
       wd: 5
@@ -937,6 +944,7 @@ sources:
     notes: >
       HVAC and refrigeration: Gurugram, Hyderabad, Bengaluru. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: carrier
       wd: 5
@@ -957,6 +965,7 @@ sources:
     notes: >
       Automotive parts and systems: Pune, Bengaluru, Chennai. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
     scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
     scraper_options:
       tenant: magna
       wd: 3

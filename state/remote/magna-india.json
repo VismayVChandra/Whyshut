@@ -1,0 +1,73 @@
+{
+ "source_id": "magna-india",
+ "fetched_at": "2026-12-20T09:28:09+05:30",
+ "status": "ok",
+ "items": [
+  {
+   "title": "Intern",
+   "source_url": "https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Pune-IN/Intern_R00249640",
+   "kind": "internship",
+   "unit": "Magna India",
+   "programme": null,
+   "summary": "Full time · Pune, IN · s may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Transforming mobility. Making…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Pune",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:auto"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "Intern, IT Infrastructure & Engineering",
+   "source_url": "https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228",
+   "kind": "internship",
+   "unit": "Magna India",
+   "programme": null,
+   "summary": "Full time · Bangalore, IN · s may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Magna is more than one of…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Bangalore",
+   "duration": "10 months",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:auto"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "IT Trainee, Industrial Solutions",
+   "source_url": "https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Bangalore-IN/IT-Trainee--Industrial-Solutions_R00240740",
+   "kind": "job",
+   "unit": "Magna India",
+   "programme": null,
+   "summary": "Full time · Bangalore, IN · s may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Magna is more than one of…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Bangalore",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:auto"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  }
+ ]
+}

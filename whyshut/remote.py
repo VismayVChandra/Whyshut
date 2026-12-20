@@ -1,6 +1,6 @@
 """Scrapers that run from a machine in India.
 
-Some sites (DRDO) refuse connections from GitHub's servers, which are abroad. Those sources
+Some sites (DRDO, and the Workday company job feeds) refuse connections from GitHub's servers, which are abroad. Those sources
 are marked `runs_on: india` in sources/sources.yaml. A small always-on machine in India runs
 
     python -m whyshut.remote --push
