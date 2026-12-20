@@ -4,9 +4,10 @@ Big engineering companies post internships on applicant-tracking systems:
 
   workday           https://<tenant>.wd<N>.myworkdayjobs.com/<site>  (Airbus, Boeing, Caterpillar, ABB, Thales...)
   smartrecruiters   https://jobs.smartrecruiters.com/<company>       (Bosch, Continental...)
-  successfactors    https://careers.<company>.com/search/?q=...      (Tata Motors, Bajaj Auto, Mahindra...)
+  successfactors    https://careers.<company>.com/search/?q=...      (Tata Motors, Bajaj Auto, Mahindra, Hero...)
   oracle            https://<host>/hcmUI/CandidateExperience/...     (Honeywell, Emerson)
   peoplestrong      https://<company>careers.peoplestrong.com        (L&T)
+  phenom            https://careers.<company>.com/<country>/<lang>   (Maruti Suzuki)
 
 All of them serve their job lists to anyone who opens the careers page. We ask only for India, keep only internships,
 apprenticeships and graduate-trainee roles (by title), open each one for its description, and link
@@ -317,3 +318,42 @@ def peoplestrong(source: dict, fetch: Fetcher) -> list[Item]:
             tags=["company", *(f"sector:{f}" for f in o.get("fields", []))],
         ))
     return items[: o.get("max_jobs", 40)]
+
+
+_PH_DDO = re.compile(r"phApp\.ddo\s*=\s*(\{.*?\});\s*phApp\.", re.S)
+
+
+def phenom(source: dict, fetch: Fetcher) -> list[Item]:
+    """Phenom career sites (careers.<company>.com/<country>/<lang>), e.g. Maruti Suzuki.
+
+    The search page carries its first results as JSON (phApp.ddo.eagerLoadRefineSearch).
+    """
+    import json
+    o = source.get("scraper_options", {})
+    base = source["url"].rstrip("/")
+    found: dict[str, dict] = {}
+    for term in o.get("terms", TERMS):
+        html = fetch.get(f"{base}/search-results?keywords={term}").text
+        m = _PH_DDO.search(html)
+        data = json.loads(m.group(1)) if m else {}
+        for j in ((data.get("eagerLoadRefineSearch") or {}).get("data") or {}).get("jobs") or []:
+            if _keep(j.get("title") or "") and j.get("jobSeqNo"):
+                found.setdefault(j["jobSeqNo"], j)
+    items = []
+    for seq, j in list(found.items())[: o.get("max_jobs", 40)]:
+        title = clean(j["title"])
+        place = j.get("city") or ""
+        if not place and isinstance(j.get("multi_location"), list) and j["multi_location"]:
+            place = str(j["multi_location"][0])
+        teaser = clean(j.get("descriptionTeaser") or "")
+        items.append(Item(
+            title=title,
+            source_url=f"{base}/job/{seq}",
+            kind=_kind(title),
+            unit=f"{source['org']}",
+            summary=_summary(j.get("type") or "", place, teaser),
+            city=re.split(r",", place)[0].strip() or None,
+            duration=duration_of(teaser),
+            tags=["company", *(f"sector:{f}" for f in o.get("fields", []))],
+        ))
+    return items

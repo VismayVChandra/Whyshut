@@ -39,3 +39,9 @@ def test_title_from_row_names_read_more_links():
     items = generic.links(src, FakeFetch(html))
     assert [i.title for i in items] == ["Engagement of Graduate Apprentices 2027"]
     assert str(items[0].deadline) == "2099-01-05"
+
+
+def test_competition_subjects_come_from_its_sector_tags():
+    a = classify({"title": "Formula Bharat: India's Formula Student event (combustion, electric, driverless)",
+                  "kind": "competition", "tags": ["next-cycle", "sector:auto", "sector:mech"]})
+    assert a["who"] == "students" and a["fields"] == ["auto", "mech"]

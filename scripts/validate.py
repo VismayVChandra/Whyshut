@@ -20,7 +20,7 @@ from whyshut.scrapers import SCRAPERS  # noqa: E402
 REQUIRED = {"id", "org", "org_type", "kind", "url", "format", "cadence", "priority", "access", "last_checked"}
 ENUMS = {
     "org_type": {"iit", "nit", "iiser", "research_institute", "space", "defence", "atomic_energy", "govt_body", "aggregator", "company"},
-    "kind": {"internship", "fellowship", "project_position", "job", "mixed"},
+    "kind": {"internship", "fellowship", "project_position", "job", "competition", "mixed"},
     "format": {"html", "html+pdf", "pdf", "js_app"},
     "cadence": {"seasonal", "monthly", "weekly", "rolling"},
     "access": {"ok", "blocked_403", "timeout"},

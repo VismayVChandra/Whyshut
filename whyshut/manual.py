@@ -14,7 +14,7 @@ import yaml
 from .model import Item, to_listing
 
 REQUIRED = ("title", "org", "url", "kind", "added_by", "checked_on")
-KINDS = {"internship", "fellowship", "project_position", "job", "apprenticeship", "other"}
+KINDS = {"internship", "fellowship", "project_position", "job", "apprenticeship", "competition", "other"}
 
 
 def _as_date(v) -> date | None:

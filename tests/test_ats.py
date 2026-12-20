@@ -67,3 +67,25 @@ def test_workday_reuses_postings_seen_last_run():
     items = ats.workday(src, f)
     assert [i.duration for i in items] == ["6 months"]
     assert not any("/job/Pune" in u and "/jobs" not in u for u in f.calls)
+
+
+def test_phenom_reads_jobs_from_the_page_data():
+    import json
+
+    page = {"eagerLoadRefineSearch": {"totalHits": 2, "data": {"jobs": [
+        {"title": "Graduate Engineer Trainee - Production", "jobSeqNo": "MSI1", "multi_location": ["Manesar, India"],
+         "descriptionTeaser": "A one-year trainee programme on the shop floor.", "type": "Full-time"},
+        {"title": "Deputy Manager - Paint Shop", "jobSeqNo": "MSI2"}]}}}
+
+    class Resp:
+        text = "<script>phApp.ddo = " + json.dumps(page) + "; phApp.other = 1;</script>"
+
+    class F:
+        def get(self, url):
+            return Resp()
+
+    src = {"org": "Maruti Suzuki", "url": "https://careers.x.com/in/en", "scraper_options": {"terms": ["trainee"]}}
+    items = ats.phenom(src, F())
+    assert [i.title for i in items] == ["Graduate Engineer Trainee - Production"]
+    assert items[0].source_url == "https://careers.x.com/in/en/job/MSI1" and items[0].city == "Manesar"
+    assert items[0].kind == "job"

@@ -47,3 +47,82 @@ openings:
     tags: [company, "sector:civil", "sector:eee"]
     added_by: claude-code
     checked_on: 2026-12-20
+
+  # --- Competitions (student teams). Re-check each season: dates change every year. ---
+  - title: "SUPRA SAEINDIA: Formula Student (build and race a Formula car)"
+    org: "SAEINDIA"
+    programme: SUPRA SAEINDIA
+    kind: competition
+    url: https://www.suprasaeindia.org/
+    city: Greater Noida
+    deadline_text: >
+      Registration for the 2027 season opened on 1 Oct 2026 and closed on 31 Oct 2026, so the 2028 call will
+      likely come around October 2027. Watch the official site.
+    summary: >
+      India's national Formula Student competition, run by SAEINDIA since 2011: college teams design, build and
+      race a Formula-style car (combustion or electric). The 2027 main event is on 25–28 Aug 2027 (tentative) at
+      the Buddh International Circuit, Greater Noida. The 2027 registration fee was INR 77,000 + 18% GST per team.
+    tags: [next-cycle, "sector:auto", "sector:mech"]
+    added_by: claude-code
+    checked_on: 2026-12-20
+
+  - title: "Formula Bharat: India's Formula Student event (combustion, electric, driverless)"
+    org: "Formula Bharat"
+    programme: Formula Bharat
+    kind: competition
+    url: https://formulabharat.com/formula-bharat-2027/
+    deadline_text: >
+      The 2027 registration form is closed; the 2027 event runs 19–24 Jan 2027 at Kari Motor Speedway.
+      Dates for the 2028 season aren't announced yet. Watch the official site.
+    summary: >
+      Held every year since 2017 and listed on the Formula Student world ranking: university teams design,
+      build and race a single-seater Formula-style car in the Combustion and Electric classes, plus a new
+      Driverless Cup in 2027. Judged on design, cost and business plan as well as speed.
+    tags: [next-cycle, "sector:auto", "sector:mech"]
+    added_by: claude-code
+    checked_on: 2026-12-20
+
+  - title: "BAJA SAEINDIA: design, build and race an all-terrain vehicle"
+    org: "SAEINDIA"
+    programme: BAJA SAEINDIA
+    kind: competition
+    url: https://www.bajasaeindia.org/howtoparticipate
+    deadline_text: >
+      BAJA 2027 teams are already competing (event in January 2027 at NATRAX, Pithampur). Registration
+      dates for BAJA 2028 aren't announced yet. Watch the official site.
+    summary: >
+      For undergraduate engineering students: a team of 5 to 25 from one college designs, fabricates and runs
+      an all-terrain vehicle, in mBAJA, eBAJA, hBAJA and aBAJA categories. Every member needs SAE membership,
+      the team needs 1–2 faculty advisors, and the college must have an SAEINDIA Collegiate Club.
+    tags: [next-cycle, "sector:auto", "sector:mech"]
+    added_by: claude-code
+    checked_on: 2026-12-20
+
+  - title: "International Rover Challenge 2027: build a Mars rover"
+    org: "Space Robotics Society (SPROS)"
+    programme: International Rover Challenge
+    kind: competition
+    url: https://roverchallenge.org/irc/
+    city: Bengaluru
+    deadline_text: "The official site invites teams to register; it gives no last date. Check the site."
+    summary: >
+      A space robotics competition for university students: teams design, build and operate a rover and
+      perform missions in a simulated Mars landscape (sample collection, instrument operations, delivery,
+      with autonomous operations from this year). Venue: Bengaluru South.
+    tags: ["sector:robotics", "sector:aero"]
+    added_by: claude-code
+    checked_on: 2026-12-20
+
+  - title: "Smart India Hackathon: solve problems set by ministries and industry"
+    org: "Smart India Hackathon (Govt. of India)"
+    programme: Smart India Hackathon
+    kind: competition
+    url: https://sih.gov.in/
+    deadline_text: >
+      SIH 2026 team nominations closed on 9 Oct 2026. Watch the official site for the next edition.
+    summary: >
+      A nationwide hackathon for students of higher-education institutions, who build solutions to problems
+      posed by government departments and industry.
+    tags: [next-cycle]
+    added_by: claude-code
+    checked_on: 2026-12-20

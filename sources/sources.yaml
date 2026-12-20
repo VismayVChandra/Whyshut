@@ -7,7 +7,7 @@
 #   org           organisation name as shown to users
 #   org_type      iit | nit | iiser | research_institute | space | defence | atomic_energy | govt_body | aggregator | company
 #   programme     the named programme, if any (null for general boards)
-#   kind          what this page lists: internship | fellowship | project_position | job | mixed
+#   kind          what this page lists: internship | fellowship | project_position | job | competition | mixed
 #   url           the page to watch
 #   format        html | html+pdf | pdf | js_app   (what the openings are published as)
 #   cadence       how often new posts appear: seasonal | monthly | weekly | rolling
@@ -1239,3 +1239,41 @@ sources:
       title_must: [apprentic, intern, trainee]
       fields: [mech, manufacturing]   # lists it under "Companies we watch"
     city: Kochi
+
+  - id: maruti-suzuki
+    org: Maruti Suzuki
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://careers.marutisuzuki.com/in/en
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Cars: Gurugram, Manesar, Rohtak (R&D), Kharkhoda, Gujarat. Phenom career site. On 2026-12-20 it listed
+      317 jobs, all for experienced people; Maruti hires students mostly through campus placement.
+    scraper: phenom
+    scraper_options:
+      fields: [auto, manufacturing]
+
+  - id: hero-motocorp
+    org: Hero MotoCorp
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://jobs.heromotocorp.com
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Two-wheelers and EVs (Vida): Gurugram, Dharuhera, Neemrana, Haridwar, Chittoor, Jaipur (R&D).
+      SuccessFactors career site. Only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: successfactors
+    scraper_options:
+      fields: [auto, manufacturing]

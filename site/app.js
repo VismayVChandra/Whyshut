@@ -8,6 +8,7 @@ const KINDS = {
   project_position: "Project roles",
   apprenticeship: "Apprenticeships",
   job: "Jobs",
+  competition: "Competitions",
   other: "Other",
 };
 const STATUSES = {

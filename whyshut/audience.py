@@ -124,11 +124,11 @@ def classify(x: dict) -> dict:
     if m := _EXPERIENCE.search(text):
         exp = int(m.group(1) or m.group(2))
     fields = fields_of(text)
-    if "company" in (x.get("tags") or []):
+    sector = sorted(t.split(":", 1)[1] for t in x.get("tags") or [] if t.startswith("sector:"))
+    if "company" in (x.get("tags") or []) or sector:
         # Company posts carry a long "About us" text that mentions everything they do, so the
-        # subject comes from the job title, else from what the company is known for (sector:...).
-        sector = sorted(t.split(":", 1)[1] for t in x.get("tags") or [] if t.startswith("sector:"))
-        fields = fields_of(title) or sector or fields
+        # subject comes from the job title, else from what the company or event is about (sector:...).
+        fields = (fields_of(title) or sector or fields) if "company" in (x.get("tags") or []) else sector
     out = {"who": "unknown", "levels": [], "years": [], "final_year_ok": False,
            "experience_years": exp, "fields": fields, "basis": "text"}
 
@@ -137,7 +137,7 @@ def classify(x: dict) -> dict:
     elif _PMIS.search(text):
         # PM Internship Scheme: for 21-24-year-olds who are NOT in full-time education or a job.
         out.update(who="graduates", basis="role")
-    elif x.get("kind") == "internship" or _STUDENTS.search(text):
+    elif x.get("kind") in ("internship", "competition") or _STUDENTS.search(text):
         out["who"] = "students"
         out["basis"] = "text" if _STUDENTS.search(text) else "kind"
         out["levels"] = [lv for lv, rx in (("ug", _UG), ("pg", _PG), ("phd", _PHD)) if rx.search(text)]

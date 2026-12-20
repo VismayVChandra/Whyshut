@@ -1,6 +1,6 @@
 // Whyshut service worker: makes the site installable and usable offline.
 // Everything is network first: always the latest version online, the last saved copy offline.
-const VERSION = "whyshut-v6";
+const VERSION = "whyshut-v7";
 const SHELL = [
   "./",
   "index.html",

@@ -17,7 +17,7 @@
     "unit": { "type": ["string", "null"], "description": "Centre, lab or department, e.g. 'URSC Bengaluru', 'Dept. of Aerospace'." },
     "title": { "type": "string", "minLength": 3, "description": "Title as published, lightly cleaned." },
     "programme": { "type": ["string", "null"], "description": "Named programme, e.g. 'SURGE', 'SRFP 2027'." },
-    "kind": { "enum": ["internship", "fellowship", "project_position", "job", "apprenticeship", "other"] },
+    "kind": { "enum": ["internship", "fellowship", "project_position", "job", "apprenticeship", "competition", "other"] },
     "summary": { "type": ["string", "null"], "maxLength": 600, "description": "2-3 plain sentences. Never invent details that aren't in the source." },
 
     "eligibility": {
