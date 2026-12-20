@@ -41,6 +41,18 @@
   "deadlines": 36
  },
  {
+  "slug": "org-beml",
+  "title": "BEML",
+  "org": "BEML",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-bajaj-auto",
+  "title": "Bajaj Auto",
+  "org": "Bajaj Auto",
+  "deadlines": 0
+ },
+ {
   "slug": "org-drdo",
   "title": "DRDO",
   "org": "DRDO",
