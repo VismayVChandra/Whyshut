@@ -1066,3 +1066,150 @@ sources:
     scraper: successfactors
     scraper_options:
       fields: [auto, manufacturing]
+
+  - id: mahindra-careers
+    org: Mahindra
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://jobs.mahindracareers.com
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Mahindra Group: SUVs, trucks, tractors (Farm Equipment), EVs: Mumbai, Chennai (MRV), Nashik, Chakan, Zaheerabad.
+      SuccessFactors career site. Only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: successfactors
+    scraper_options:
+      fields: [auto, manufacturing]
+
+  - id: lnt-careers
+    org: L&T
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://larsentoubrocareers.peoplestrong.com
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Larsen & Toubro: heavy engineering, construction, energy, defence. PeopleStrong portal; its job list
+      ignores search words, so the whole list (about 3,400 jobs, 100 a page) is read and student roles kept.
+      On 2026-12-20 it held only experienced roles; L&T hires freshers mostly through campus placement.
+    scraper: peoplestrong
+    scraper_options:
+      fields: [mech, civil]
+
+  - id: honeywell-india
+    org: Honeywell
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://careers.honeywell.com/en/sites/Honeywell
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Aerospace, building automation, industrial controls: Bengaluru, Pune, Hyderabad, Gurugram, Madurai.
+      Oracle Recruiting Cloud. Only India, and only internships, apprenticeships and graduate-trainee roles.
+    scraper: oracle
+    scraper_options:
+      host: ibqbjb.fa.ocs.oraclecloud.com
+      site: Honeywell
+      fields: [aero, robotics]
+
+  - id: emerson-india
+    org: Emerson
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Valves, flow measurement and industrial automation: Pune, Chennai, Mumbai, Nashik.
+      Oracle Recruiting Cloud. Only India, and only internships, apprenticeships and graduate-trainee roles.
+    scraper: oracle
+    scraper_options:
+      host: hdjq.fa.us2.oraclecloud.com
+      site: CX_1
+      fields: [robotics, thermal]
+
+  - id: hitachi-energy-india
+    org: Hitachi Energy
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://hitachi.wd1.myworkdayjobs.com/hitachi
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Transformers, switchgear, power grids: Bengaluru, Vadodara, Chennai, Savli. Workday; only India, and only
+      internships, apprenticeships and graduate-trainee roles.
+    scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
+    scraper_options:
+      tenant: hitachi
+      wd: 1
+      site: hitachi
+      fields: [eee, manufacturing]
+
+  - id: sandvik-india
+    org: Sandvik
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://sandvik.wd3.myworkdayjobs.com/sandvik-jobs
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Cutting tools, mining and rock machinery: Pune, Chiplun, Bengaluru. Workday; only India, and only
+      internships, apprenticeships and graduate-trainee roles.
+    scraper: workday
+    runs_on: india   # Workday turns GitHub's servers away (429), so the PC runner reads it
+    scraper_options:
+      tenant: sandvik
+      wd: 3
+      site: sandvik-jobs
+      fields: [manufacturing, mech]
+
+  - id: wabtec-india
+    org: Wabtec
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://careers.wabtec.com
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Locomotives, rail brakes and transit systems: Bengaluru, Hosur, Kolkata, Marhowrah. SmartRecruiters;
+      only India, and only internships, apprenticeships and graduate-trainee roles.
+    scraper: smartrecruiters
+    scraper_options:
+      company: Wabtec
+      fields: [mech, manufacturing]

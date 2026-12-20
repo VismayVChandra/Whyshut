@@ -4,14 +4,17 @@ Big engineering companies post internships on applicant-tracking systems:
 
   workday           https://<tenant>.wd<N>.myworkdayjobs.com/<site>  (Airbus, Boeing, Caterpillar, ABB, Thales...)
   smartrecruiters   https://jobs.smartrecruiters.com/<company>       (Bosch, Continental...)
-  successfactors    https://careers.<company>.com/search/?q=...      (Tata Motors, Bajaj Auto...)
+  successfactors    https://careers.<company>.com/search/?q=...      (Tata Motors, Bajaj Auto, Mahindra...)
+  oracle            https://<host>/hcmUI/CandidateExperience/...     (Honeywell, Emerson)
+  peoplestrong      https://<company>careers.peoplestrong.com        (L&T)
 
-Both serve JSON to anyone who opens the careers page. We ask only for India, keep only internships,
+All of them serve their job lists to anyone who opens the careers page. We ask only for India, keep only internships,
 apprenticeships and graduate-trainee roles (by title), open each one for its description, and link
 back to the company's own posting. Options in sources.yaml:
 
   tenant, wd, site    Workday address parts (workday)
   company             SmartRecruiters company id (smartrecruiters)
+  host, site          Oracle host and site number (oracle)
   terms               search words (default: intern, apprentice, trainee, graduate)
   max_jobs            cap on postings opened per run (default 40)
   fields              subjects to assume when a posting's title names none, e.g. [aero] for Airbus
@@ -19,6 +22,7 @@ back to the company's own posting. Options in sources.yaml:
 from __future__ import annotations
 
 import re
+from datetime import date
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -208,3 +212,100 @@ def successfactors(source: dict, fetch: Fetcher) -> list[Item]:
             tags=["company", *(f"sector:{f}" for f in o.get("fields", []))],
         ))
     return items
+
+
+def oracle(source: dict, fetch: Fetcher) -> list[Item]:
+    """Oracle Recruiting Cloud career sites (<host>/hcmUI/CandidateExperience/en/sites/<site>), e.g. Honeywell.
+
+    Options: host (e.g. ibqbjb.fa.ocs.oraclecloud.com), site (the site number, e.g. CX_1).
+    """
+    o = source.get("scraper_options", {})
+    host, site = o["host"], o["site"]
+    api = f"https://{host}/hcmRestApi/resources/latest"
+
+    def search(term: str, loc: str = "") -> dict:
+        d = fetch.json(f"{api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList"
+                       f"&finder=findReqs;siteNumber={site},facetsList=LOCATIONS,limit=50,"
+                       f"keyword=\"{term}\",locationId={loc}")
+        return (d.get("items") or [{}])[0]
+
+    found: dict[str, dict] = {}
+    india = ""
+    for term in o.get("terms", TERMS):
+        first = search(term, india)
+        if not india:  # the India location id, from the first search's location facet
+            india = next((str(f["Id"]) for f in first.get("locationsFacet") or [] if f.get("Name") == "India"), "")
+            if india:
+                first = search(term, india)
+        for r in first.get("requisitionList") or []:
+            where = f"{r.get('PrimaryLocation', '')} {r.get('PrimaryLocationCountry', '')}"
+            if _keep(r.get("Title", "")) and (india or _INDIA.search(where)):
+                found.setdefault(str(r["Id"]), r)
+
+    items = []
+    for rid, r in list(found.items())[: o.get("max_jobs", 40)]:
+        title = clean(r["Title"])
+        desc = ""
+        try:
+            d = fetch.json(f"{api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
+                           f"&finder=ById;Id=\"{rid}\",siteNumber={site}")
+            info = (d.get("items") or [{}])[0]
+            desc = " ".join(_text(info.get(k)) for k in ("ExternalDescriptionStr", "ExternalQualificationsStr",
+                                                         "ExternalResponsibilitiesStr"))
+        except Exception:
+            pass
+        place = r.get("PrimaryLocation") or ""
+        items.append(Item(
+            title=title,
+            source_url=f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}",
+            kind=_kind(title),
+            unit=f"{source['org']} India",
+            summary=_summary(place, _role_part(desc) or clean(r.get("ShortDescriptionStr") or "")),
+            city=re.split(r",", place)[0].strip() or None,
+            duration=duration_of(desc),
+            tags=["company", *(f"sector:{f}" for f in o.get("fields", []))],
+        ))
+    return items
+
+
+def _iso(s: str | None) -> date | None:
+    try:
+        return date.fromisoformat(s[:10]) if s else None
+    except ValueError:
+        return None
+
+
+def peoplestrong(source: dict, fetch: Fetcher) -> list[Item]:
+    """PeopleStrong candidate portals (<company>careers.peoplestrong.com), e.g. L&T.
+
+    The public job list ignores search words, so we page through all of it (100 a page) and keep
+    student roles by title.
+    """
+    o = source.get("scraper_options", {})
+    base = source["url"].rstrip("/")
+    jobs, offset, total = [], 0, 1
+    while offset < total and offset < o.get("max_list", 6000):
+        d = fetch.json(f"{base}/api/cp/rest/altone/cp/jobs/v1?offset={offset}&limit=100", {})
+        page = d.get("response") or []
+        total = d.get("totalRecords") or 0
+        jobs += page
+        if not page:
+            break
+        offset += len(page)
+    items = []
+    for j in jobs:
+        title = clean(j.get("jobTitle") or "")
+        if not _keep(title):
+            continue
+        place = j.get("locationHierarchy") or ""
+        items.append(Item(
+            title=title,
+            source_url=j.get("jobDetailUrl") or f"{base}/job/joblist",
+            kind=_kind(title),
+            unit=clean((j.get("organizationUnit") or "").split("-", 1)[-1]) or None,
+            summary=_summary(place, f"Experience: {j['expRange']}" if j.get("expRange") else ""),
+            city=re.split(r"[,(]", place)[0].strip() or None,
+            deadline=_iso(j.get("jobClosureDate")),
+            tags=["company", *(f"sector:{f}" for f in o.get("fields", []))],
+        ))
+    return items[: o.get("max_jobs", 40)]

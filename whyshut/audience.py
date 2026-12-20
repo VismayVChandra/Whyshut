@@ -30,7 +30,7 @@ FIELDS: dict[str, tuple[str, str]] = {
              r"|kinematics|vibration|prototyp|\bmech\b"),
     "civil": ("Civil / Environmental", r"\bcivil\b|structural|geotechn|transportation engineering|environmental|water resources"
               r"|solid waste|sustainab|\bGIS\b|urban"),
-    "chemeng": ("Chemical Engineering", r"chemical engineering|process engineering"),
+    "chemeng": ("Chemical Engineering", r"chemical eng(?:ineering|g?\.?)?\b|process engineering"),
     "aero": ("Aerospace / Space", r"aerospace|aeronautic|aircraft|airframe|avionics|propulsion|rocket|satellite|space science"
              r"|space tech|\bflight\b|gas turbine|jet engine|helicopter|\bUAV\b|drone|aviation|\bMRO\b"),
     "auto": ("Automobile & EV", r"automobile|automotive|vehicle|\bEVs?\b|e-mobility|powertrain|drivetrain|chassis|\bengines?\b"

@@ -1,0 +1,76 @@
+{
+ "source_id": "hitachi-energy-india",
+ "fetched_at": "2026-12-20T09:49:08+05:30",
+ "status": "ok",
+ "items": [
+  {
+   "title": "Diploma Trainee",
+   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Savli-Gujarat-India/Diploma-Trainee_R0109078",
+   "kind": "job",
+   "unit": "Hitachi Energy India",
+   "programme": null,
+   "summary": "Full time · Savli, Gujarat, India · The Opportunity We are looking for Diploma Trainee to join High Voltage GIS team. You will play a pivotal role in driving the growth and profitability of our high voltage product portfolio while ensuring alignment with company goals and customer requirements. The candidate shall be able to demonstrate a strong Mechanical and Electrical fundamentals and hands-on experience of Assembly of various components of GIS. How you’ll make an impact Work closely with supervisor to implement standard production processes. Modify or develop new processes /…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Savli",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:eee",
+    "sector:manufacturing"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "Management Trainee",
+   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Bengaluru-Karnataka-India/Management-Trainee_R0087362",
+   "kind": "job",
+   "unit": "Hitachi Energy India",
+   "programme": null,
+   "summary": "Full time · Bengaluru, Karnataka, India · Fresh BTECH in Electrical & Electronics Engineering Technical Project Engineering focuses on a range of engineering disciplines e.g. electrical, mechanical, chemical, civil, structural, automation and software engineering. The activities associated with project engineering include: discipline engineering and design; planning, risk assessments; coordination of resources (personnel and equipment). Key areas of responsibility: Engineering development: Ensuring that engineering is developed with complete information and/or that all…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Bengaluru",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:eee",
+    "sector:manufacturing"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "Management Trainee Entry Professional",
+   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Gurugram-Haryana-India/Management-Trainee-Entry-Professional_R0093457",
+   "kind": "job",
+   "unit": "Hitachi Energy India",
+   "programme": null,
+   "summary": "Full time · Gurugram, Haryana, India · The opportunity As our project manager, your job will be to coordinate people and processes to ensure that our projects are delivered on time and produce the desired results. You will be the go-to person for everything involving a project’s organization and timeline. Specific project manager responsibilities include developing detailed project plans, ensuring resource availability and allocation and delivering every project on time within budget and scope. Project managers should have a background in business skills, management, budgeting and…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Gurugram",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:eee",
+    "sector:manufacturing"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  }
+ ]
+}

@@ -26,4 +26,6 @@ SCRAPERS: dict[str, Scraper] = {
     "workday": ats.workday,
     "smartrecruiters": ats.smartrecruiters,
     "successfactors": ats.successfactors,
+    "oracle": ats.oracle,
+    "peoplestrong": ats.peoplestrong,
 }

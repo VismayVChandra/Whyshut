@@ -30,4 +30,20 @@
 #     checked_on: 2026-12-14
 # ------------------------------------------------------------------
 
-openings: []
+openings:
+  - title: "L&T Build India Scholarship 2027: sponsored M.Tech + job at L&T"
+    org: "L&T"
+    kind: fellowship
+    url: https://www.larsentoubro.com/careers/build-india-scholarship/
+    apply_url: https://bis.lntedutech.com/candidate/registration-form
+    deadline: 2027-01-20
+    city: null
+    summary: >
+      For final-year B.E./B.Tech students in core Civil or Electrical Engineering graduating in 2027, with 70%
+      or a CGPA of 7.0 and above; other branches and earlier graduates are not eligible. L&T pays the fees for a
+      2-year full-time M.Tech in Construction Technology & Management at IIT Madras, IIT Delhi, NITK Surathkal
+      or NIT Tiruchirappalli, with a monthly stipend of Rs. 13,400 and a summer internship at L&T sites, then
+      offers a job at L&T. Written test 7 March 2027, interviews in April.
+    tags: [company, "sector:civil", "sector:eee"]
+    added_by: claude-code
+    checked_on: 2026-12-20
