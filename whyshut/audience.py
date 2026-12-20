@@ -114,6 +114,9 @@ def years_of(text: str) -> list:
     return sorted(years, key=lambda y: (isinstance(y, str), y))
 
 
+_PMIS = re.compile(r"prime\s+minister(?:'s)?\s+internship\s+scheme|\bPMIS\b", re.I)
+
+
 def classify(x: dict) -> dict:
     title = x.get("title") or ""
     text = " · ".join(str(v) for v in (title, x.get("unit"), x.get("programme"), x.get("summary")) if v)
@@ -131,6 +134,9 @@ def classify(x: dict) -> dict:
 
     if exp and exp >= 1:
         out["who"] = "experienced"
+    elif _PMIS.search(text):
+        # PM Internship Scheme: for 21-24-year-olds who are NOT in full-time education or a job.
+        out.update(who="graduates", basis="role")
     elif x.get("kind") == "internship" or _STUDENTS.search(text):
         out["who"] = "students"
         out["basis"] = "text" if _STUDENTS.search(text) else "kind"

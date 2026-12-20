@@ -48,6 +48,7 @@ const state = { q: "", kind: "", org: "", field: "", fitOnly: false, view: "", s
 let all = [];
 let feeds = [];
 let tips = [];
+let health = null;
 let prevVisit = null;
 
 const $ = (id) => document.getElementById(id);
@@ -234,6 +235,7 @@ async function load() {
     // refresh snapshots of tracked openings that are still listed
     for (const x of all) if (track[x.id]) track[x.id].snap = snap(x);
     persistTrack();
+    health = h;
     renderMeta(l, h);
     setupWeek();
     renderControls();
@@ -334,6 +336,14 @@ function renderControls() {
     state.view = "space"; state.mine = false; update();
   });
   $("tabAll").addEventListener("click", () => { state.view = "all"; state.mine = false; update(); });
+  $("watchList").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-org]");
+    if (!b) return;
+    Object.assign(state, { view: "all", mine: false, org: b.dataset.org, field: "", kind: "", q: "" });
+    $("org").value = state.org; $("field").value = ""; $("q").value = "";
+    update();
+    $("count").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; update(); });
   $("showClosed").addEventListener("change", (e) => { state.showClosed = e.target.checked; update(); });
   $("mineBtn").addEventListener("click", () => { state.mine = !state.mine; state.mineStatus = ""; update(); });
@@ -593,7 +603,36 @@ function render() {
       : "Nothing open for you right now. Add more subjects (Edit above), or look in Explore all; new openings arrive twice a day.")
     : "Nothing matches. Try clearing a filter.";
   $("empty").hidden = shown.length > 0;
+  renderWatch(space);
   $("savedIcs").hidden = !(state.mine && shown.some((x) => x.deadline && x.status !== "closed"));
+}
+
+// --- companies we watch: every company source, with its openings or "none right now" -------------
+const MONTH = (ym) => new Date(`${ym}-01T00:00:00`).toLocaleString("en-IN", { month: "short", year: "numeric" });
+const fieldName = (f) => (FIELDS[f] || f).replace(/^↳ /, "").replace(" (all)", "");
+
+function renderWatch(space) {
+  const cos = (health?.sources || []).filter((s) => (s.fields || []).length);
+  // In My Space: companies in your subjects; in Explore: those in the chosen subject, else all.
+  const want = space && profile?.fields.length ? expand(profile.fields) : state.field ? expand([state.field]) : null;
+  const shown = cos.filter((s) => !want || s.fields.some((f) => want.includes(f)));
+  $("watch").hidden = !shown.length || state.mine;
+  if (!shown.length) return;
+  const open = (s) => all.filter((x) => x.source_id === s.source_id && x.status !== "closed").length;
+  const rows = shown.map((s) => ({ s, n: open(s) }))
+    .sort((a, b) => (b.n > 0) - (a.n > 0) || a.s.org.localeCompare(b.s.org));
+  const hiring = rows.filter((r) => r.n).length;
+  $("watchSum").textContent = `${shown.length} companies · ${hiring} with student openings now`;
+  $("watchList").innerHTML = rows.map(({ s, n }) => {
+    const when = s.checked_at ? new Date(s.checked_at).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "";
+    const now = n
+      ? `<button class="link" data-org="${esc(s.org)}" type="button">${n} ${n === 1 ? "opening" : "openings"} now →</button>`
+      : `<span class="none">None right now</span>`;
+    const check = s.status === "ok" ? `checked ${esc(when)}` : `<span class="err">couldn't check last time</span>`;
+    const months = (s.posted_months || []).map(MONTH);
+    const past = months.length ? ` · has posted in ${esc(months.join(", "))}` : "";
+    return `<li><b>${esc(s.org)}</b> <small>${esc(s.fields.map(fieldName).join(", "))}</small><br>${now} <small>· ${check}${past}</small></li>`;
+  }).join("");
 }
 
 // --- export / import (move your list to another device) -------------------------

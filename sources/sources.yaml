@@ -1027,6 +1027,7 @@ sources:
     scraper_options:
       title_must: [apprentic, intern]
       follow: false
+      fields: [mech, manufacturing, auto]   # also lists BEML under "Companies we watch"
     city: Bengaluru
 
   - id: tata-motors
@@ -1213,3 +1214,28 @@ sources:
     scraper_options:
       company: Wabtec
       fields: [mech, manufacturing]
+
+  - id: cochin-shipyard-careers
+    org: Cochin Shipyard
+    org_type: govt_body
+    programme: null
+    kind: mixed
+    url: https://cochinshipyard.in/Careers
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Shipbuilding and ship repair PSU: Kochi, Mumbai, Kolkata, Andaman. A table of current notices with last dates;
+      links only say "Read more", so the post's name comes from its row. Only apprentice, intern and trainee
+      notices are kept. PM Internship Scheme posts are for 21-24-year-olds not in full-time education.
+    scraper: generic_links
+    scraper_options:
+      link_pattern: /careerdetail/
+      title_from_row: true
+      row_dates: [deadline]
+      title_must: [apprentic, intern, trainee]
+      fields: [mech, manufacturing]   # lists it under "Companies we watch"
+    city: Kochi

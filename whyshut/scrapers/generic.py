@@ -11,6 +11,7 @@ generic_links options
   url_date:     read the published date from a /YYYY/MM/DD/ part of the link
   title_must:   words of which the link text must contain one, e.g. [apprentic, intern] on a page that
                 mostly lists senior hiring
+  title_from_row: when links only say "Read more", name the post from the longest cell of its table row
 """
 from __future__ import annotations
 
@@ -108,6 +109,9 @@ def links(source: dict, fetch: Fetcher) -> list[Item]:
     for a in soup.find_all("a", href=True):
         href = safe_url(urljoin(source["url"], a["href"].strip()))
         title = clean(a.get_text(" "))
+        if opts.get("title_from_row") and (tr := a.find_parent("tr")):
+            cells = [clean(td.get_text(" ")) for td in tr.find_all("td", recursive=False)]
+            title = max(cells, key=len, default=title) if cells else title
         # Some lists put the posting date inside the link: "Dec 10, 2026 Post-Doctoral Fellowship ..."
         lead = _LEADING_DATE.match(title)
         lead_date = parse_date(lead.group(0)) if lead else None

@@ -135,7 +135,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 
 .foot { color: var(--muted); font-size: 0.85rem; padding-bottom: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
 .foot ul { padding-left: 18px; }
-.foot .err { color: var(--accent); }
+.foot .err, .watch .err { color: var(--accent); }
 
 /* My Space / Explore tabs */
 .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 14px 0 4px; background: var(--line); padding: 4px; border-radius: var(--radius); }
@@ -165,6 +165,12 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 /* My Space: programmes that come back next cycle */
 .later { margin-top: 28px; padding-top: 16px; border-top: 1px dashed var(--line); }
 .later h2 { margin: 0 0 4px; font-size: 1.05rem; }
+.watch { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.watch li { padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; line-height: 1.5; }
+.watch small { color: var(--muted); }
+.watch .none { color: var(--muted); }
+#watch summary { cursor: pointer; list-style: revert; }
+#watch summary h2 { display: inline; }
 .later .spacehelp { margin: 0 0 10px; color: var(--muted); font-size: 0.88rem; }
 
 /* Kind of role, WhatsApp sharing, weekly digest */

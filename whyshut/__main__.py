@@ -18,7 +18,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-from . import api, feeds, manual, remote, store, tips
+from . import api, feeds, manual, remote, seasons, store, tips
 from . import health as health_mod
 from .pdf import PdfReader
 from .http import Fetcher
@@ -33,6 +33,7 @@ FEEDS = ROOT / "site" / "feeds"
 PROBLEMS = ROOT / "state" / "problems.json"
 API = ROOT / "site" / "api" / "v1"
 PDF_CACHE = ROOT / "state" / "pdf_cache.json"
+SEASONS = ROOT / "state" / "seasons.json"
 MANUAL = ROOT / "sources" / "manual.yaml"
 
 
@@ -132,6 +133,14 @@ def main() -> int:
         # a partial run: keep the other sources' entries exactly as they were
         ran = {h["source_id"] for h in health}
         health = [e for e in prev.get("sources", []) if e["source_id"] not in ran] + health
+    # Companies we watch: their subjects and the months they have posted student roles (site panel).
+    by_id = {s["id"]: s for s in sources}
+    months = seasons.update(SEASONS, merged, by_id)
+    for h in health:
+        src = by_id.get(h["source_id"])
+        if src and seasons.watched(src):
+            h.update(org_type=src.get("org_type"), fields=src["scraper_options"]["fields"],
+                     posted_months=months.get(src["id"], []))
     PROBLEMS.parent.mkdir(exist_ok=True)
     HEALTH.write_text(json.dumps({"checked_at": now.isoformat(), "sources": health}, indent=1) + "\n", encoding="utf-8")
     PROBLEMS.write_text(json.dumps(problems, indent=1) + "\n", encoding="utf-8")
