@@ -9,6 +9,8 @@ generic_links options
                 e.g. [published, deadline]. Posts whose deadline has passed are skipped.
   max_age_days: skip posts older than this (by published date) that have no deadline
   url_date:     read the published date from a /YYYY/MM/DD/ part of the link
+  title_must:   words of which the link text must contain one, e.g. [apprentic, intern] on a page that
+                mostly lists senior hiring
 """
 from __future__ import annotations
 
@@ -98,6 +100,7 @@ def links(source: dict, fetch: Fetcher) -> list[Item]:
     need_kw = opts.get("keywords_required", True)
     row_dates = opts.get("row_dates") or []
     max_age = opts.get("max_age_days")
+    must = re.compile("|".join(map(re.escape, opts["title_must"])), re.I) if opts.get("title_must") else None
     today = date.today()
     soup = fetch.soup(source["url"])
 
@@ -113,6 +116,8 @@ def links(source: dict, fetch: Fetcher) -> list[Item]:
         if pattern not in href or len(title) < 12 or href in found:
             continue
         if need_kw and not is_opportunity(title):
+            continue
+        if must and not must.search(title):
             continue
         if is_stale(title, today):
             continue

@@ -5,7 +5,7 @@
 # Fields
 #   id            unique slug, used as listing.source_id
 #   org           organisation name as shown to users
-#   org_type      iit | nit | iiser | research_institute | space | defence | atomic_energy | govt_body | aggregator
+#   org_type      iit | nit | iiser | research_institute | space | defence | atomic_energy | govt_body | aggregator | company
 #   programme     the named programme, if any (null for general boards)
 #   kind          what this page lists: internship | fellowship | project_position | job | mixed
 #   url           the page to watch
@@ -780,3 +780,280 @@ sources:
       row_dates: [published]
       max_age_days: 60
     city: Surathkal
+
+  # ---------- Companies: mechanical & related (careers sites' public job feeds) ----------
+  - id: airbus-india
+    org: Airbus
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://ag.wd3.myworkdayjobs.com/Airbus
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Bengaluru engineering centre: airframe, systems, digital. Internships and apprentices, mostly Jan–May. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: ag
+      wd: 3
+      site: Airbus
+      fields: [aero]
+  - id: boeing-india
+    org: Boeing
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Boeing India Engineering & Technology Center, Bengaluru. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: boeing
+      wd: 1
+      site: EXTERNAL_CAREERS
+      fields: [aero]
+  - id: ge-aerospace-india
+    org: GE Aerospace
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Jet engines (Bengaluru, Pune). No country filter on this site: Indian cities are matched instead. Runs development programmes for graduates. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: geaerospace
+      wd: 5
+      site: GE_ExternalSite
+      fields: [aero, thermal]
+  - id: thales-india
+    org: Thales
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://thales.wd3.myworkdayjobs.com/Careers
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Bengaluru and Noida: avionics, defence, mechanical, hardware and software interns. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: thales
+      wd: 3
+      site: Careers
+      fields: [aero, ece]
+  - id: caterpillar-india
+    org: Caterpillar
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Engines and heavy machines: Chennai/Thiruvallur, Hosur, Bengaluru, Pune. College interns, mostly in summer. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: cat
+      wd: 5
+      site: CaterpillarCareers
+      fields: [mech, manufacturing, auto]
+  - id: abb-india
+    org: ABB
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://abb.wd3.myworkdayjobs.com/external_career_page
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Robotics, motion and electrification: Bengaluru, Vadodara, Nashik. Interns and ITI/diploma trainees. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: abb
+      wd: 3
+      site: external_career_page
+      fields: [robotics, eee]
+  - id: jci-india
+    org: Johnson Controls
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://jci.wd5.myworkdayjobs.com/jci
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      HVAC and building systems: Pune, Bengaluru. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: jci
+      wd: 5
+      site: jci
+      fields: [thermal]
+  - id: carrier-india
+    org: Carrier
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://carrier.wd5.myworkdayjobs.com/jobs
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      HVAC and refrigeration: Gurugram, Hyderabad, Bengaluru. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: carrier
+      wd: 5
+      site: jobs
+      fields: [thermal]
+  - id: magna-india
+    org: Magna
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://magna.wd3.myworkdayjobs.com/magna
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Automotive parts and systems: Pune, Bengaluru, Chennai. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: workday
+    scraper_options:
+      tenant: magna
+      wd: 3
+      site: magna
+      fields: [auto]
+  - id: bosch-india
+    org: Bosch
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://jobs.smartrecruiters.com/BoschGroup
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Automotive, power tools, Rexroth (hydraulics, automation). Bosch India hires many interns through campuses, so few appear here. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: smartrecruiters
+    scraper_options:
+      company: BoschGroup
+      fields: [auto, mech]
+  - id: continental-india
+    org: Continental
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://jobs.smartrecruiters.com/Continental
+    format: js_app
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Tyres and automotive electronics: Bengaluru, Pune. Only India, and only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: smartrecruiters
+    scraper_options:
+      company: Continental
+      fields: [auto]
+
+  - id: beml-careers
+    org: BEML
+    org_type: govt_body
+    programme: null
+    kind: mixed
+    url: https://www.bemlindia.in/careers/
+    format: html+pdf
+    cadence: monthly
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Defence PSU making mining and construction machines, rail and metro coaches (Bengaluru, KGF, Mysuru, Palakkad).
+      Posts graduate, diploma and trade apprenticeships as PDFs; shortlists and results are filtered out.
+    scraper: generic_links
+    scraper_options:
+      title_must: [apprentic, intern]
+      follow: false
+    city: Bengaluru
+
+  - id: tata-motors
+    org: Tata Motors
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://careers.tatamotors.com
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Cars, trucks and EVs: Pune, Jamshedpur, Sanand, Lucknow. SuccessFactors career site.
+      Only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: successfactors
+    scraper_options:
+      fields: [auto, manufacturing]
+
+  - id: bajaj-auto
+    org: Bajaj Auto
+    org_type: company
+    programme: null
+    kind: mixed
+    url: https://careers.bajajauto.com
+    format: html
+    cadence: rolling
+    season: null
+    priority: 1
+    access: ok
+    last_checked: 2026-12-20
+    notes: >
+      Two- and three-wheelers and EVs: Pune (Akurdi, Chakan), Aurangabad, Pantnagar. SuccessFactors career site.
+      Only internships, apprenticeships and graduate-trainee roles are kept.
+    scraper: successfactors
+    scraper_options:
+      fields: [auto, manufacturing]

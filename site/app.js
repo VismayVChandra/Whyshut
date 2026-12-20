@@ -20,8 +20,10 @@ const STATUSES = {
 };
 // Subject ids come from whyshut/audience.py (FIELDS); keep the two lists in step.
 const FIELDS = {
-  cse: "Computer Science / AI", ece: "Electronics & Communication", eee: "Electrical", mech: "Mechanical",
-  civil: "Civil / Environmental", chemeng: "Chemical Engineering", aero: "Aerospace / Space",
+  mech: "Mechanical (all)", aero: "↳ Aerospace / Space", auto: "↳ Automobile & EV", robotics: "↳ Robotics & Automation",
+  manufacturing: "↳ Manufacturing & Production", thermal: "↳ Thermal, Energy & HVAC", cad: "↳ Design & Simulation (CAD/CAE)",
+  cse: "Computer Science / AI", ece: "Electronics & Communication", eee: "Electrical",
+  civil: "Civil / Environmental", chemeng: "Chemical Engineering",
   materials: "Materials / Metallurgy", bio: "Biology / Biotech / Medical", physics: "Physics / Astronomy",
   chem: "Chemistry", maths: "Maths / Statistics", earth: "Earth, Climate & Ocean", design: "Design",
   mgmt: "Management / Humanities / Law",
@@ -131,8 +133,18 @@ function fit(x, p = profile) {
       return yes("Eligibility not stated: check the notice", true);
   }
 }
-const fieldMatch = (x, p = profile) =>
-  !p || !p.fields.length || !(x.audience?.fields || []).length || x.audience.fields.some((f) => p.fields.includes(f));
+// Mechanical and its family (whyshut/audience.py FAMILY): "Mechanical (all)" covers every sub-field;
+// picking sub-fields narrows it.
+const MECH = ["mech", "aero", "auto", "robotics", "manufacturing", "thermal", "cad"];
+function expand(fields) {
+  const subs = fields.filter((f) => MECH.includes(f) && f !== "mech");
+  return fields.includes("mech") && !subs.length ? [...new Set([...fields, ...MECH])] : fields;
+}
+const fieldMatch = (x, p = profile) => {
+  if (!p || !p.fields.length || !(x.audience?.fields || []).length) return true;
+  const want = expand(p.fields);
+  return x.audience.fields.some((f) => want.includes(f));
+};
 // "next-cycle" = a programme whose last call has closed but that usually comes back (e.g. summer internships).
 const nextCycle = (x) => (x.tags || []).includes("next-cycle");
 const forYou = (x) => x.status !== "closed" && fit(x)?.ok && fieldMatch(x);
@@ -312,7 +324,7 @@ function renderControls() {
   const orgs = [...new Set(all.map((x) => x.org))].sort();
   $("org").insertAdjacentHTML("beforeend", orgs.map((o) => `<option>${esc(o)}</option>`).join(""));
   $("org").addEventListener("change", (e) => { state.org = e.target.value; update(); });
-  const fieldsPresent = new Set(all.flatMap((x) => x.audience?.fields || []));
+  const fieldsPresent = new Set([...all.flatMap((x) => x.audience?.fields || []), "mech"]);
   $("field").insertAdjacentHTML("beforeend", Object.entries(FIELDS).filter(([k]) => fieldsPresent.has(k))
     .map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join(""));
   $("field").addEventListener("change", (e) => { state.field = e.target.value; update(); });
@@ -418,9 +430,11 @@ function matches(x, later = false) {
     if (state.view !== "space" && state.fitOnly && profile && !fit(x).ok) return false;
     if (!state.showClosed && x.status === "closed") return false;
   }
-  // A subject filter keeps openings that are open to any branch (no subject stated), e.g. most internships.
+  // A subject filter also keeps student openings with no subject stated (open to any branch, e.g. most
+  // internships); research posts with no subject are left out, since nothing says they fit.
   const xf = x.audience?.fields || [];
-  if (state.field && xf.length && !xf.includes(state.field)) return false;
+  if (state.field && (xf.length ? !xf.some((f) => expand([state.field]).includes(f))
+                                : x.audience?.who !== "students")) return false;
   if (state.kind && x.kind !== state.kind) return false;
   if (state.org && x.org !== state.org) return false;
   if (state.q) {
@@ -470,6 +484,7 @@ function badges(x) {
   } else if (x.status === "open") out.push(`<span class="badge open">Open</span>`);
   else if (x.status === "closed") out.push(`<span class="badge closed">Closed</span>`);
   if (x.work?.duration) out.push(`<span class="badge dur" title="How long it lasts, as stated on the official page or PDF">⏳ ${esc(x.work.duration)}</span>`);
+  if ((x.tags || []).includes("company")) out.push(`<span class="badge">🏢 Company</span>`);
   out.push(`<span class="badge">${esc(KINDS[x.kind] || x.kind)}</span>`);
   if (x.location?.city) out.push(`<span class="badge">${esc(x.location.city)}</span>`);
   return out.join("");

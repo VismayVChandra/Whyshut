@@ -134,7 +134,7 @@ OPPORTUNITY = re.compile(
 # Posts that aren't openings students can use.
 NOT_FOR_STUDENTS = re.compile(
     r"retired|superannuat|deputation|result|shortlist|answer\s+key|corrigendum|"
-    r"live\s+stream|convocation|tender|interview\s+schedule|selected\s+candidates|"
+    r"live\s+stream|convocation|tender|interview\s+schedule|written\s+test|call\s+letter|selected\s+candidates|"
     r"merit\s+list|admit\s+card|cancell|waitlist|provisionally\s+selected|list\s+of\s+(?:selected|candidates)|"
     r"eligible\s+(?:candidates|list)|\bfaculty\b|professor|director\b|registrar|medical\s+officer|"
     r"syllabus|selection\s+process|call\s+letter|exam(?:ination)?\s+(?:schedule|date)|question\s+paper|"
@@ -163,6 +163,10 @@ def guess_kind(title: str) -> str:
     t = title.lower()
     if re.search(r"apprentic", t):
         return "apprenticeship"
+    # "Recruitment of Management Trainees" is a job; "Student Project Trainee" is not
+    if re.search(r"trainee", t) and not re.search(r"\bintern|student", t) and \
+            re.search(r"recruit|management|graduate|engineer|officer|office|post of|posts of|vacanc", t):
+        return "job"
     if re.search(r"\bintern(?:s|ship|ships)?\b|summer|winter|vsrp|surge|student|trainee", t):
         return "internship"
     if re.search(r"fellowship|srfp|\bjrf\b|\bsrf\b|post[- ]?doc|research fellow", t):

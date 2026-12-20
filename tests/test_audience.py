@@ -55,4 +55,21 @@ def test_years():
 
 def test_isro_is_not_only_aerospace():
     assert who("ISRO Internship & Student Project Trainee Scheme", "internship")["fields"] == []
-    assert {"aero", "mech"} <= set(who("LPSC (ISRO) Internship", "internship", unit="Liquid Propulsion Systems Centre")["fields"])
+    # propulsion is aerospace, which is in the Mechanical family on the site
+    assert "aero" in who("LPSC (ISRO) Internship", "internship", unit="Liquid Propulsion Systems Centre")["fields"]
+
+
+def test_mechanical_sub_fields():
+    assert who("Graduate Engineer Trainee - EV Powertrain")["fields"] == ["auto"]
+    assert who("Intern - HVAC Chiller Design")["fields"] == ["thermal"]
+    assert "robotics" in who("Robotics & Automation Intern")["fields"]
+    assert "cad" in who("CAE Intern (FEA, Ansys)")["fields"]
+    assert who("Software engineer")["fields"] == ["cse"]  # "engineer" is not "engine"
+
+
+def test_company_subject_comes_from_title_then_sector():
+    boiler = "Thales is a global leader in aerospace, defence, space, digital identity, software and electronics."
+    x = {"title": "Mechanical Intern", "kind": "internship", "summary": boiler, "tags": ["company", "sector:aero"]}
+    assert classify(x)["fields"] == ["mech"]
+    x["title"] = "TechPub Intern"
+    assert classify(x)["fields"] == ["aero"]

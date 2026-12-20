@@ -33,6 +33,8 @@ def test_relevance_filter():
     assert not is_opportunity("List of provisionally selected and waitlisted candidates for JRF")
     assert guess_kind("Award of Junior Research Fellow (JRF)") == "fellowship"
     assert guess_kind("Apprentice Trainees for FY 2026-27") == "apprenticeship"
+    assert guess_kind("RECRUITMENT OF MANAGEMENT TRAINEES") == "job"
+    assert guess_kind("ISRO Internship & Student Project Trainee Scheme") == "internship"
 
 
 def test_stale_cycles():

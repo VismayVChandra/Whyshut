@@ -10,7 +10,7 @@ from collections.abc import Callable
 
 from ..http import Fetcher
 from ..model import Item
-from . import drdo, generic, iisc, isro, iitk, portals
+from . import ats, drdo, generic, iisc, isro, iitk, portals
 
 Scraper = Callable[[dict, Fetcher], list[Item]]
 
@@ -23,4 +23,7 @@ SCRAPERS: dict[str, Scraper] = {
     "iitk_surge": iitk.surge,
     "iitm_icsr": portals.iitm_icsr,
     "iitd_ird": portals.iitd_ird,
+    "workday": ats.workday,
+    "smartrecruiters": ats.smartrecruiters,
+    "successfactors": ats.successfactors,
 }

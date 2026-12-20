@@ -25,12 +25,25 @@ FIELDS: dict[str, tuple[str, str]] = {
     "ece": ("Electronics & Communication", r"electronics|communication engineering|wireless|\b[56]G\b|VLSI|signal processing"
             r"|embedded|semiconductor|\bECE\b|antenna|microwave|photonic chip"),
     "eee": ("Electrical", r"electrical|power system|power electronics|\bEEE\b|smart grid|battery|batteries|energy storage"),
-    "mech": ("Mechanical", r"mechanical|manufacturing|thermal|fluid|robotic|applied mechanics|automobile|prototyp|pressure vessel|propulsion"
-             r"|tribolog|\bCAD\b"),
+    # Mechanical and its family. The site groups these under "Mechanical & related" (see FAMILY).
+    "mech": ("Mechanical (core)", r"mechanical|applied mechanics|machine design|mechanics of|tribolog|pressure vessel"
+             r"|kinematics|vibration|prototyp|\bmech\b"),
     "civil": ("Civil / Environmental", r"\bcivil\b|structural|geotechn|transportation engineering|environmental|water resources"
               r"|solid waste|sustainab|\bGIS\b|urban"),
     "chemeng": ("Chemical Engineering", r"chemical engineering|process engineering"),
-    "aero": ("Aerospace / Space", r"aerospace|aeronautic|propulsion|space science|space tech|rocket|satellite|avionics"),
+    "aero": ("Aerospace / Space", r"aerospace|aeronautic|aircraft|airframe|avionics|propulsion|rocket|satellite|space science"
+             r"|space tech|\bflight\b|gas turbine|jet engine|helicopter|\bUAV\b|drone|aviation|\bMRO\b"),
+    "auto": ("Automobile & EV", r"automobile|automotive|vehicle|\bEVs?\b|e-mobility|powertrain|drivetrain|chassis|\bengines?\b"
+             r"|\btyres?\b|\btires?\b|two[- ]wheeler|motorcycle|\bcars?\b|\btrucks?\b|tractor|battery pack|braking|suspension"),
+    "robotics": ("Robotics & Automation", r"robot|automation|mechatronic|\bPLC\b|\bSCADA\b|autonomous|motion control"
+                 r"|control systems?|drives? and motors?|industrial iot"),
+    "manufacturing": ("Manufacturing & Production", r"manufacturing|production engineer|machining|\bCNC\b|welding|casting|forging"
+                      r"|assembly line|\blean\b|six sigma|quality engineer|additive|3d printing|tooling|shop floor|industrial engineering"
+                      r"|plant engineer|process engineer|\bNPI\b"),
+    "thermal": ("Thermal, Energy & HVAC", r"thermal|heat transfer|\bHVAC\b|refrigeration|air[- ]condition|chiller|\bCFD\b|fluid"
+                r"|combustion|turbines?\b|boiler|energy systems?|power plant|heat pump"),
+    "cad": ("Design & Simulation (CAD/CAE)", r"\bCAD\b|\bCAE\b|\bFEA\b|\bFEM\b|finite element|solidworks|catia|\bNX\b|creo"
+            r"|ansys|abaqus|\bGD&T\b|structural analysis|stress analysis|product design|design engineer|simulation engineer"),
     "materials": ("Materials / Metallurgy", r"materials? science|materials engineering|metallurg|alloy|composite|ceramic|polymer|textile"
                   r"|nano|high temperature materials"),
     "bio": ("Biology / Biotech / Medical", r"biolog|biotech|biomedical|bio-?engineering|medical|medtech|clinical|microb|\bRNA\b|\bDNA\b"
@@ -72,6 +85,10 @@ _PREFINAL = re.compile(r"pre-?\s?final[- ]year", re.I)
 _FINAL = re.compile(r"(?<!pre-)(?<!pre)\bfinal[- ]year", re.I)
 
 
+# Subjects that belong together: a student who picks Mechanical sees the whole family.
+FAMILY = {"mech": ["mech", "aero", "auto", "robotics", "manufacturing", "thermal", "cad"]}
+
+
 def fields_of(text: str) -> list[str]:
     out = [k for k, rx in _FIELD_RE.items() if rx.search(text)]
     out += [k for k, rx in _CASED.items() if k not in out and rx.search(text)]
@@ -103,8 +120,14 @@ def classify(x: dict) -> dict:
     exp = None
     if m := _EXPERIENCE.search(text):
         exp = int(m.group(1) or m.group(2))
+    fields = fields_of(text)
+    if "company" in (x.get("tags") or []):
+        # Company posts carry a long "About us" text that mentions everything they do, so the
+        # subject comes from the job title, else from what the company is known for (sector:...).
+        sector = sorted(t.split(":", 1)[1] for t in x.get("tags") or [] if t.startswith("sector:"))
+        fields = fields_of(title) or sector or fields
     out = {"who": "unknown", "levels": [], "years": [], "final_year_ok": False,
-           "experience_years": exp, "fields": fields_of(text), "basis": "text"}
+           "experience_years": exp, "fields": fields, "basis": "text"}
 
     if exp and exp >= 1:
         out["who"] = "experienced"
