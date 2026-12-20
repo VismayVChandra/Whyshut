@@ -1,56 +1,11 @@
 [
  {
-  "source_id": "boeing-india",
-  "org": "Boeing",
-  "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "last_ok": "2026-12-20T11:51:09+05:30"
- },
- {
-  "source_id": "ge-aerospace-india",
-  "org": "GE Aerospace",
-  "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "last_ok": "2026-12-20T11:51:09+05:30"
- },
- {
-  "source_id": "caterpillar-india",
-  "org": "Caterpillar",
-  "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "last_ok": "2026-12-20T11:51:09+05:30"
- },
- {
-  "source_id": "jci-india",
-  "org": "Johnson Controls",
-  "url": "https://jci.wd5.myworkdayjobs.com/jci",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jci.wd5.myworkdayjobs.com/wday/cxs/jci/jci/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "last_ok": "2026-12-20T11:51:09+05:30"
- },
- {
-  "source_id": "carrier-india",
-  "org": "Carrier",
-  "url": "https://carrier.wd5.myworkdayjobs.com/jobs",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "last_ok": "2026-12-20T11:51:09+05:30"
- },
- {
   "source_id": "hitachi-energy-india",
   "org": "Hitachi Energy",
   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
   "owner": null,
   "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+  "detail": "Failed 3 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
   "last_ok": "2026-12-20T11:51:09+05:30"
  }
 ]
