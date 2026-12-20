@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T20:15:25+05:30",
- "count": 164,
+ "generated_at": "2026-12-20T22:28:16+05:30",
+ "count": 169,
  "listings": [
   {
    "id": "iisertvm-openings:3b0bd35937ca",
@@ -24,7 +24,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -81,7 +81,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -131,7 +131,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -190,7 +190,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -249,7 +249,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -301,7 +301,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-20T20:02:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -349,7 +349,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-20T20:02:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -397,7 +397,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -449,7 +449,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -506,7 +506,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -567,7 +567,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -627,7 +627,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -688,7 +688,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -747,7 +747,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -807,7 +807,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -866,7 +866,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -925,7 +925,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -978,7 +978,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1030,7 +1030,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-17T03:15:32+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1087,7 +1087,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1147,7 +1147,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1206,7 +1206,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1256,7 +1256,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1306,7 +1306,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1357,7 +1357,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1416,7 +1416,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1475,7 +1475,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1532,7 +1532,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1591,7 +1591,7 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1650,7 +1650,7 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1702,7 +1702,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1760,7 +1760,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1820,7 +1820,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1879,7 +1879,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1939,7 +1939,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1999,7 +1999,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2051,7 +2051,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2104,7 +2104,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2154,7 +2154,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2209,7 +2209,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2267,7 +2267,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2326,7 +2326,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2379,7 +2379,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2431,7 +2431,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2490,7 +2490,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2542,7 +2542,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2592,7 +2592,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2649,7 +2649,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T12:06:46+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2710,7 +2710,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2770,7 +2770,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2830,7 +2830,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2882,7 +2882,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T22:08:34+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2932,7 +2932,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2982,7 +2982,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3039,7 +3039,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3091,7 +3091,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3143,7 +3143,7 @@
     "sector:eee"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "manual",
@@ -3199,7 +3199,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3249,7 +3249,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3302,7 +3302,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "upcoming",
    "extraction": {
     "method": "parser",
@@ -3356,7 +3356,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3412,7 +3412,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3465,7 +3465,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3515,7 +3515,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3569,7 +3569,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3625,7 +3625,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3652,6 +3652,57 @@
     "usual": [
      "mode"
     ]
+   }
+  },
+  {
+   "id": "manual:019a80833af6",
+   "source_id": "manual",
+   "org": "Formula Bharat",
+   "unit": null,
+   "title": "Formula Bharat: India's Formula Student event (combustion, electric, driverless)",
+   "programme": "Formula Bharat",
+   "kind": "competition",
+   "summary": "Held every year since 2017 and listed on the Formula Student world ranking: university teams design, build and race a single-seater Formula-style car in the Combustion and Electric classes, plus a new Driverless Cup in 2027. Judged on design, cost and business plan as well as speed.\n",
+   "location": null,
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "The 2027 registration form is closed; the 2027 event runs 19–24 Jan 2027 at Kari Motor Speedway. Dates for the 2028 season aren't announced yet. Watch the official site.\n",
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://formulabharat.com/formula-bharat-2027/",
+   "attachments": [],
+   "tags": [
+    "added-by-hand",
+    "next-cycle",
+    "sector:auto",
+    "sector:mech"
+   ],
+   "first_seen": "2026-12-20T22:28:16+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "manual",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "auto",
+     "mech"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": null,
+    "mode": null,
+    "duration": null,
+    "paid": null,
+    "usual": []
    }
   },
   {
@@ -3848,7 +3899,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3905,7 +3956,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3962,7 +4013,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T18:02:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4019,7 +4070,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T18:02:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4076,7 +4127,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T18:02:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4133,7 +4184,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T18:02:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4190,7 +4241,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T18:02:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4247,7 +4298,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T18:02:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4304,7 +4355,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T18:02:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4361,7 +4412,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4416,7 +4467,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4470,7 +4521,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4522,7 +4573,7 @@
     "winter"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4574,7 +4625,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4622,7 +4673,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4674,7 +4725,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4727,7 +4778,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4779,7 +4830,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4830,7 +4881,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4881,7 +4932,7 @@
     "govt"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4930,7 +4981,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4987,7 +5038,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5040,7 +5091,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5093,7 +5144,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5143,7 +5194,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5196,7 +5247,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5250,7 +5301,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5303,7 +5354,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5353,7 +5404,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5414,7 +5465,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5475,7 +5526,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5538,7 +5589,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5590,7 +5641,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5638,7 +5689,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5701,7 +5752,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5764,7 +5815,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5829,7 +5880,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5892,7 +5943,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5955,7 +6006,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6007,7 +6058,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6055,7 +6106,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6118,7 +6169,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6166,7 +6217,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6216,7 +6267,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6281,7 +6332,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6331,7 +6382,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6388,7 +6439,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6412,6 +6463,212 @@
     "usual": [
      "mode"
     ]
+   }
+  },
+  {
+   "id": "manual:841c4f1d6e3f",
+   "source_id": "manual",
+   "org": "SAEINDIA",
+   "unit": null,
+   "title": "BAJA SAEINDIA: design, build and race an all-terrain vehicle",
+   "programme": "BAJA SAEINDIA",
+   "kind": "competition",
+   "summary": "For undergraduate engineering students: a team of 5 to 25 from one college designs, fabricates and runs an all-terrain vehicle, in mBAJA, eBAJA, hBAJA and aBAJA categories. Every member needs SAE membership, the team needs 1–2 faculty advisors, and the college must have an SAEINDIA Collegiate Club.\n",
+   "location": null,
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "BAJA 2027 teams are already competing (event in January 2027 at NATRAX, Pithampur). Registration dates for BAJA 2028 aren't announced yet. Watch the official site.\n",
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://www.bajasaeindia.org/howtoparticipate",
+   "attachments": [],
+   "tags": [
+    "added-by-hand",
+    "next-cycle",
+    "sector:auto",
+    "sector:mech"
+   ],
+   "first_seen": "2026-12-20T22:28:16+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "manual",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "auto",
+     "mech"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": null,
+    "mode": null,
+    "duration": null,
+    "paid": null,
+    "usual": []
+   }
+  },
+  {
+   "id": "manual:aabb455498bb",
+   "source_id": "manual",
+   "org": "SAEINDIA",
+   "unit": null,
+   "title": "SUPRA SAEINDIA: Formula Student (build and race a Formula car)",
+   "programme": "SUPRA SAEINDIA",
+   "kind": "competition",
+   "summary": "India's national Formula Student competition, run by SAEINDIA since 2011: college teams design, build and race a Formula-style car (combustion or electric). The 2027 main event is on 25–28 Aug 2027 (tentative) at the Buddh International Circuit, Greater Noida. The 2027 registration fee was INR 77,000 + 18% GST per team.\n",
+   "location": {
+    "city": "Greater Noida",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "Registration for the 2027 season opened on 1 Oct 2026 and closed on 31 Oct 2026, so the 2028 call will likely come around October 2027. Watch the official site.\n",
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://www.suprasaeindia.org/",
+   "attachments": [],
+   "tags": [
+    "added-by-hand",
+    "next-cycle",
+    "sector:auto",
+    "sector:mech"
+   ],
+   "first_seen": "2026-12-20T22:28:16+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "manual",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "auto",
+     "mech"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": null,
+    "mode": null,
+    "duration": null,
+    "paid": null,
+    "usual": []
+   }
+  },
+  {
+   "id": "manual:9168a7d8c8aa",
+   "source_id": "manual",
+   "org": "Smart India Hackathon (Govt. of India)",
+   "unit": null,
+   "title": "Smart India Hackathon: solve problems set by ministries and industry",
+   "programme": "Smart India Hackathon",
+   "kind": "competition",
+   "summary": "A nationwide hackathon for students of higher-education institutions, who build solutions to problems posed by government departments and industry.\n",
+   "location": null,
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "SIH 2026 team nominations closed on 9 Oct 2026. Watch the official site for the next edition.\n",
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://sih.gov.in/",
+   "attachments": [],
+   "tags": [
+    "added-by-hand",
+    "next-cycle"
+   ],
+   "first_seen": "2026-12-20T22:28:16+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "manual",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
+   },
+   "work": {
+    "time": null,
+    "mode": null,
+    "duration": null,
+    "paid": null,
+    "usual": []
+   }
+  },
+  {
+   "id": "manual:788ebed5cb13",
+   "source_id": "manual",
+   "org": "Space Robotics Society (SPROS)",
+   "unit": null,
+   "title": "International Rover Challenge 2027: build a Mars rover",
+   "programme": "International Rover Challenge",
+   "kind": "competition",
+   "summary": "A space robotics competition for university students: teams design, build and operate a rover and perform missions in a simulated Mars landscape (sample collection, instrument operations, delivery, with autonomous operations from this year). Venue: Bengaluru South.\n",
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": "The official site invites teams to register; it gives no last date. Check the site.",
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://roverchallenge.org/irc/",
+   "attachments": [],
+   "tags": [
+    "added-by-hand",
+    "sector:aero",
+    "sector:robotics"
+   ],
+   "first_seen": "2026-12-20T22:28:16+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
+   "status": "unknown",
+   "extraction": {
+    "method": "manual",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero",
+     "robotics"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": null,
+    "mode": null,
+    "duration": null,
+    "paid": null,
+    "usual": []
    }
   },
   {
@@ -6441,7 +6698,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6495,7 +6752,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6550,7 +6807,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6605,7 +6862,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6659,7 +6916,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6713,7 +6970,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6768,7 +7025,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6824,7 +7081,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6880,7 +7137,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -8581,7 +8838,7 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-20T20:15:25+05:30",
+   "last_seen": "2026-12-20T22:28:16+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",

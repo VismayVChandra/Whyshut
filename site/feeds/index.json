@@ -11,6 +11,12 @@
   "deadlines": 2
  },
  {
+  "slug": "kind-competition",
+  "title": "Competitions",
+  "kind": "competition",
+  "deadlines": 0
+ },
+ {
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
@@ -80,6 +86,12 @@
   "slug": "org-emerson",
   "title": "Emerson",
   "org": "Emerson",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-formula-bharat",
+  "title": "Formula Bharat",
+  "org": "Formula Bharat",
   "deadlines": 0
  },
  {
@@ -213,6 +225,24 @@
   "title": "PRL (ISRO), Ahmedabad",
   "org": "PRL (ISRO), Ahmedabad",
   "deadlines": 1
+ },
+ {
+  "slug": "org-saeindia",
+  "title": "SAEINDIA",
+  "org": "SAEINDIA",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-smart-india-hackathon-govt-of-india",
+  "title": "Smart India Hackathon (Govt. of India)",
+  "org": "Smart India Hackathon (Govt. of India)",
+  "deadlines": 0
+ },
+ {
+  "slug": "org-space-robotics-society-spros",
+  "title": "Space Robotics Society (SPROS)",
+  "org": "Space Robotics Society (SPROS)",
+  "deadlines": 0
  },
  {
   "slug": "org-tifr-centre-for-applicable-mathematics",
