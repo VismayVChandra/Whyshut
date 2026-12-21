@@ -5,12 +5,6 @@
   "duration": "1 year",
   "snippet": "last date for submission of online application is 24.12.2026. General Instructions to the"
  },
- "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1MzUucGRm": {
-  "checked": "2026-12-19",
-  "deadline": "2026-12-21",
-  "duration": "6 months",
-  "snippet": "last date for submission of online application is 21.12.2026. General Instructions to the"
- },
  "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1MzYucGRm": {
   "checked": "2026-12-19",
   "deadline": "2026-12-28",
@@ -251,6 +245,18 @@
   "duration": null,
   "snippet": null
  },
+ "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797837669796_5vgkt4o-89d1aa56.pdf": {
+  "checked": "2026-12-21",
+  "deadline": null,
+  "duration": null,
+  "snippet": null
+ },
+ "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797837857635_rytodcu-508a2ac6.pdf": {
+  "checked": "2026-12-21",
+  "deadline": null,
+  "duration": null,
+  "snippet": null
+ },
  "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/LND_012626_1.pdf": {
   "checked": "2026-12-20",
   "deadline": null,
@@ -348,24 +354,6 @@
   "deadline": "2026-12-24",
   "duration": "4 months",
   "snippet": "last date and time of submission of duly filled in application is 24th December 2026 and"
- },
- "https://www.nitt.edu/home/other/jobs/Engagement_of_Consultant-InternalAudit-2026.pdf": {
-  "checked": "2026-12-19",
-  "deadline": "2026-11-18",
-  "duration": "6 months",
-  "snippet": "on or before 18.11.2026 till 05.00 PM mentioning on the cover APPLICATION FOR THE POST OF CO"
- },
- "https://www.nitt.edu/home/other/jobs/ISRO_RESPOND_JRF_ADVT.pdf": {
-  "checked": "2026-12-19",
-  "deadline": "2026-11-30",
-  "duration": "2 years",
-  "snippet": "last date and time of submission of duly filled in application 30.11.2026 at 5 P.M. I. Th"
- },
- "https://www.nitt.edu/home/other/jobs/MME_Projectstaff_nov2026.pdf": {
-  "checked": "2026-12-19",
-  "deadline": null,
-  "duration": null,
-  "snippet": null
  },
  "https://www.prl.res.in/~notices/websitedocs/2026/12/18/PRL_website_advt_182026_Project_Assistant-18-12-2026-15-55-19.pdf": {
   "checked": "2026-12-19",
