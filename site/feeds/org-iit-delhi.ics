@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitd-jobs-3f48e7e99520@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d6be203f8516@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Centre for Academic Communication
@@ -63,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-34f42d67d324@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -89,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-1954f34316ff@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
@@ -115,7 +115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-7869d0675858@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
@@ -142,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3b266b634653@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: National Facility for High Temperature 
@@ -169,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-56cc59e4c176@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Building new science to monitor and pre
@@ -196,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e0c690fd291a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Synthesis of C-103 alloy powders and it
@@ -223,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-58502e3b16a5@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Project position: Municipal Solid Waste Management: A Mul
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-76f373eefd0a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Project position: Record of staff hired by IRD to work un
@@ -276,7 +276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-641144f57611@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Design and Development of Light-weight 
@@ -303,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d9511fe73643@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Expansion and Scale-up of Medtech Innov
@@ -330,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-98410975c350@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Integrated quantum light sources using 
@@ -357,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-53fa89c7c432@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Investigation of the role of an ionizin
@@ -383,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-bb6f84d760a3@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: MI Project for OCS Manpower. IM00065G)
@@ -409,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-c7bbaa2af3dc@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Project position: A Circular Approach for the Development
@@ -436,7 +436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-8976d932e4ff@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Project position: Quantum Technology Enhanced 6G Wireless
@@ -462,8 +462,62 @@ DESCRIPTION:Last day: Project position: Quantum Technology Enhanced 6G Wire
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-3122c8a6e33f@whyshut
+DTSTAMP:20261221T071652Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Project position: Developing & setting up 5G private netw
+ ork infrastructure and implementing multiple 5G and beyond use 
+DESCRIPTION:IIT Delhi · Bharti School of Telecommunication Technology & Ma
+ nagement\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositi
+ ons/project_position_1797834919209_7j3vwma-fac13cb3.pdf\nAlways check the 
+ official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7834919209_7j3vwma-fac13cb3.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Developing & setting up 5G priva
+ te network infrastructure and 
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Developing & setting up 5G private 
+ network infrastructure and 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-92ae4fb7056f@whyshut
+DTSTAMP:20261221T071652Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Project position: Dynamic spectrum sharing technology and
+  in-band coexistence for strategic communications (DISC)
+DESCRIPTION:IIT Delhi · Bharti School of Telecommunication Technology & Ma
+ nagement\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositi
+ ons/project_position_1797835122724_0kghuk3-296d3445.pdf\nAlways check the 
+ official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7835122724_0kghuk3-296d3445.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Dynamic spectrum sharing technol
+ ogy and in-band coexistence fo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Dynamic spectrum sharing technology
+  and in-band coexistence fo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-3048ca505763@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project position: Quantum Entanglement-Enhanced Photonic 
@@ -490,7 +544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
@@ -516,8 +570,35 @@ DESCRIPTION:Last day: Project position: Development of flexible supercapaci
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-24e364cd6562@whyshut
+DTSTAMP:20261221T071652Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Project position: Translation and Clinical Evaluation of 
+ Auditory Devices
+DESCRIPTION:IIT Delhi · Centre for Biomedical Engineering\nOfficial notice
+ : https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797
+ 836566902_3ema48j-b9291ebd.pdf\nAlways check the official notice before ap
+ plying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7836566902_3ema48j-b9291ebd.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Translation and Clinical Evaluat
+ ion of Auditory Devices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Translation and Clinical Evaluation
+  of Auditory Devices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-721d08748b86@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Project position: Academic Exchange for examining develop

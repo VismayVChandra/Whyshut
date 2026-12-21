@@ -10,30 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisc-project-staff-26bf2bed142e@whyshut
-DTSTAMP:20261220T174708Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Research Associate-I
-DESCRIPTION:IISc Bangalore · EE\nOfficial notice: https://www.iisc.ac.in/w
- p-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf\nAlways check the official not
- ice before applying.
-URL:https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Research Associate-I
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Research Associate-I
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iisc-project-staff-1cab8a7a107b@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Officer and Executive positions

@@ -10,108 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisertvm-openings-3b0bd35937ca@whyshut
-DTSTAMP:20261220T174708Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Recruitment for the post of RA on an externally funded pr
- oject "Regulation of Loss of Heterozygosity by Physical Environ
-DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
- .ac.in/openings/read/openings-recruitment-for-the-post-of-ra-on-an-externa
- lly-funded-project-regulation-of-loss-of-heterozygosity-by-physical-enviro
- nmental-factors\nAlways check the official notice before applying.
-URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
- ost-of-ra-on-an-externally-funded-project-regulation-of-loss-of-heterozygo
- sity-by-physical-environmental-factors
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Recruitment for the post of RA on an externally fu
- nded project "Regulation of Lo
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Recruitment for the post of RA on an externally funde
- d project "Regulation of Lo
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iisc-project-staff-26bf2bed142e@whyshut
-DTSTAMP:20261220T174708Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Research Associate-I
-DESCRIPTION:IISc Bangalore · EE\nOfficial notice: https://www.iisc.ac.in/w
- p-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf\nAlways check the official not
- ice before applying.
-URL:https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Research Associate-I
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Research Associate-I
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iith-project-staff-7c6cdb52fbb1@whyshut
-DTSTAMP:20261220T174708Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Advertisement for Project Staff (Civil\, Sustainability\,
-  Environmental\, GIS)
-DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
- /careers/staff/Project_Associate_Civil_Environmental_GIS-Dec2026.pdf\nAlwa
- ys check the official notice before applying.
-URL:https://iith.ac.in/assets/files/careers/staff/Project_Associate_Civil_E
- nvironmental_GIS-Dec2026.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for Project Staff (Civil\, Sustainab
- ility\, Environmental\, GIS)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for Project Staff (Civil\, Sustainabili
- ty\, Environmental\, GIS)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitm-project-positions-433c6d9bfb36@whyshut
-DTSTAMP:20261220T174708Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Corporate Relations Officer (Management Studies)
-DESCRIPTION:IIT Madras · Management Studies\nOfficial notice: https://ican
- dsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50Xz
- E1MzkucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the o
- fficial notice before applying.
-URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
- ub3VuY2VtZW50XzE1MzkucGRm
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Corporate Relations Officer (Management Studies)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Corporate Relations Officer (Management Studies)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iitm-project-positions-5499bd8aa8b8@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Project Associate (Chemical Engineering)
@@ -135,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cochin-shipyard-careers-2ee943524c2b@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: NOTIFICATION FOR ENGAGEMENT OF INTERNS UNDER THE PRIME MI
@@ -160,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cochin-shipyard-careers-f1691fcaddf1@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline: Notification for Engagement of Interns under The Prime Mi
@@ -185,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-c8046b378f8c@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline: Notification for Recruitment of Chief Operating Officer (
@@ -211,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-4b7a9e60a97b@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Recruitment for the post of Senior Research Fellow on an 
@@ -240,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3f48e7e99520@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Advanced prototyping and clinical valid
@@ -267,7 +167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d6be203f8516@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Centre for Academic Communication
@@ -292,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-34f42d67d324@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -318,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-1954f34316ff@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Electrochemical ammonia synthesis using
@@ -344,7 +244,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-7869d0675858@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: Flexible Wearable Ultrasound Device Sys
@@ -371,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3b266b634653@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Project position: National Facility for High Temperature 
@@ -398,7 +298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-2b9a2ffd9b5a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Legal Consultant (Dean Project)
@@ -422,7 +322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-f74189bfcd4a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Senior Project Consultant (Applied Mechanics and Biomedic
@@ -449,7 +349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nitt-jobs-6c666834dc9e@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Inviting applications for the post of JRF in the Departme
@@ -474,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-3b540dccba4a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
@@ -504,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-56cc59e4c176@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Building new science to monitor and pre
@@ -531,7 +431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-e0c690fd291a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Project position: Synthesis of C-103 alloy powders and it
@@ -558,7 +458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jncasr-announcements-a657558dc027@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Advertisement for the Post-doc position in RAL Project
@@ -583,7 +483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-fdf83f4ed7d0@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Deadline: DEAL\, Dehradun invites applications for the Award of Jun
@@ -610,7 +510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-8376bd4e4f05@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Deadline: HEMRL\, Pune invites application for paid internships fro
@@ -637,7 +537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-75992db9f2f7@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-
@@ -663,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-58502e3b16a5@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Project position: Municipal Solid Waste Management: A Mul
@@ -690,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-76f373eefd0a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Project position: Record of staff hired by IRD to work un
@@ -716,7 +616,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-66a315f157c8@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Software QA Analyst (Dean Project)
@@ -740,7 +640,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-9219becf9188@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Project Engineer (Aerospace Engineering)
@@ -764,7 +664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-b8e40f602682@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Project Engineer (Aerospace Engineering)
@@ -788,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-72665bae278d@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: INMAS\, Delhi invites application for Paid Internship for
@@ -815,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-641144f57611@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Design and Development of Light-weight 
@@ -842,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d9511fe73643@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Expansion and Scale-up of Medtech Innov
@@ -869,7 +769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-98410975c350@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Integrated quantum light sources using 
@@ -896,7 +796,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-53fa89c7c432@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: Investigation of the role of an ionizin
@@ -922,7 +822,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-bb6f84d760a3@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Project position: MI Project for OCS Manpower. IM00065G)
@@ -948,7 +848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-defb4b304d2b@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Advertisement for the post of Project Associate-I (No. of
@@ -974,7 +874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-99724e786bcc@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: CHESS\, Hyderabad invite applications for engagement of D
@@ -1001,7 +901,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-a55e6845aede@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
@@ -1030,7 +930,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisc-project-staff-1cab8a7a107b@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Officer and Executive positions
@@ -1054,7 +954,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-c7bbaa2af3dc@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Project position: A Circular Approach for the Development
@@ -1081,7 +981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-8976d932e4ff@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Project position: Quantum Technology Enhanced 6G Wireless
@@ -1108,7 +1008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-40678f2e5615@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Advertisement for Junior Research Fellow (JRF) position (
@@ -1134,7 +1034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-08ad4d66b2c8@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-
@@ -1160,7 +1060,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-bbc010fbe673@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Project Associate (Civil Engineering)
@@ -1184,7 +1084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-bc91fb6f86c7@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: ARDE\, Pune invites online applications from eligible Gra
@@ -1211,7 +1111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-85c3cf9a941e@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: ARDE\, Pune invites online applications from eligible ITI
@@ -1236,8 +1136,62 @@ DESCRIPTION:Last day: ARDE\, Pune invites online applications from eligible
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-3122c8a6e33f@whyshut
+DTSTAMP:20261221T071652Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Project position: Developing & setting up 5G private netw
+ ork infrastructure and implementing multiple 5G and beyond use 
+DESCRIPTION:IIT Delhi · Bharti School of Telecommunication Technology & Ma
+ nagement\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositi
+ ons/project_position_1797834919209_7j3vwma-fac13cb3.pdf\nAlways check the 
+ official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7834919209_7j3vwma-fac13cb3.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Developing & setting up 5G priva
+ te network infrastructure and 
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Developing & setting up 5G private 
+ network infrastructure and 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitd-jobs-92ae4fb7056f@whyshut
+DTSTAMP:20261221T071652Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Project position: Dynamic spectrum sharing technology and
+  in-band coexistence for strategic communications (DISC)
+DESCRIPTION:IIT Delhi · Bharti School of Telecommunication Technology & Ma
+ nagement\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositi
+ ons/project_position_1797835122724_0kghuk3-296d3445.pdf\nAlways check the 
+ official notice before applying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7835122724_0kghuk3-296d3445.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Dynamic spectrum sharing technol
+ ogy and in-band coexistence fo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Dynamic spectrum sharing technology
+  and in-band coexistence fo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-3048ca505763@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project position: Quantum Entanglement-Enhanced Photonic 
@@ -1264,7 +1218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-a435e9e18114@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Junior Research Fellow (Applied Mechanics and Biomedical 
@@ -1291,7 +1245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-78934f7ec8ca@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project Manager-Venture (Data Science And Artificial Inte
@@ -1318,7 +1272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
@@ -1344,8 +1298,35 @@ DESCRIPTION:Last day: Project position: Development of flexible supercapaci
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitd-jobs-24e364cd6562@whyshut
+DTSTAMP:20261221T071652Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Project position: Translation and Clinical Evaluation of 
+ Auditory Devices
+DESCRIPTION:IIT Delhi · Centre for Biomedical Engineering\nOfficial notice
+ : https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797
+ 836566902_3ema48j-b9291ebd.pdf\nAlways check the official notice before ap
+ plying.
+URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
+ 7836566902_3ema48j-b9291ebd.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Project position: Translation and Clinical Evaluat
+ ion of Auditory Devices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Project position: Translation and Clinical Evaluation
+  of Auditory Devices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:drdo-vacancies-20874d80141a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: ISSA\, Delhi invites application for the post of Junior R
@@ -1371,7 +1352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-a6c4201ad8af@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: DRDE\, Gwalior invites applications for walk-in-Interview
@@ -1398,7 +1379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-2255973c98b4@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: DEBEL\, Bengaluru invites applications for the Award of J
@@ -1425,7 +1406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-721d08748b86@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Project position: Academic Exchange for examining develop
@@ -1451,7 +1432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prl-advertisements-676fd4c01cdc@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: ADVT. NO.18/2026 RECRUITMENT FOR PROJECT ASSISTANT IN PRL
@@ -1478,7 +1459,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manual-24be1bd00781@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: L&T Build India Scholarship 2027: sponsored M.Tech + job 
@@ -1503,7 +1484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-6a136add4a20@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: CABS\, Bengaluru invites applications for walk-in-Intervi
@@ -1530,7 +1511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-306b5b04f234@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: CEPTAM-11 Advertisement for the post of STA-B and Technic
@@ -1556,7 +1537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lpsc-internship-1dbaeb7bc258@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: LPSC (ISRO) Internship: summer block
@@ -1577,7 +1558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lpsc-internship-1dbaeb7bc258-opens@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Applications open: LPSC (ISRO) Internship: summer block

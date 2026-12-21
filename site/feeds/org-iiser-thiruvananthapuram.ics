@@ -10,36 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisertvm-openings-3b0bd35937ca@whyshut
-DTSTAMP:20261220T174708Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Recruitment for the post of RA on an externally funded pr
- oject "Regulation of Loss of Heterozygosity by Physical Environ
-DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
- .ac.in/openings/read/openings-recruitment-for-the-post-of-ra-on-an-externa
- lly-funded-project-regulation-of-loss-of-heterozygosity-by-physical-enviro
- nmental-factors\nAlways check the official notice before applying.
-URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
- ost-of-ra-on-an-externally-funded-project-regulation-of-loss-of-heterozygo
- sity-by-physical-environmental-factors
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Recruitment for the post of RA on an externally fu
- nded project "Regulation of Lo
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Recruitment for the post of RA on an externally funde
- d project "Regulation of Lo
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iisertvm-openings-4b7a9e60a97b@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Recruitment for the post of Senior Research Fellow on an 
@@ -68,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-3b540dccba4a@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
@@ -98,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-a55e6845aede@whyshut
-DTSTAMP:20261220T174708Z
+DTSTAMP:20261221T071652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
