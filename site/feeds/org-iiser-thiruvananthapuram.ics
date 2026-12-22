@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iisertvm-openings-4b7a9e60a97b@whyshut
-DTSTAMP:20261222T073440Z
+DTSTAMP:20261222T195532Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deadline: Recruitment for the post of Senior Research Fellow on an 
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-3b540dccba4a@whyshut
-DTSTAMP:20261222T073440Z
+DTSTAMP:20261222T195532Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
@@ -69,8 +69,38 @@ DESCRIPTION:Last day: Recruitment for the post of JRF on an externally fund
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iisertvm-openings-c228f3aade5a@whyshut
+DTSTAMP:20261222T195532Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
+ roject "Quantum-safe Encrypted Search over Outsourced Cloud Dat
+DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
+ .ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-extern
+ ally-funded-project-quantum-safe-encrypted-search-over-outsourced-cloud-da
+ ta-with-multi-user-synchronization-and-fine-grained-access-control-1\nAlwa
+ ys check the official notice before applying.
+URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
+ ost-of-jrf-on-an-externally-funded-project-quantum-safe-encrypted-search-o
+ ver-outsourced-cloud-data-with-multi-user-synchronization-and-fine-grained
+ -access-control-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Recruitment for the post of JRF on an externally f
+ unded project "Quantum-safe En
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Recruitment for the post of JRF on an externally fund
+ ed project "Quantum-safe En
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iisertvm-openings-a55e6845aede@whyshut
-DTSTAMP:20261222T073440Z
+DTSTAMP:20261222T195532Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
