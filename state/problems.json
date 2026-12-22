@@ -5,7 +5,7 @@
   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
   "owner": null,
   "kind": "failing",
-  "detail": "Failed 7 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+  "detail": "Failed 8 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T20:08:53+05:30; is it still on?",
   "last_ok": "2026-12-20T11:51:09+05:30"
  }
 ]

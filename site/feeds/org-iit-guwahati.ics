@@ -9,4 +9,32 @@ X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
 X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:iitg-project-positions-0efee8b8763d@whyshut
+DTSTAMP:20261222T073440Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
+ Physics \, IIT Guwahati. xPHYSPNxDST01162xxKP005 - TSA(Hybrid)_4
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4614/advertisement-for-project-positions-in-the-department-
+ of-physics-iit-guwahati-xphyspnxdst01162xxkp005-tsa-hybrid-4262\nAlways ch
+ eck the official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4614/advertisement-for-p
+ roject-positions-in-the-department-of-physics-iit-guwahati-xphyspnxdst0116
+ 2xxkp005-tsa-hybrid-4262
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Project Positions in the Departm
+ ent of Physics \, IIT Guwahati.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Project Positions in the Department
+  of Physics \, IIT Guwahati.
+END:VALARM
+END:VEVENT
 END:VCALENDAR
