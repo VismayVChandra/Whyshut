@@ -1,7 +1,30 @@
 {
  "source_id": "ge-aerospace-india",
- "fetched_at": "2026-12-23T10:19:08+05:30",
- "status": "error",
- "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
- "items": []
+ "fetched_at": "2026-12-23T20:25:10+05:30",
+ "status": "ok",
+ "items": [
+  {
+   "title": "PhD Intern - Thermal System Design Engineer",
+   "source_url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bengaluru/PhD-Intern---Thermal-System-Design-Engineer_R5044897-1",
+   "kind": "internship",
+   "unit": "GE Aerospace India",
+   "programme": null,
+   "summary": "Full time · Bengaluru · Summary As a PhD Intern – you will collaboratively execute applied research in Thermal System design for GE Aerospace commercial engine programs and technology demonstration programs such as RISE (Revolutionary Innovation for Sustainable Engines). You will be a key member of a team of technologists and engineers at GE Aerospace collaborating with the GE Aerospace Research teams to deliver on our commitment to sustainability, safety and quality for our customers while advancing aerospace and defense for future generations. This is a paid internship and is…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Bengaluru",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:aero",
+    "sector:thermal"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  }
+ ]
 }
