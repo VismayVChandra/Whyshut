@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T10:30:27+05:30",
+ "checked_at": "2026-12-23T12:46:45+05:30",
  "sources": [
   {
    "source_id": "isro-internship-scheme",
@@ -9,11 +9,11 @@
    "items": 1,
    "invalid": 0,
    "seconds": 0.1,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "isro-careers",
@@ -22,12 +22,12 @@
    "status": "ok",
    "items": 2,
    "invalid": 0,
-   "seconds": 1.1,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 1.0,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "drdo-vacancies",
@@ -38,11 +38,11 @@
    "items": 10,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitk-surge",
@@ -51,12 +51,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 2.8,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 5.5,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitm-announcements",
@@ -65,12 +65,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 2.8,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 2.9,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitm-project-positions",
@@ -79,12 +79,12 @@
    "status": "ok",
    "items": 8,
    "invalid": 0,
-   "seconds": 2.2,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 2.1,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitd-jobs",
@@ -93,26 +93,26 @@
    "status": "ok",
    "items": 27,
    "invalid": 0,
-   "seconds": 2.4,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 2.1,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iisc-project-staff",
    "org": "IISc Bangalore",
    "scraper": "iisc_table",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "invalid": 0,
-   "seconds": 1.3,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 1.8,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "jncasr-announcements",
@@ -122,12 +122,12 @@
    "status": "ok",
    "items": 3,
    "invalid": 0,
-   "seconds": 3.5,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 4.1,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iucaa-home",
@@ -136,12 +136,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 2.2,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 2.3,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iith-project-staff",
@@ -151,12 +151,12 @@
    "status": "ok",
    "items": 9,
    "invalid": 0,
-   "seconds": 1.3,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 1.4,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitg-project-positions",
@@ -166,12 +166,12 @@
    "status": "ok",
    "items": 2,
    "invalid": 0,
-   "seconds": 12.5,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 12.3,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "nitt-jobs",
@@ -181,12 +181,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 2.1,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 2.3,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iisertvm-openings",
@@ -196,11 +196,11 @@
    "items": 4,
    "invalid": 0,
    "seconds": 4.4,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "prl-advertisements",
@@ -210,12 +210,12 @@
    "status": "ok",
    "items": 2,
    "invalid": 0,
-   "seconds": 2.3,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 1.6,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "prl-summer-internship",
@@ -224,12 +224,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 0.8,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 0.6,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "lpsc-internship",
@@ -238,12 +238,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 0.9,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iist-internship",
@@ -252,12 +252,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 2.9,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitb-research-internship",
@@ -266,12 +266,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.9,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 1.1,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitbbs-summer-internship",
@@ -280,12 +280,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 2.8,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 4.8,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iitbbs-winter-internship",
@@ -295,11 +295,11 @@
    "items": 1,
    "invalid": 0,
    "seconds": 1.5,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iia-vsp",
@@ -308,26 +308,26 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 1.6,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 1.7,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "tifr-cam-internship",
    "org": "TIFR Centre for Applicable Mathematics",
    "scraper": "programme_page",
-   "status": "error",
-   "items": 0,
-   "error": "ConnectTimeout: timed out",
-   "seconds": 66.2,
-   "checked_at": "2026-12-23T10:30:27+05:30",
-   "fail_streak": 1,
+   "status": "ok",
+   "items": 1,
+   "invalid": 0,
+   "seconds": 2.2,
+   "checked_at": "2026-12-23T12:46:45+05:30",
+   "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T01:25:32+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "iiserkol-summer",
@@ -336,12 +336,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 9.2,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 4.2,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "nitk-announcements",
@@ -351,11 +351,11 @@
    "items": 17,
    "invalid": 0,
    "seconds": 15.2,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30"
+   "last_ok": "2026-12-23T12:46:45+05:30"
   },
   {
    "source_id": "airbus-india",
@@ -366,11 +366,11 @@
    "items": 2,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "aero"
@@ -388,11 +388,11 @@
    "items": 0,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "aero"
@@ -407,8 +407,8 @@
    "items": 0,
    "error": "RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
-   "fail_streak": 3,
+   "checked_at": "2026-12-23T12:46:45+05:30",
+   "fail_streak": 4,
    "ever_found": false,
    "empty_streak": 0,
    "last_ok": "2026-12-22T03:10:55+05:30",
@@ -428,11 +428,11 @@
    "items": 5,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "aero",
@@ -451,11 +451,11 @@
    "items": 0,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "mech",
@@ -473,11 +473,11 @@
    "items": 1,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "robotics",
@@ -496,11 +496,11 @@
    "items": 0,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "thermal"
@@ -516,11 +516,11 @@
    "items": 0,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "thermal"
@@ -536,11 +536,11 @@
    "items": 3,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto"
@@ -556,12 +556,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 3.4,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 3.5,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto",
@@ -577,11 +577,11 @@
    "items": 0,
    "invalid": 0,
    "seconds": 4.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto"
@@ -595,12 +595,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 4.6,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 4.7,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "govt_body",
    "fields": [
     "mech",
@@ -618,12 +618,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 4.4,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 4.3,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto",
@@ -638,12 +638,12 @@
    "status": "ok",
    "items": 1,
    "invalid": 0,
-   "seconds": 8.9,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 9.1,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto",
@@ -661,11 +661,11 @@
    "items": 1,
    "invalid": 0,
    "seconds": 4.9,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto",
@@ -683,8 +683,8 @@
    "items": 0,
    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/jobs/v1?offset=0&limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
    "seconds": 0.9,
-   "checked_at": "2026-12-23T10:30:27+05:30",
-   "fail_streak": 2,
+   "checked_at": "2026-12-23T12:46:45+05:30",
+   "fail_streak": 3,
    "ever_found": false,
    "empty_streak": 0,
    "last_ok": "2026-12-22T13:04:40+05:30",
@@ -702,12 +702,12 @@
    "status": "ok",
    "items": 3,
    "invalid": 0,
-   "seconds": 8.4,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 8.2,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "aero",
@@ -725,11 +725,11 @@
    "items": 4,
    "invalid": 0,
    "seconds": 9.2,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "robotics",
@@ -748,11 +748,11 @@
    "items": 4,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "eee",
@@ -771,11 +771,11 @@
    "items": 0,
    "invalid": 0,
    "seconds": 0.0,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "manufacturing",
@@ -790,12 +790,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 3.8,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 3.9,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
-   "empty_streak": 5,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "empty_streak": 6,
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "mech",
@@ -813,11 +813,11 @@
    "items": 1,
    "invalid": 0,
    "seconds": 2.5,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": true,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "govt_body",
    "fields": [
     "mech",
@@ -834,12 +834,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 4.1,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 3.3,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto",
@@ -854,12 +854,12 @@
    "status": "ok",
    "items": 0,
    "invalid": 0,
-   "seconds": 4.4,
-   "checked_at": "2026-12-23T10:30:27+05:30",
+   "seconds": 5.4,
+   "checked_at": "2026-12-23T12:46:45+05:30",
    "fail_streak": 0,
    "ever_found": false,
    "empty_streak": 0,
-   "last_ok": "2026-12-23T10:30:27+05:30",
+   "last_ok": "2026-12-23T12:46:45+05:30",
    "org_type": "company",
    "fields": [
     "auto",

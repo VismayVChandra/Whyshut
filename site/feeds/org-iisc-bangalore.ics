@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iisc-project-staff-1cab8a7a107b@whyshut
-DTSTAMP:20261223T050027Z
+DTSTAMP:20261223T071645Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Officer and Executive positions
@@ -31,6 +31,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
 DESCRIPTION:Last day: Officer and Executive positions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iisc-project-staff-b7b80220fadb@whyshut
+DTSTAMP:20261223T071645Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: IT Technician
+DESCRIPTION:IISc Bangalore · DIA-RCoE\nOfficial notice: https://www.iisc.a
+ c.in/wp-content/uploads/2026/12/IT_Technician_Recruitment_Advertisement.pd
+ f\nAlways check the official notice before applying.
+URL:https://www.iisc.ac.in/wp-content/uploads/2026/12/IT_Technician_Recruit
+ ment_Advertisement.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: IT Technician
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: IT Technician
 END:VALARM
 END:VEVENT
 END:VCALENDAR

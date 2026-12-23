@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 62
+  "deadlines": 63
  },
  {
   "slug": "kind-apprenticeship",
@@ -32,7 +32,7 @@
   "slug": "kind-job",
   "title": "Jobs",
   "kind": "job",
-  "deadlines": 4
+  "deadlines": 5
  },
  {
   "slug": "kind-other",
@@ -122,7 +122,7 @@
   "slug": "org-iisc-bangalore",
   "title": "IISc Bangalore",
   "org": "IISc Bangalore",
-  "deadlines": 1
+  "deadlines": 2
  },
  {
   "slug": "org-iit-bhubaneswar",
