@@ -1,110 +1,20 @@
 [
  {
-  "source_id": "drdo-vacancies",
-  "org": "DRDO",
-  "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T18:00:14+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "airbus-india",
-  "org": "Airbus",
-  "url": "https://ag.wd3.myworkdayjobs.com/Airbus",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T18:00:14+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "boeing-india",
-  "org": "Boeing",
-  "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T20:08:53+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
   "source_id": "ge-aerospace-india",
   "org": "GE Aerospace",
   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite",
   "owner": null,
   "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T20:08:53+05:30; is it still on?",
+  "detail": "Failed 3 runs in a row. Last error: RuntimeError: failed on the India runner: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
   "last_ok": "2026-12-22T03:10:55+05:30"
  },
  {
-  "source_id": "thales-india",
-  "org": "Thales",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers",
+  "source_id": "lnt-careers",
+  "org": "L&T",
+  "url": "https://larsentoubrocareers.peoplestrong.com",
   "owner": null,
   "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T18:00:14+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "caterpillar-india",
-  "org": "Caterpillar",
-  "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T20:08:53+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "abb-india",
-  "org": "ABB",
-  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T18:00:14+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "jci-india",
-  "org": "Johnson Controls",
-  "url": "https://jci.wd5.myworkdayjobs.com/jci",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T20:08:53+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "carrier-india",
-  "org": "Carrier",
-  "url": "https://carrier.wd5.myworkdayjobs.com/jobs",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T20:08:53+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "magna-india",
-  "org": "Magna",
-  "url": "https://magna.wd3.myworkdayjobs.com/magna",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T18:00:14+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
- },
- {
-  "source_id": "hitachi-energy-india",
-  "org": "Hitachi Energy",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 9 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T20:08:53+05:30; is it still on?",
-  "last_ok": "2026-12-20T11:51:09+05:30"
- },
- {
-  "source_id": "sandvik-india",
-  "org": "Sandvik",
-  "url": "https://sandvik.wd3.myworkdayjobs.com/sandvik-jobs",
-  "owner": null,
-  "kind": "failing",
-  "detail": "Failed 2 runs in a row. Last error: RuntimeError: the India runner last reported at 2026-12-20T18:00:14+05:30; is it still on?",
-  "last_ok": "2026-12-22T03:10:55+05:30"
+  "detail": "Failed 2 runs in a row. Last error: HTTPStatusError: Client error '403 Forbidden' for url 'https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/jobs/v1?offset=0&limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "last_ok": "2026-12-22T13:04:40+05:30"
  }
 ]

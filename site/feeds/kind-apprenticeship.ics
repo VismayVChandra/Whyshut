@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:drdo-vacancies-bc91fb6f86c7@whyshut
-DTSTAMP:20261222T195532Z
+DTSTAMP:20261223T050027Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: ARDE\, Pune invites online applications from eligible Gra
@@ -34,32 +34,6 @@ ACTION:DISPLAY
 TRIGGER:-PT15H
 DESCRIPTION:Last day: ARDE\, Pune invites online applications from eligible
   Graduate\, Diploma holders f
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:drdo-vacancies-85c3cf9a941e@whyshut
-DTSTAMP:20261222T195532Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: ARDE\, Pune invites online applications from eligible ITI
-  holders for undergoing Apprenticeship training under the Appren
-DESCRIPTION:DRDO · ARDE\, Pune\nOfficial notice: https://www.drdo.gov.in/d
- rdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-
- iti-holders-undergoing\nAlways check the official notice before applying.
-URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-o
- nline-applications-eligible-iti-holders-undergoing
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: ARDE\, Pune invites online applications from eligi
- ble ITI holders for undergoing 
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: ARDE\, Pune invites online applications from eligible
-  ITI holders for undergoing 
 END:VALARM
 END:VEVENT
 END:VCALENDAR
