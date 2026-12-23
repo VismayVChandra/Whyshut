@@ -24,6 +24,9 @@
   "emerson-india:deb62280f949": "2026-12",
   "emerson-india:ecc028e0555a": "2026-12"
  },
+ "ge-aerospace-india": {
+  "ge-aerospace-india:a1cfc7d14400": "2026-12"
+ },
  "hitachi-energy-india": {
   "hitachi-energy-india:623e8ef14cc5": "2026-12",
   "hitachi-energy-india:74153f43fffd": "2026-12",
@@ -31,6 +34,7 @@
   "hitachi-energy-india:d3182eca7a09": "2026-12"
  },
  "honeywell-india": {
+  "honeywell-india:182945d56e6e": "2026-12",
   "honeywell-india:1c321c3f61c9": "2026-12",
   "honeywell-india:2d4d848db5cc": "2026-12",
   "honeywell-india:30a79e18b3f0": "2026-12",
@@ -42,6 +46,16 @@
   "honeywell-india:c32d3575df58": "2026-12",
   "honeywell-india:d45721319510": "2026-12",
   "honeywell-india:da780f5d68ad": "2026-12"
+ },
+ "jci-india": {
+  "jci-india:1daa056ac754": "2026-12",
+  "jci-india:2ac992d94ed9": "2026-12",
+  "jci-india:2f4ee10c0f86": "2026-12",
+  "jci-india:3a23abc8eaac": "2026-12",
+  "jci-india:579be109ad65": "2026-12",
+  "jci-india:5e135aa74c9b": "2026-12",
+  "jci-india:635f05610306": "2026-12",
+  "jci-india:63856a49f218": "2026-12"
  },
  "magna-india": {
   "magna-india:1494078f048e": "2026-12",
