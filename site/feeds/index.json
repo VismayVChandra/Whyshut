@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 66
+  "deadlines": 64
  },
  {
   "slug": "kind-apprenticeship",
@@ -26,13 +26,13 @@
   "slug": "kind-internship",
   "title": "Internships",
   "kind": "internship",
-  "deadlines": 4
+  "deadlines": 3
  },
  {
   "slug": "kind-job",
   "title": "Jobs",
   "kind": "job",
-  "deadlines": 5
+  "deadlines": 4
  },
  {
   "slug": "kind-other",
@@ -74,7 +74,7 @@
   "slug": "org-cochin-shipyard",
   "title": "Cochin Shipyard",
   "org": "Cochin Shipyard",
-  "deadlines": 1
+  "deadlines": 0
  },
  {
   "slug": "org-drdo",
@@ -158,7 +158,7 @@
   "slug": "org-iit-hyderabad",
   "title": "IIT Hyderabad",
   "org": "IIT Hyderabad",
-  "deadlines": 5
+  "deadlines": 4
  },
  {
   "slug": "org-iit-kanpur",

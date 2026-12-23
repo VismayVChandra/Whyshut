@@ -9,29 +9,4 @@ X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
 X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:cochin-shipyard-careers-f1691fcaddf1@whyshut
-DTSTAMP:20261223T150024Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Deadline: Notification for Engagement of Interns under The Prime Mi
- nister Internship Scheme (PMIS)
-DESCRIPTION:Cochin Shipyard\nOfficial notice: https://cochinshipyard.in/car
- eerdetail/career_locations/833\nAlways check the official notice before ap
- plying.
-URL:https://cochinshipyard.in/careerdetail/career_locations/833
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Notification for Engagement of Interns under The P
- rime Minister Internship Schem
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Notification for Engagement of Interns under The Prim
- e Minister Internship Schem
-END:VALARM
-END:VEVENT
 END:VCALENDAR
