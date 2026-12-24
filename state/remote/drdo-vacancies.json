@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-23T20:25:10+05:30",
+ "fetched_at": "2026-12-24T17:29:04+05:30",
  "status": "ok",
  "items": [
   {
@@ -92,12 +92,12 @@
    "method": "parser"
   },
   {
-   "title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
+   "title": "ARDE, Pune invites online applications from eligible Graduate, Diploma holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
    "kind": null,
    "unit": "ARDE, Pune",
    "programme": null,
-   "summary": "Advertisement no. ARDE/HRD/NAPS/2027/01",
+   "summary": "Advertisement no. ARDE/HRD/NATS/2027/01",
    "deadline": "2027-01-01",
    "deadline_text": null,
    "opens_on": "2026-12-09",
@@ -114,12 +114,12 @@
    "method": "parser"
   },
   {
-   "title": "ARDE, Pune invites online applications from eligible Graduate, Diploma holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
+   "title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
    "kind": null,
    "unit": "ARDE, Pune",
    "programme": null,
-   "summary": "Advertisement no. ARDE/HRD/NATS/2027/01",
+   "summary": "Advertisement no. ARDE/HRD/NAPS/2027/01",
    "deadline": "2027-01-01",
    "deadline_text": null,
    "opens_on": "2026-12-09",
@@ -158,13 +158,13 @@
    "method": "parser"
   },
   {
-   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
+   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
    "kind": null,
-   "unit": "CABS, Bengaluru",
+   "unit": "DEAL, Dehradun",
    "programme": null,
-   "summary": "Advertisement no. CABS/JRF/2027/01",
-   "deadline": "2027-01-29",
+   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
+   "deadline": "2026-12-27",
    "deadline_text": null,
    "opens_on": "2026-11-27",
    "apply_url": null,
@@ -180,13 +180,13 @@
    "method": "parser"
   },
   {
-   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
+   "title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
    "kind": null,
-   "unit": "DEAL, Dehradun",
+   "unit": "CABS, Bengaluru",
    "programme": null,
-   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
-   "deadline": "2026-12-27",
+   "summary": "Advertisement no. CABS/JRF/2027/01",
+   "deadline": "2027-01-29",
    "deadline_text": null,
    "opens_on": "2026-11-27",
    "apply_url": null,
