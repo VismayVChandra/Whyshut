@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T12:57:11+05:30",
- "count": 202,
+ "generated_at": "2026-12-24T17:36:33+05:30",
+ "count": 203,
  "listings": [
   {
    "id": "iisertvm-openings:4b7a9e60a97b",
@@ -24,7 +24,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -81,7 +81,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -142,7 +142,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -202,7 +202,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -263,7 +263,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -322,7 +322,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -382,7 +382,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -441,7 +441,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -500,7 +500,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -553,7 +553,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -605,7 +605,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-17T03:15:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -662,7 +662,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -722,7 +722,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -781,7 +781,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -838,7 +838,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -888,7 +888,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -938,7 +938,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -968,6 +968,63 @@
    }
   },
   {
+   "id": "iitg-project-positions:e784b5834fdc",
+   "source_id": "iitg-project-positions",
+   "org": "IIT Guwahati",
+   "unit": null,
+   "title": "Advertisement for Project Positions in the Department of Civil Engineering , IIT Guwahati. (2627R-0519-BUSS1372KUBA)",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Guwahati",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-24",
+   "deadline": "2026-12-27",
+   "deadline_text": "Read from the PDF: “Last date of Application: 27th December 2026 (Sunday) Time of Application: 6:00 pm Pay To”",
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://www.iitg.ac.in/iitg_reqr_details.php?p=4623/advertisement-for-project-positions-in-the-department-of-civil-engineering-iit-guwahati-2627r-0519-buss1372kuba-",
+   "attachments": [
+    {
+     "url": "https://www.iitg.ac.in/pdf/1b4e8e3270b910f3e5372ace7ebcc398.pdf",
+     "label": "Click here"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-24T17:36:33+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
+   "status": "closing_soon",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": true
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "civil"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
    "id": "iith-project-staff:75992db9f2f7",
    "source_id": "iith-project-staff",
    "org": "IIT Hyderabad",
@@ -989,7 +1046,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1048,7 +1105,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1107,7 +1164,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1164,7 +1221,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1223,7 +1280,7 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1282,7 +1339,7 @@
     "project"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1334,7 +1391,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1392,7 +1449,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1452,7 +1509,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1511,7 +1568,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1571,7 +1628,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1631,7 +1688,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1688,7 +1745,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-22T13:04:40+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1740,7 +1797,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1793,7 +1850,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1843,7 +1900,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1895,7 +1952,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1950,7 +2007,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -2008,7 +2065,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -2067,7 +2124,7 @@
     "project"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -2126,7 +2183,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -2179,7 +2236,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -2231,7 +2288,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -2290,7 +2347,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -2342,7 +2399,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2392,7 +2449,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2449,7 +2506,7 @@
     "project"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2508,7 +2565,7 @@
     "project"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2567,7 +2624,7 @@
     "project"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2624,7 +2681,7 @@
     "project"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2684,7 +2741,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T12:06:46+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2745,7 +2802,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2805,7 +2862,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2865,7 +2922,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2925,7 +2982,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2977,7 +3034,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T22:08:34+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3034,7 +3091,7 @@
     "project"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3087,7 +3144,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3137,7 +3194,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3194,7 +3251,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3251,7 +3308,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-23T12:46:45+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3306,7 +3363,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3356,7 +3413,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3408,7 +3465,7 @@
     "sector:eee"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "manual",
@@ -3464,7 +3521,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3514,7 +3571,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3567,7 +3624,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "upcoming",
    "extraction": {
     "method": "parser",
@@ -3621,7 +3678,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3677,7 +3734,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3730,7 +3787,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3780,7 +3837,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3834,7 +3891,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3890,7 +3947,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3947,62 +4004,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "robotics",
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": null,
-    "mode": "onsite",
-    "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
-   "id": "emerson-india:deb62280f949",
-   "source_id": "emerson-india",
-   "org": "Emerson",
-   "unit": "Emerson India",
-   "title": "Intern-Marketing & Proposals",
-   "programme": null,
-   "kind": "internship",
-   "summary": "NOIDA, UTTAR PRADESH, India · , Your Responsibilities Will Be: Read and summaries RFQ / tender documents, picking out scope of supply, I/O counts, technical requirements and submission dates, under the guidance of a senior Proposal Engineer. Assist in preparing proposals on Ovation DCS, Ovation SIS, ECMS, DGC-AVR and C&I Package solutions. Prepare first drafts of I/O lists, Bill of Materials and system configuration diagrams for review. Prepare clause-by-clause technical compliance / deviation statements for review by the lead engineer. Learn and use the online costing tool EET for…",
-   "location": {
-    "city": "NOIDA",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015717",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:robotics",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T10:30:27+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4055,7 +4057,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -4108,7 +4110,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4165,7 +4167,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4196,61 +4198,6 @@
    }
   },
   {
-   "id": "hitachi-energy-india:623e8ef14cc5",
-   "source_id": "hitachi-energy-india",
-   "org": "Hitachi Energy",
-   "unit": "Hitachi Energy India",
-   "title": "Intern",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Full time · Chennai, Tamil Nadu, India · (empty) Accessibility and reasonable accommodation Qualified individuals with a disability may request a reasonable accommodation if you are unable or limited in your ability to use or access the Hitachi Energy career site as a result of your disability. You may request reasonable accommodations by completing a general inquiry form on our website. Please include your contact information and specific details about your required accommodation to support you during the job application process. This is solely for job seekers with disabilities…",
-   "location": {
-    "city": "Chennai",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Chennai-Tamil-Nadu-India/Intern_R0156219",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:eee",
-    "sector:manufacturing"
-   ],
-   "first_seen": "2026-12-23T10:30:27+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "eee",
-     "manufacturing"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
    "id": "hitachi-energy-india:74153f43fffd",
    "source_id": "hitachi-energy-india",
    "org": "Hitachi Energy",
@@ -4276,7 +4223,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4332,7 +4279,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4388,7 +4335,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4445,7 +4392,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4500,7 +4447,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4554,7 +4501,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4606,7 +4553,7 @@
     "winter"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4658,7 +4605,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4706,7 +4653,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4758,7 +4705,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4810,7 +4757,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4863,7 +4810,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4915,7 +4862,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4966,7 +4913,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5017,7 +4964,7 @@
     "govt"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5066,7 +5013,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5123,7 +5070,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5176,7 +5123,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5229,7 +5176,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5279,7 +5226,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5308,220 +5255,6 @@
    }
   },
   {
-   "id": "jci-india:2f4ee10c0f86",
-   "source_id": "jci-india",
-   "org": "Johnson Controls",
-   "unit": "Johnson Controls India",
-   "title": "Graduate Engineer Trainee",
-   "programme": null,
-   "kind": "job",
-   "summary": "Full time · Pune-Maharashtra-India · ob Code Name: IT Intern Region: APAC Country: India As a Student Intern in IAM/Cybersecurity, you will work alongside experienced professionals to support the design, implementation, and operation of enterprise identity and access management solutions. This internship is designed to provide hands-on exposure to modern IAM technologies, cybersecurity practices, and real-world business challenges. What we look for Assist in configuring and managing IAM platforms (e.g., Azure AD, Okta, Saviynt, SailPoint) for user provisioning, access reviews, and…",
-   "location": {
-    "city": "Pune-Maharashtra-India",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Graduate-Engineer-Trainee_WD30288755",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "jci-india:63856a49f218",
-   "source_id": "jci-india",
-   "org": "Johnson Controls",
-   "unit": "Johnson Controls India",
-   "title": "Graduate Engineer Trainee",
-   "programme": null,
-   "kind": "job",
-   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
-   "location": {
-    "city": "Pune-Maharashtra-India",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Graduate-Engineer-Trainee_WD30286884-1",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "jci-india:579be109ad65",
-   "source_id": "jci-india",
-   "org": "Johnson Controls",
-   "unit": "Johnson Controls India",
-   "title": "IT Intern",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Full time · Bengaluru-Karnataka-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
-   "location": {
-    "city": "Bengaluru-Karnataka-India",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Bengaluru-Karnataka-India/IT-Intern_WD30286896-1",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
-   "id": "jci-india:5e135aa74c9b",
-   "source_id": "jci-india",
-   "org": "Johnson Controls",
-   "unit": "Johnson Controls India",
-   "title": "IT Intern",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
-   "location": {
-    "city": "Pune-Maharashtra-India",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/IT-Intern_WD30286885-1",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
    "id": "jci-india:2ac992d94ed9",
    "source_id": "jci-india",
    "org": "Johnson Controls",
@@ -5546,166 +5279,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
-   "id": "jci-india:635f05610306",
-   "source_id": "jci-india",
-   "org": "Johnson Controls",
-   "unit": "Johnson Controls India",
-   "title": "IT Intern",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Full time · Pune-Maharashtra-India · Job Code Name: IT Intern Region: APAC Country: India As a Student Intern in IAM/Cybersecurity, you will work alongside experienced professionals to support the design, implementation, and operation of enterprise identity and access management solutions. This internship is designed to provide hands-on exposure to modern IAM technologies, cybersecurity practices, and real-world business challenges. What we look for Assist in configuring and managing IAM platforms (e.g., Azure AD, Okta, Saviynt, SailPoint) for user provisioning, access reviews, and…",
-   "location": {
-    "city": "Pune-Maharashtra-India",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/IT-Intern_WD30286261",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
-   "id": "jci-india:1daa056ac754",
-   "source_id": "jci-india",
-   "org": "Johnson Controls",
-   "unit": "Johnson Controls India",
-   "title": "Intern",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
-   "location": {
-    "city": "Pune-Maharashtra-India",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Intern_WD30286886-1",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "thermal"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
-   "id": "jci-india:3a23abc8eaac",
-   "source_id": "jci-india",
-   "org": "Johnson Controls",
-   "unit": "Johnson Controls India",
-   "title": "Intern",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
-   "location": {
-    "city": "Pune-Maharashtra-India",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Intern_WD30286887-1",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5758,7 +5332,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5812,7 +5386,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5834,59 +5408,6 @@
     "time": "full_time",
     "mode": "onsite",
     "duration": null,
-    "paid": null,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
-   "id": "magna-india:d8e70b848c74",
-   "source_id": "magna-india",
-   "org": "Magna",
-   "unit": "Magna India",
-   "title": "Intern, IT Infrastructure & Engineering",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Full time · Bangalore, IN · s may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Magna is more than one of…",
-   "location": {
-    "city": "Bangalore",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": "10 months",
-   "apply_url": null,
-   "source_url": "https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228",
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:auto"
-   ],
-   "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "auto"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": "10 months",
     "paid": null,
     "usual": [
      "mode"
@@ -5919,7 +5440,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5971,7 +5492,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6032,7 +5553,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6093,7 +5614,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6154,7 +5675,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6217,7 +5738,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6269,7 +5790,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6330,7 +5851,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6393,7 +5914,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6458,7 +5979,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6521,7 +6042,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6584,7 +6105,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6636,7 +6157,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6684,7 +6205,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6734,7 +6255,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6782,7 +6303,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6832,7 +6353,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6897,7 +6418,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6947,7 +6468,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-23T10:30:27+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -7002,7 +6523,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -7052,7 +6573,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -7108,7 +6629,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -7157,7 +6678,7 @@
     "next-cycle"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -7207,7 +6728,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -7261,7 +6782,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -7315,7 +6836,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -7370,7 +6891,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -7425,7 +6946,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -7479,7 +7000,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -7533,7 +7054,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -9536,6 +9057,61 @@
    }
   },
   {
+   "id": "emerson-india:deb62280f949",
+   "source_id": "emerson-india",
+   "org": "Emerson",
+   "unit": "Emerson India",
+   "title": "Intern-Marketing & Proposals",
+   "programme": null,
+   "kind": "internship",
+   "summary": "NOIDA, UTTAR PRADESH, India · , Your Responsibilities Will Be: Read and summaries RFQ / tender documents, picking out scope of supply, I/O counts, technical requirements and submission dates, under the guidance of a senior Proposal Engineer. Assist in preparing proposals on Ovation DCS, Ovation SIS, ECMS, DGC-AVR and C&I Package solutions. Prepare first drafts of I/O lists, Bill of Materials and system configuration diagrams for review. Prepare clause-by-clause technical compliance / deviation statements for review by the lead engineer. Learn and use the online costing tool EET for…",
+   "location": {
+    "city": "NOIDA",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015717",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:robotics",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T10:30:27+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "robotics",
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": null,
+    "mode": "onsite",
+    "duration": null,
+    "paid": null,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
    "id": "emerson-india:932629689a45",
    "source_id": "emerson-india",
    "org": "Emerson",
@@ -9692,6 +9268,61 @@
    },
    "work": {
     "time": null,
+    "mode": "onsite",
+    "duration": null,
+    "paid": null,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "hitachi-energy-india:623e8ef14cc5",
+   "source_id": "hitachi-energy-india",
+   "org": "Hitachi Energy",
+   "unit": "Hitachi Energy India",
+   "title": "Intern",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Full time · Chennai, Tamil Nadu, India · (empty) Accessibility and reasonable accommodation Qualified individuals with a disability may request a reasonable accommodation if you are unable or limited in your ability to use or access the Hitachi Energy career site as a result of your disability. You may request reasonable accommodations by completing a general inquiry form on our website. Please include your contact information and specific details about your required accommodation to support you during the job application process. This is solely for job seekers with disabilities…",
+   "location": {
+    "city": "Chennai",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Chennai-Tamil-Nadu-India/Intern_R0156219",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:eee",
+    "sector:manufacturing"
+   ],
+   "first_seen": "2026-12-23T10:30:27+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "eee",
+     "manufacturing"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
     "mode": "onsite",
     "duration": null,
     "paid": null,
@@ -10392,7 +10023,7 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-24T12:57:11+05:30",
+   "last_seen": "2026-12-24T17:36:33+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",
@@ -10465,6 +10096,432 @@
      "time",
      "mode",
      "paid"
+    ]
+   }
+  },
+  {
+   "id": "jci-india:2f4ee10c0f86",
+   "source_id": "jci-india",
+   "org": "Johnson Controls",
+   "unit": "Johnson Controls India",
+   "title": "Graduate Engineer Trainee",
+   "programme": null,
+   "kind": "job",
+   "summary": "Full time · Pune-Maharashtra-India · ob Code Name: IT Intern Region: APAC Country: India As a Student Intern in IAM/Cybersecurity, you will work alongside experienced professionals to support the design, implementation, and operation of enterprise identity and access management solutions. This internship is designed to provide hands-on exposure to modern IAM technologies, cybersecurity practices, and real-world business challenges. What we look for Assist in configuring and managing IAM platforms (e.g., Azure AD, Okta, Saviynt, SailPoint) for user provisioning, access reviews, and…",
+   "location": {
+    "city": "Pune-Maharashtra-India",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Graduate-Engineer-Trainee_WD30288755",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "jci-india:63856a49f218",
+   "source_id": "jci-india",
+   "org": "Johnson Controls",
+   "unit": "Johnson Controls India",
+   "title": "Graduate Engineer Trainee",
+   "programme": null,
+   "kind": "job",
+   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
+   "location": {
+    "city": "Pune-Maharashtra-India",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Graduate-Engineer-Trainee_WD30286884-1",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "jci-india:579be109ad65",
+   "source_id": "jci-india",
+   "org": "Johnson Controls",
+   "unit": "Johnson Controls India",
+   "title": "IT Intern",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Full time · Bengaluru-Karnataka-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
+   "location": {
+    "city": "Bengaluru-Karnataka-India",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Bengaluru-Karnataka-India/IT-Intern_WD30286896-1",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": null,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "jci-india:5e135aa74c9b",
+   "source_id": "jci-india",
+   "org": "Johnson Controls",
+   "unit": "Johnson Controls India",
+   "title": "IT Intern",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
+   "location": {
+    "city": "Pune-Maharashtra-India",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/IT-Intern_WD30286885-1",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": null,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "jci-india:635f05610306",
+   "source_id": "jci-india",
+   "org": "Johnson Controls",
+   "unit": "Johnson Controls India",
+   "title": "IT Intern",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Full time · Pune-Maharashtra-India · Job Code Name: IT Intern Region: APAC Country: India As a Student Intern in IAM/Cybersecurity, you will work alongside experienced professionals to support the design, implementation, and operation of enterprise identity and access management solutions. This internship is designed to provide hands-on exposure to modern IAM technologies, cybersecurity practices, and real-world business challenges. What we look for Assist in configuring and managing IAM platforms (e.g., Azure AD, Okta, Saviynt, SailPoint) for user provisioning, access reviews, and…",
+   "location": {
+    "city": "Pune-Maharashtra-India",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/IT-Intern_WD30286261",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": null,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "jci-india:1daa056ac754",
+   "source_id": "jci-india",
+   "org": "Johnson Controls",
+   "unit": "Johnson Controls India",
+   "title": "Intern",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
+   "location": {
+    "city": "Pune-Maharashtra-India",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Intern_WD30286886-1",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": null,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "jci-india:3a23abc8eaac",
+   "source_id": "jci-india",
+   "org": "Johnson Controls",
+   "unit": "Johnson Controls India",
+   "title": "Intern",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Full time · Pune-Maharashtra-India · Job Title: Intern Location: Pune/ Bangalore (As per the team requirement) Company: JCI What You Will Do: • Assist in the development, enhancement, and maintenance of Johnson Controls applications • Contribute to application development projects, collaborating with team members to design, test, and implement features. • Participate in testing and debugging of applications to ensure quality and performance. • Support infrastructure initiatives, ensuring systems are efficient and reliable. • Analyze existing processes and provide recommendations…",
+   "location": {
+    "city": "Pune-Maharashtra-India",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/Intern_WD30286887-1",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:thermal"
+   ],
+   "first_seen": "2026-12-23T20:30:24+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "thermal"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": null,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "magna-india:d8e70b848c74",
+   "source_id": "magna-india",
+   "org": "Magna",
+   "unit": "Magna India",
+   "title": "Intern, IT Infrastructure & Engineering",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Full time · Bangalore, IN · s may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Magna is more than one of…",
+   "location": {
+    "city": "Bangalore",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": "10 months",
+   "apply_url": null,
+   "source_url": "https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228",
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:auto"
+   ],
+   "first_seen": "2026-12-20T09:30:35+05:30",
+   "last_seen": "2026-12-24T12:57:11+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "auto"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": "10 months",
+    "paid": null,
+    "usual": [
+     "mode"
     ]
    }
   },

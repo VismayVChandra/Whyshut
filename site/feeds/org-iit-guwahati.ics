@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitg-project-positions-4d0cecc6e99f@whyshut
-DTSTAMP:20261224T072711Z
+DTSTAMP:20261224T120633Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
@@ -38,8 +38,36 @@ DESCRIPTION:Last day: Advertisement for Project Positions in the Department
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitg-project-positions-e784b5834fdc@whyshut
+DTSTAMP:20261224T120633Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
+ Civil Engineering \, IIT Guwahati. (2627R-0519-BUSS1372KUBA)
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4623/advertisement-for-project-positions-in-the-department-
+ of-civil-engineering-iit-guwahati-2627r-0519-buss1372kuba-\nAlways check t
+ he official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4623/advertisement-for-p
+ roject-positions-in-the-department-of-civil-engineering-iit-guwahati-2627r
+ -0519-buss1372kuba-
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Project Positions in the Departm
+ ent of Civil Engineering \, IIT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Project Positions in the Department
+  of Civil Engineering \, IIT
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitg-project-positions-0efee8b8763d@whyshut
-DTSTAMP:20261224T072711Z
+DTSTAMP:20261224T120633Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
