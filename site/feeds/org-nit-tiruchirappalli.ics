@@ -9,29 +9,4 @@ X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
 X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:nitt-jobs-6c666834dc9e@whyshut
-DTSTAMP:20261224T120633Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Deadline: Inviting applications for the post of JRF in the Departme
- nt of Civil Engineering\, December 24\, 2026
-DESCRIPTION:NIT Tiruchirappalli\nOfficial notice: https://www.nitt.edu/home
- /other/jobs/CIV_JRF_DEC_2026.pdf\nAlways check the official notice before 
- applying.
-URL:https://www.nitt.edu/home/other/jobs/CIV_JRF_DEC_2026.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Inviting applications for the post of JRF in the D
- epartment of Civil Engineering
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Inviting applications for the post of JRF in the Depa
- rtment of Civil Engineering
-END:VALARM
-END:VEVENT
 END:VCALENDAR
