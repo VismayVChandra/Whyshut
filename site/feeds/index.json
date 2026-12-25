@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 55
+  "deadlines": 50
  },
  {
   "slug": "kind-apprenticeship",
@@ -20,7 +20,7 @@
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
-  "deadlines": 11
+  "deadlines": 9
  },
  {
   "slug": "kind-internship",
@@ -44,7 +44,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 35
+  "deadlines": 32
  },
  {
   "slug": "org-abb",
@@ -116,7 +116,7 @@
   "slug": "org-iiser-thiruvananthapuram",
   "title": "IISER Thiruvananthapuram",
   "org": "IISER Thiruvananthapuram",
-  "deadlines": 3
+  "deadlines": 2
  },
  {
   "slug": "org-iist-department-of-space",
@@ -146,13 +146,13 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 21
+  "deadlines": 19
  },
  {
   "slug": "org-iit-guwahati",
   "title": "IIT Guwahati",
   "org": "IIT Guwahati",
-  "deadlines": 3
+  "deadlines": 2
  },
  {
   "slug": "org-iit-hyderabad",
@@ -194,7 +194,7 @@
   "slug": "org-jncasr",
   "title": "JNCASR",
   "org": "JNCASR",
-  "deadlines": 1
+  "deadlines": 0
  },
  {
   "slug": "org-johnson-controls",

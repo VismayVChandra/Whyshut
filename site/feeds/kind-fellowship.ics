@@ -10,63 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisertvm-openings-3b540dccba4a@whyshut
-DTSTAMP:20261225T074041Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
- roject `Three-Dimensional Chromatin Structure and Accessibility
-DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
- .ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-extern
- ally-funded-project-three-dimensional-chromatin-structure-and-accessibilit
- y-in-heart-disease-insights-for-stratification-outcome-prediction-and-biom
- arker-discovery\nAlways check the official notice before applying.
-URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
- ost-of-jrf-on-an-externally-funded-project-three-dimensional-chromatin-str
- ucture-and-accessibility-in-heart-disease-insights-for-stratification-outc
- ome-prediction-and-biomarker-discovery
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Recruitment for the post of JRF on an externally f
- unded project `Three-Dimension
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Recruitment for the post of JRF on an externally fund
- ed project `Three-Dimension
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jncasr-announcements-a657558dc027@whyshut
-DTSTAMP:20261225T074041Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Deadline: Advertisement for the Post-doc position in RAL Project
-DESCRIPTION:JNCASR\nOfficial notice: https://www.jncasr.ac.in/announcements
- /advertisement-post-doc-position-ral-project-0\nAlways check the official 
- notice before applying.
-URL:https://www.jncasr.ac.in/announcements/advertisement-post-doc-position-
- ral-project-0
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for the Post-doc position in RAL Pro
- ject
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for the Post-doc position in RAL Projec
- t
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:drdo-vacancies-fdf83f4ed7d0@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Deadline: DEAL\, Dehradun invites applications for the Award of Jun
@@ -93,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-c228f3aade5a@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
@@ -123,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-40678f2e5615@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Advertisement for Junior Research Fellow (JRF) position (
@@ -149,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-a435e9e18114@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Junior Research Fellow (Applied Mechanics and Biomedical 
@@ -176,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-20874d80141a@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: ISSA\, Delhi invites application for the post of Junior R
@@ -202,7 +147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-a6c4201ad8af@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: DRDE\, Gwalior invites applications for walk-in-Interview
@@ -229,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-2255973c98b4@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: DEBEL\, Bengaluru invites applications for the Award of J
@@ -256,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manual-24be1bd00781@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: L&T Build India Scholarship 2027: sponsored M.Tech + job 
@@ -281,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-6a136add4a20@whyshut
-DTSTAMP:20261225T074041Z
+DTSTAMP:20261225T192010Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: CABS\, Bengaluru invites applications for walk-in-Intervi
