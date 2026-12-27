@@ -1,29 +1,6 @@
 {
  "source_id": "jci-india",
- "fetched_at": "2026-12-24T17:29:04+05:30",
+ "fetched_at": "2026-12-27T10:02:49+05:30",
  "status": "ok",
- "items": [
-  {
-   "title": "IT Intern",
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Pune-Maharashtra-India/IT-Intern_WD30286370",
-   "kind": "internship",
-   "unit": "Johnson Controls India",
-   "programme": null,
-   "summary": "Full time · Pune-Maharashtra-India · As a ServiceMax Retail Analyst Intern, you will help support day-to-day CRM operations, reporting, documentation, and process improvements across ServiceMax and Salesforce/SFDC workflows. You will work closely with cross-functional stakeholders to help keep data accurate, tasks organized, and user support moving smoothly. Key Responsibilities Support ServiceMax and Salesforce/SFDC activities by assisting with user requests, data updates, and routine follow-up tasks. Help prepare reports, summaries, and basic analysis to support business…",
-   "deadline": null,
-   "deadline_text": null,
-   "opens_on": null,
-   "apply_url": null,
-   "city": "Pune-Maharashtra-India",
-   "duration": null,
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  }
- ]
+ "items": []
 }
