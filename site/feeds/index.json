@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 54
+  "deadlines": 51
  },
  {
   "slug": "kind-apprenticeship",
@@ -44,7 +44,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 35
+  "deadlines": 32
  },
  {
   "slug": "org-abb",
@@ -146,7 +146,7 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 23
+  "deadlines": 21
  },
  {
   "slug": "org-iit-guwahati",
@@ -170,7 +170,7 @@
   "slug": "org-iit-madras",
   "title": "IIT Madras",
   "org": "IIT Madras",
-  "deadlines": 9
+  "deadlines": 8
  },
  {
   "slug": "org-isro-department-of-space",
