@@ -35,6 +35,24 @@
   "duration": "1 year",
   "snippet": "last date for submission of online application is 01.01.2027. General Instructions to the"
  },
+ "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDQucGRm": {
+  "checked": "2026-12-28",
+  "deadline": "2027-01-11",
+  "duration": "1 year",
+  "snippet": "last date for submission of online application is 11.1.2027 General Instructions to the c"
+ },
+ "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDUucGRm": {
+  "checked": "2026-12-28",
+  "deadline": "2027-01-11",
+  "duration": "1 year",
+  "snippet": "last date for submission of online application is 11.01.2027. General Instructions to the"
+ },
+ "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDYucGRm": {
+  "checked": "2026-12-28",
+  "deadline": "2027-01-11",
+  "duration": "1 year",
+  "snippet": "last date for submission of online application is 11.01.2027. General Instructions to the"
+ },
  "https://iith.ac.in/assets/files/careers/staff/Advt_Project%20Associate-2026.pdf": {
   "checked": "2026-12-21",
   "deadline": "2026-12-05",
@@ -196,6 +214,30 @@
   "deadline": null,
   "duration": null,
   "snippet": null
+ },
+ "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798452975209_a4kzb2a-874d9e75.pdf": {
+  "checked": "2026-12-28",
+  "deadline": "2027-01-05",
+  "duration": null,
+  "snippet": "last date for submitting the completed applications by e-mail is 05.01.2027 by 5.00 p.m."
+ },
+ "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798453329508_8t8cpal-88f0d026.pdf": {
+  "checked": "2026-12-28",
+  "deadline": null,
+  "duration": null,
+  "snippet": null
+ },
+ "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798453595226_o7wy9al-ab203c77.pdf": {
+  "checked": "2026-12-28",
+  "deadline": "2027-01-08",
+  "duration": null,
+  "snippet": "last date for submitting the completed applicatiohs by e-mail is 08/01/2027 by 5'00 \\- w"
+ },
+ "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798453692093_zcjr9xp-c30d1029.pdf": {
+  "checked": "2026-12-28",
+  "deadline": "2027-01-08",
+  "duration": null,
+  "snippet": "last date for submitting the compteted applications by e-mail is 08/01/2027 by 5.00 r v ."
  },
  "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/LND_012626_1.pdf": {
   "checked": "2026-12-20",
