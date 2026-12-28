@@ -10,34 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iith-project-staff-75992db9f2f7@whyshut
-DTSTAMP:20261227T182928Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-
- II (Non-Medical) (No. of Posts: One) in an ICMR funded project\,
-DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
- /careers/staff/Project_Research_Scientist-II_NonMedical_BT_ICMR-Dec2026.pd
- f\nAlways check the official notice before applying.
-URL:https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientis
- t-II_NonMedical_BT_ICMR-Dec2026.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for the post of Project Research Sci
- entist-II (Non-Medical) (No. o
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for the post of Project Research Scient
- ist-II (Non-Medical) (No. o
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iith-project-staff-defb4b304d2b@whyshut
-DTSTAMP:20261227T182928Z
+DTSTAMP:20261228T030633Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Advertisement for the post of Project Associate-I (No. of
@@ -63,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-40678f2e5615@whyshut
-DTSTAMP:20261227T182928Z
+DTSTAMP:20261228T030633Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Advertisement for Junior Research Fellow (JRF) position (
@@ -89,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-08ad4d66b2c8@whyshut
-DTSTAMP:20261227T182928Z
+DTSTAMP:20261228T030633Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-
