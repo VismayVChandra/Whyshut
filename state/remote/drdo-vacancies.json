@@ -1,30 +1,8 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-27T19:35:30+05:30",
+ "fetched_at": "2026-12-28T08:31:37+05:30",
  "status": "ok",
  "items": [
-  {
-   "title": "HEMRL, Pune invites application for paid internships from pursuing Engineering/ Science UG/PG Students",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/hemrl-pune-invites-application-paid-internships-pursuing-engineering-science",
-   "kind": null,
-   "unit": "HEMRL, Pune",
-   "programme": null,
-   "summary": "Advertisement no. HEMRL/HRD/PDINTERN/2026-27",
-   "deadline": "2026-12-27",
-   "deadline_text": null,
-   "opens_on": "2026-12-17",
-   "apply_url": null,
-   "city": null,
-   "duration": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
   {
    "title": "DEBEL, Bengaluru invites applications for the Award of Junior Research Fellow (JRF)",
    "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/debel-bengaluru-invites-applications-award-junior-research-fellow-jrf",
@@ -145,28 +123,6 @@
    "deadline": "2026-12-30",
    "deadline_text": null,
    "opens_on": "2026-11-30",
-   "apply_url": null,
-   "city": null,
-   "duration": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
-   "title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
-   "kind": null,
-   "unit": "DEAL, Dehradun",
-   "programme": null,
-   "summary": "Advertisement no. DEAL/HRD/JRF-2026",
-   "deadline": "2026-12-27",
-   "deadline_text": null,
-   "opens_on": "2026-11-27",
    "apply_url": null,
    "city": null,
    "duration": null,
