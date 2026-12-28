@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-28T08:31:37+05:30",
+ "fetched_at": "2026-12-28T22:05:11+05:30",
  "status": "ok",
  "items": [
   {
@@ -70,12 +70,12 @@
    "method": "parser"
   },
   {
-   "title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
+   "title": "ARDE, Pune invites online applications from eligible Graduate, Diploma holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
    "kind": null,
    "unit": "ARDE, Pune",
    "programme": null,
-   "summary": "Advertisement no. ARDE/HRD/NAPS/2027/01",
+   "summary": "Advertisement no. ARDE/HRD/NATS/2027/01",
    "deadline": "2027-01-01",
    "deadline_text": null,
    "opens_on": "2026-12-09",
@@ -92,12 +92,12 @@
    "method": "parser"
   },
   {
-   "title": "ARDE, Pune invites online applications from eligible Graduate, Diploma holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
+   "title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
    "kind": null,
    "unit": "ARDE, Pune",
    "programme": null,
-   "summary": "Advertisement no. ARDE/HRD/NATS/2027/01",
+   "summary": "Advertisement no. ARDE/HRD/NAPS/2027/01",
    "deadline": "2027-01-01",
    "deadline_text": null,
    "opens_on": "2026-12-09",
