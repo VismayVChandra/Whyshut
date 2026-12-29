@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iisertvm-openings-c228f3aade5a@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
@@ -41,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-a55e6845aede@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
@@ -66,6 +66,36 @@ ACTION:DISPLAY
 TRIGGER:-PT15H
 DESCRIPTION:Last day: Recruitment for the post of Project Scientist II on a
  n externally funded project
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iisertvm-openings-61edc9dfe3fa@whyshut
+DTSTAMP:20261229T152100Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Recruitment for the post of Project Associate category I 
+ on externally funded project "Cell geometry-based computational
+DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
+ .ac.in/openings/read/openings-recruitment-for-the-post-of-project-associat
+ e-category-i-on-externally-funded-project-cell-geometry-based-computationa
+ l-modeling-for-morphogenesis-during-plant-regeneration\nAlways check the o
+ fficial notice before applying.
+URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
+ ost-of-project-associate-category-i-on-externally-funded-project-cell-geom
+ etry-based-computational-modeling-for-morphogenesis-during-plant-regenerat
+ ion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Recruitment for the post of Project Associate cate
+ gory I on externally funded pr
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Recruitment for the post of Project Associate categor
+ y I on externally funded pr
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:drdo-vacancies-99724e786bcc@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: CHESS\, Hyderabad invite applications for engagement of D
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisc-project-staff-1cab8a7a107b@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Officer and Executive positions
@@ -62,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-0ecebda75df7@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Junior Technician (Data Science And Artificial Intelligen
@@ -89,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-994fb1e9f38a@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Junior Technician (Data Science And Artificial Intelligen
@@ -115,8 +115,56 @@ DESCRIPTION:Last day: Junior Technician (Data Science And Artificial Intell
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitm-project-positions-46e7f444454e@whyshut
+DTSTAMP:20261229T152100Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Senior Manager (Chemical Engineering)
+DESCRIPTION:IIT Madras · Chemical Engineering\nOfficial notice: https://ic
+ andsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50
+ XzE1NDcucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the
+  official notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1NDcucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Senior Manager (Chemical Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Senior Manager (Chemical Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitm-project-positions-b3e5feb3d7dd@whyshut
+DTSTAMP:20261229T152100Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Senior Manager (Chemical Engineering)
+DESCRIPTION:IIT Madras · Chemical Engineering\nOfficial notice: https://ic
+ andsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50
+ XzE1NDgucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the
+  official notice before applying.
+URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
+ ub3VuY2VtZW50XzE1NDgucGRm
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Senior Manager (Chemical Engineering)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Senior Manager (Chemical Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iisc-project-staff-b7b80220fadb@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: IT Technician
@@ -139,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-306b5b04f234@whyshut
-DTSTAMP:20261229T082119Z
+DTSTAMP:20261229T152100Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: CEPTAM-11 Advertisement for the post of STA-B and Technic
