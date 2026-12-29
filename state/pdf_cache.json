@@ -275,6 +275,10 @@
   "duration": null,
   "snippet": "Last date of Application: 15th December 2026 (Tuesday) Time of Application: 5:00 pm Pay T"
  },
+ "https://www.jncasr.ac.in/sites/default/files/2026-12/Advt%20EMU%20026.pdf": {
+  "checked": "2026-12-29",
+  "no_text": true
+ },
  "https://www.nitk.ac.in/document/attachments/5132/Brochure_Dec_2022.pdf": {
   "checked": "2026-12-19",
   "error": "too large"
