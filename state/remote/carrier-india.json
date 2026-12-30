@@ -1,6 +1,7 @@
 {
  "source_id": "carrier-india",
- "fetched_at": "2026-12-30T15:57:44+05:30",
- "status": "ok",
+ "fetched_at": "2026-12-30T18:00:10+05:30",
+ "status": "error",
+ "error": "ConnectError: [WinError 10054] An existing connection was forcibly closed by the remote host",
  "items": []
 }
