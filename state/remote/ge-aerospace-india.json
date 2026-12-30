@@ -1,8 +1,31 @@
 {
  "source_id": "ge-aerospace-india",
- "fetched_at": "2026-12-29T20:46:01+05:30",
+ "fetched_at": "2026-12-30T15:57:44+05:30",
  "status": "ok",
  "items": [
+  {
+   "title": "Manufacturing Engineering Development Program – Pune 2027",
+   "source_url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Pune/Manufacturing-Engineering-Development-Program---Pune-2027_R5040002-1",
+   "kind": "job",
+   "unit": "GE Aerospace India",
+   "programme": null,
+   "summary": "Full time · Pune · Summary The Manufacturing Engineering Development Program (MEDP) is a 2-year development program in manufacturing focused on developing and accelerating technical expertise across the Supply Chain. Engineers in the MEDP will work in manufacturing engineering assignments to gain experience through a mix of on-the-job training and classroom education structured to provide a foundation of technical and leadership skills. You'll complete two 12-month assignments to cultivate growth in key technical disciplines and engineering responsibilities. In addition, the MEDP…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Pune",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:aero",
+    "sector:thermal"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
   {
    "title": "PhD Intern - Thermal System Design Engineer",
    "source_url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bengaluru/PhD-Intern---Thermal-System-Design-Engineer_R5044897-1",

@@ -1,6 +1,6 @@
 {
  "source_id": "hitachi-energy-india",
- "fetched_at": "2026-12-29T20:46:01+05:30",
+ "fetched_at": "2026-12-30T15:57:44+05:30",
  "status": "ok",
  "items": [
   {
@@ -38,6 +38,52 @@
    "opens_on": null,
    "apply_url": null,
    "city": "Bengaluru",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:eee",
+    "sector:manufacturing"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "Graduate Engineering Trainee",
+   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Bengaluru-Karnataka-India/Graduate-Engineering-Trainee_R0147831",
+   "kind": "job",
+   "unit": "Hitachi Energy India",
+   "programme": null,
+   "summary": "Full time · Bengaluru, Karnataka, India · Global Service Trainee Program BU Service at Hitachi Energy keeps the world’s critical power infrastructure running long after it is built, creating lasting impact for its customers and communities every day. Here you’re not just supporting assets, you’re driving reliability, sustainability, digital innovation and the energy transition firsthand. Our Global Service Trainee Program (aligned with Power2) is designed to accelerate your career through a unique and immersive development journey. Service is where engineering meets customer…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Bengaluru",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:eee",
+    "sector:manufacturing"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
+  {
+   "title": "Field Service Engineering trainee",
+   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Maneja-Gujarat-India/Field-Service-Engineering-trainee_R0137082",
+   "kind": "job",
+   "unit": "Hitachi Energy India",
+   "programme": null,
+   "summary": "Full time · Maneja, Gujarat, India · Your responsibilities o Field Service Engineering work is focused on providing technical advice to customers including commissioning, installing, and testing of products/equipment including: o identifying and correcting more complex problems associated with start-up. Researching, evaluating, and recommending new products or equipment upgrades that will meet customer needs. o Developing on-going relationships with customers to secure future business. o May resolve/troubleshoot implementation problems and/or train customers on the features of the…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Maneja",
    "duration": null,
    "attachments": [],
    "tags": [

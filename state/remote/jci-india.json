@@ -1,29 +1,6 @@
 {
  "source_id": "jci-india",
- "fetched_at": "2026-12-29T20:46:01+05:30",
+ "fetched_at": "2026-12-30T15:57:44+05:30",
  "status": "ok",
- "items": [
-  {
-   "title": "IT Intern",
-   "source_url": "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321",
-   "kind": "internship",
-   "unit": "Johnson Controls India",
-   "programme": null,
-   "summary": "Full time · Bengaluru-Karnataka-India · Assist in the implementation and configuration of Oracle Fusion applications to meet business requirements. Support the integration of Oracle Fusion with existing systems and databases, ensuring seamless data flow. Participate in data validation and testing activities to ensure the accuracy and functionality of Oracle Fusion applications. Collaborate with team members to gather requirements and provide solutions that enhance user experience. Help document processes, procedures, and best practices for Oracle Fusion implementations. Engage in…",
-   "deadline": null,
-   "deadline_text": null,
-   "opens_on": null,
-   "apply_url": null,
-   "city": "Bengaluru-Karnataka-India",
-   "duration": null,
-   "attachments": [],
-   "tags": [
-    "company",
-    "sector:thermal"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  }
- ]
+ "items": []
 }
