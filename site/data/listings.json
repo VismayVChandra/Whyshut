@@ -1,466 +1,7 @@
 {
- "generated_at": "2026-12-30T18:05:49+05:30",
+ "generated_at": "2026-12-31T01:45:47+05:30",
  "count": 227,
  "listings": [
-  {
-   "id": "drdo-vacancies:72665bae278d",
-   "source_id": "drdo-vacancies",
-   "org": "DRDO",
-   "unit": "INMAS, Delhi",
-   "title": "INMAS, Delhi invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
-   "programme": null,
-   "kind": "internship",
-   "summary": "Advertisement no. INMAS/I.R.A.C./PAIDINTERNSHIP/2026/03",
-   "location": null,
-   "opens_on": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internship-pursuing-enggscience-ugpg",
-   "attachments": [],
-   "tags": [
-    "defence",
-    "govt"
-   ],
-   "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "students",
-    "levels": [
-     "ug",
-     "pg"
-    ],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [],
-    "basis": "text"
-   },
-   "work": {
-    "time": null,
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "mode"
-    ]
-   }
-  },
-  {
-   "id": "iitd-jobs:641144f57611",
-   "source_id": "iitd-jobs",
-   "org": "IIT Delhi",
-   "unit": "Department of Textile & Fibre Engineering",
-   "title": "Project position: Design and Development of Light-weight and Smart Composite Pressure Vessels for Enhancing Safety in Hydrogen Gas Storage (Sub-project under MI02752)",
-   "programme": null,
-   "kind": "project_position",
-   "summary": "Advt. no. IITD-IRD-351-2026 · PI: Prof. Sohel Rana · See the advertisement for the posts, eligibility and pay.",
-   "location": {
-    "city": "New Delhi",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797419623018_9ggyswu-010f35ca.pdf",
-   "attachments": [
-    {
-     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797419623018_9ggyswu-010f35ca.pdf",
-     "label": "Advertisement"
-    }
-   ],
-   "tags": [
-    "project"
-   ],
-   "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "unknown",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "materials",
-     "mech"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "iitd-jobs:d9511fe73643",
-   "source_id": "iitd-jobs",
-   "org": "IIT Delhi",
-   "unit": "Centre for Biomedical Engineering",
-   "title": "Project position: Expansion and Scale-up of Medtech Innovation Training Programme: School of International Biodesign (SiB): Phase-V (Five Years: 2022-2026) [BT/PR42130/BIO/144/7/2021]",
-   "programme": null,
-   "kind": "project_position",
-   "summary": "Advt. no. IITD-IRD-346-2026 · PI: Prof. Deepak Joshi · See the advertisement for the posts, eligibility and pay.",
-   "location": {
-    "city": "New Delhi",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797319146278_6et81pt-0ffd8235.pdf",
-   "attachments": [
-    {
-     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797319146278_6et81pt-0ffd8235.pdf",
-     "label": "Advertisement"
-    }
-   ],
-   "tags": [
-    "project"
-   ],
-   "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "unknown",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "bio"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "iitd-jobs:98410975c350",
-   "source_id": "iitd-jobs",
-   "org": "IIT Delhi",
-   "unit": "Centre for Sensors, Instrumentation and Cyber Physical Systems Engineering",
-   "title": "Project position: Integrated quantum light sources using LNOI",
-   "programme": null,
-   "kind": "project_position",
-   "summary": "Advt. no. IITD-IRD-352-2026 · PI: Prof. Jasleen Lugani · See the advertisement for the posts, eligibility and pay.",
-   "location": {
-    "city": "New Delhi",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797489089458_b1ok3si-c8ce42c4.pdf",
-   "attachments": [
-    {
-     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797489089458_b1ok3si-c8ce42c4.pdf",
-     "label": "Advertisement"
-    }
-   ],
-   "tags": [
-    "project"
-   ],
-   "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "unknown",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "cse",
-     "physics"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "iitd-jobs:53fa89c7c432",
-   "source_id": "iitd-jobs",
-   "org": "IIT Delhi",
-   "unit": "Department of Chemistry",
-   "title": "Project position: Investigation of the role of an ionizing radiation-induced small RNA DrsS in Mn (II) homeostasis in Deinococcus radiodurans",
-   "programme": null,
-   "kind": "project_position",
-   "summary": "Advt. no. IITD-IRD-347-2026 · PI: Prof. Tanmay Dutta · See the advertisement for the posts, eligibility and pay.",
-   "location": {
-    "city": "New Delhi",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797318335856_ddrflau-935ae51b.pdf",
-   "attachments": [
-    {
-     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797318335856_ddrflau-935ae51b.pdf",
-     "label": "Advertisement"
-    }
-   ],
-   "tags": [
-    "project"
-   ],
-   "first_seen": "2026-12-16T09:01:23+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "unknown",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "bio",
-     "chem"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "iitd-jobs:bb6f84d760a3",
-   "source_id": "iitd-jobs",
-   "org": "IIT Delhi",
-   "unit": "Department of Material Science & Engineering",
-   "title": "Project position: MI Project for OCS Manpower. IM00065G)",
-   "programme": null,
-   "kind": "project_position",
-   "summary": "Advt. no. IITD-IRD-349-2026 · PI: Prof. Suresh Neelakantan · See the advertisement for the posts, eligibility and pay.",
-   "location": {
-    "city": "New Delhi",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797491242308_l2fqz6c-6351f537.pdf",
-   "attachments": [
-    {
-     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797491242308_l2fqz6c-6351f537.pdf",
-     "label": "Advertisement"
-    }
-   ],
-   "tags": [
-    "project"
-   ],
-   "first_seen": "2026-12-17T12:49:32+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "unknown",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "materials"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "iitg-project-positions:0efee8b8763d",
-   "source_id": "iitg-project-positions",
-   "org": "IIT Guwahati",
-   "unit": null,
-   "title": "Advertisement for Project Positions in the Department of Physics , IIT Guwahati. xPHYSPNxDST01162xxKP005 - TSA(Hybrid)_4262",
-   "programme": null,
-   "kind": "project_position",
-   "summary": null,
-   "location": {
-    "city": "Guwahati",
-    "mode": "onsite"
-   },
-   "opens_on": "2026-12-22",
-   "deadline": "2026-12-30",
-   "deadline_text": "Read from the PDF: “Deadline of application: 30th December 2026 (Wednesday), 5:30 PM Pay Duration of Sl. Num”",
-   "duration": null,
-   "apply_url": null,
-   "source_url": "https://www.iitg.ac.in/iitg_reqr_details.php?p=4614/advertisement-for-project-positions-in-the-department-of-physics-iit-guwahati-xphyspnxdst01162xxkp005-tsa-hybrid-4262",
-   "attachments": [
-    {
-     "url": "https://www.iitg.ac.in/pdf/dae048af3c26c0747819385765719120.pdf",
-     "label": "Click here"
-    }
-   ],
-   "tags": [],
-   "first_seen": "2026-12-22T13:04:40+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": true
-   },
-   "audience": {
-    "who": "unknown",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "physics"
-    ],
-    "basis": "text"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": null,
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "iith-project-staff:defb4b304d2b",
-   "source_id": "iith-project-staff",
-   "org": "IIT Hyderabad",
-   "unit": null,
-   "title": "Advertisement for the post of Project Associate-I (No. of Posts: Two) in the Department of Mechanical and Aerospace Engineering at IIT Hyderabad (Walk-in-interview).",
-   "programme": null,
-   "kind": "project_position",
-   "summary": null,
-   "location": {
-    "city": "Hyderabad",
-    "mode": "onsite"
-   },
-   "opens_on": "2026-12-16",
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "duration": "6 months",
-   "apply_url": null,
-   "source_url": "https://iith.ac.in/assets/files/careers/staff/Project_Associate-I_MAE_UAV-Dec2026.pdf",
-   "attachments": [],
-   "tags": [],
-   "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "closing_soon",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "graduates",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [
-     "aero",
-     "mech"
-    ],
-    "basis": "role"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": "6 months",
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
   {
    "id": "drdo-vacancies:99724e786bcc",
    "source_id": "drdo-vacancies",
@@ -483,7 +24,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -533,7 +74,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -585,7 +126,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -640,7 +181,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -698,7 +239,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -757,7 +298,7 @@
     "project"
    ],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -819,7 +360,7 @@
     "project"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -878,7 +419,7 @@
     "project"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -931,7 +472,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -983,7 +524,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1042,7 +583,7 @@
     "project"
    ],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1094,7 +635,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1144,7 +685,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1201,7 +742,7 @@
     "project"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1260,7 +801,7 @@
     "project"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1319,7 +860,7 @@
     "project"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1376,7 +917,7 @@
     "project"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1436,7 +977,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T12:06:46+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1497,7 +1038,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1557,7 +1098,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1617,7 +1158,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1677,7 +1218,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1729,7 +1270,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T22:08:34+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1779,7 +1320,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1836,7 +1377,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1895,7 +1436,7 @@
     "project"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1948,7 +1489,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1998,8 +1539,8 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "open",
+   "last_seen": "2026-12-31T01:45:47+05:30",
+   "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
@@ -2053,8 +1594,8 @@
    ],
    "tags": [],
    "first_seen": "2026-12-30T13:25:57+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
-   "status": "open",
+   "last_seen": "2026-12-31T01:45:47+05:30",
+   "status": "closing_soon",
    "extraction": {
     "method": "parser",
     "confidence": null,
@@ -2112,7 +1653,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2172,7 +1713,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2232,7 +1773,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2293,7 +1834,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2352,7 +1893,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2411,7 +1952,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2470,7 +2011,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2529,7 +2070,7 @@
     "project"
    ],
    "first_seen": "2026-12-30T13:25:57+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2590,7 +2131,7 @@
     "project"
    ],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2649,7 +2190,7 @@
     "project"
    ],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2706,7 +2247,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-23T12:46:45+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2761,7 +2302,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2811,7 +2352,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2863,7 +2404,7 @@
     "sector:eee"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "manual",
@@ -2919,7 +2460,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2967,7 +2508,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3017,7 +2558,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -3070,7 +2611,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "upcoming",
    "extraction": {
     "method": "parser",
@@ -3124,7 +2665,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3180,7 +2721,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3233,7 +2774,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3283,7 +2824,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3337,7 +2878,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3393,7 +2934,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3448,7 +2989,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -3501,7 +3042,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-30T16:02:52+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3556,7 +3097,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3613,7 +3154,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3669,7 +3210,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-30T16:02:52+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3725,7 +3266,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-30T16:02:52+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3781,7 +3322,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3837,7 +3378,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3893,7 +3434,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3950,7 +3491,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4005,7 +3546,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4059,7 +3600,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4111,7 +3652,7 @@
     "winter"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4163,7 +3704,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4211,7 +3752,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4263,7 +3804,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4315,7 +3856,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4367,7 +3908,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4420,7 +3961,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4473,7 +4014,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4524,7 +4065,7 @@
     "govt"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4579,7 +4120,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4632,7 +4173,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4690,7 +4231,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-29T13:51:19+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4740,7 +4281,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-30T13:25:57+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4786,7 +4327,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-30T13:25:57+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4832,7 +4373,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4882,7 +4423,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4935,7 +4476,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4989,7 +4530,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5043,7 +4584,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5095,7 +4636,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5156,7 +4697,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5217,7 +4758,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5278,7 +4819,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5328,7 +4869,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5380,7 +4921,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5441,7 +4982,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-28T13:38:12+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5504,7 +5045,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5567,7 +5108,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5619,7 +5160,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5682,7 +5223,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5745,7 +5286,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5797,7 +5338,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5845,7 +5386,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5893,7 +5434,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5956,7 +5497,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6015,7 +5556,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-25T01:01:58+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6078,7 +5619,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6128,7 +5669,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-23T10:30:27+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6183,7 +5724,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6233,7 +5774,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -6289,7 +5830,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -6338,7 +5879,7 @@
     "next-cycle"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -6388,7 +5929,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -6442,7 +5983,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2026-12-30T16:02:52+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6496,7 +6037,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6551,7 +6092,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6606,7 +6147,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6660,7 +6201,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -6714,7 +6255,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -9977,6 +9518,465 @@
    }
   },
   {
+   "id": "drdo-vacancies:72665bae278d",
+   "source_id": "drdo-vacancies",
+   "org": "DRDO",
+   "unit": "INMAS, Delhi",
+   "title": "INMAS, Delhi invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
+   "programme": null,
+   "kind": "internship",
+   "summary": "Advertisement no. INMAS/I.R.A.C./PAIDINTERNSHIP/2026/03",
+   "location": null,
+   "opens_on": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internship-pursuing-enggscience-ugpg",
+   "attachments": [],
+   "tags": [
+    "defence",
+    "govt"
+   ],
+   "first_seen": "2026-12-14T08:44:25+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "students",
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
+   },
+   "work": {
+    "time": null,
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "mode"
+    ]
+   }
+  },
+  {
+   "id": "iitd-jobs:641144f57611",
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "unit": "Department of Textile & Fibre Engineering",
+   "title": "Project position: Design and Development of Light-weight and Smart Composite Pressure Vessels for Enhancing Safety in Hydrogen Gas Storage (Sub-project under MI02752)",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. IITD-IRD-351-2026 · PI: Prof. Sohel Rana · See the advertisement for the posts, eligibility and pay.",
+   "location": {
+    "city": "New Delhi",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797419623018_9ggyswu-010f35ca.pdf",
+   "attachments": [
+    {
+     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797419623018_9ggyswu-010f35ca.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-16T17:56:35+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials",
+     "mech"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "iitd-jobs:d9511fe73643",
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "unit": "Centre for Biomedical Engineering",
+   "title": "Project position: Expansion and Scale-up of Medtech Innovation Training Programme: School of International Biodesign (SiB): Phase-V (Five Years: 2022-2026) [BT/PR42130/BIO/144/7/2021]",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. IITD-IRD-346-2026 · PI: Prof. Deepak Joshi · See the advertisement for the posts, eligibility and pay.",
+   "location": {
+    "city": "New Delhi",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797319146278_6et81pt-0ffd8235.pdf",
+   "attachments": [
+    {
+     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797319146278_6et81pt-0ffd8235.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-16T09:01:23+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "iitd-jobs:98410975c350",
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "unit": "Centre for Sensors, Instrumentation and Cyber Physical Systems Engineering",
+   "title": "Project position: Integrated quantum light sources using LNOI",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. IITD-IRD-352-2026 · PI: Prof. Jasleen Lugani · See the advertisement for the posts, eligibility and pay.",
+   "location": {
+    "city": "New Delhi",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797489089458_b1ok3si-c8ce42c4.pdf",
+   "attachments": [
+    {
+     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797489089458_b1ok3si-c8ce42c4.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-17T12:49:32+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "cse",
+     "physics"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "iitd-jobs:53fa89c7c432",
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "unit": "Department of Chemistry",
+   "title": "Project position: Investigation of the role of an ionizing radiation-induced small RNA DrsS in Mn (II) homeostasis in Deinococcus radiodurans",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. IITD-IRD-347-2026 · PI: Prof. Tanmay Dutta · See the advertisement for the posts, eligibility and pay.",
+   "location": {
+    "city": "New Delhi",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797318335856_ddrflau-935ae51b.pdf",
+   "attachments": [
+    {
+     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797318335856_ddrflau-935ae51b.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-16T09:01:23+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "bio",
+     "chem"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "iitd-jobs:bb6f84d760a3",
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "unit": "Department of Material Science & Engineering",
+   "title": "Project position: MI Project for OCS Manpower. IM00065G)",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. IITD-IRD-349-2026 · PI: Prof. Suresh Neelakantan · See the advertisement for the posts, eligibility and pay.",
+   "location": {
+    "city": "New Delhi",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797491242308_l2fqz6c-6351f537.pdf",
+   "attachments": [
+    {
+     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797491242308_l2fqz6c-6351f537.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2026-12-17T12:49:32+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "materials"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "iitg-project-positions:0efee8b8763d",
+   "source_id": "iitg-project-positions",
+   "org": "IIT Guwahati",
+   "unit": null,
+   "title": "Advertisement for Project Positions in the Department of Physics , IIT Guwahati. xPHYSPNxDST01162xxKP005 - TSA(Hybrid)_4262",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Guwahati",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-22",
+   "deadline": "2026-12-30",
+   "deadline_text": "Read from the PDF: “Deadline of application: 30th December 2026 (Wednesday), 5:30 PM Pay Duration of Sl. Num”",
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://www.iitg.ac.in/iitg_reqr_details.php?p=4614/advertisement-for-project-positions-in-the-department-of-physics-iit-guwahati-xphyspnxdst01162xxkp005-tsa-hybrid-4262",
+   "attachments": [
+    {
+     "url": "https://www.iitg.ac.in/pdf/dae048af3c26c0747819385765719120.pdf",
+     "label": "Click here"
+    }
+   ],
+   "tags": [],
+   "first_seen": "2026-12-22T13:04:40+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": true
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "physics"
+    ],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "iith-project-staff:defb4b304d2b",
+   "source_id": "iith-project-staff",
+   "org": "IIT Hyderabad",
+   "unit": null,
+   "title": "Advertisement for the post of Project Associate-I (No. of Posts: Two) in the Department of Mechanical and Aerospace Engineering at IIT Hyderabad (Walk-in-interview).",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Hyderabad",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-16",
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "duration": "6 months",
+   "apply_url": null,
+   "source_url": "https://iith.ac.in/assets/files/careers/staff/Project_Associate-I_MAE_UAV-Dec2026.pdf",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-16T17:56:35+05:30",
+   "last_seen": "2026-12-30T18:05:49+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [
+     "aero",
+     "mech"
+    ],
+    "basis": "role"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": "6 months",
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
    "id": "drdo-vacancies:2b52b7e164d3",
    "source_id": "drdo-vacancies",
    "org": "DRDO",
@@ -11097,7 +11097,7 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2026-12-30T18:05:49+05:30",
+   "last_seen": "2026-12-31T01:45:47+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",

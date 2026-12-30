@@ -10,34 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iith-project-staff-defb4b304d2b@whyshut
-DTSTAMP:20261230T123549Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Deadline: Advertisement for the post of Project Associate-I (No. of
-  Posts: Two) in the Department of Mechanical and Aerospace Engi
-DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
- /careers/staff/Project_Associate-I_MAE_UAV-Dec2026.pdf\nAlways check the o
- fficial notice before applying.
-URL:https://iith.ac.in/assets/files/careers/staff/Project_Associate-I_MAE_U
- AV-Dec2026.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for the post of Project Associate-I 
- (No. of Posts: Two) in the Dep
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for the post of Project Associate-I (No
- . of Posts: Two) in the Dep
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iith-project-staff-40678f2e5615@whyshut
-DTSTAMP:20261230T123549Z
+DTSTAMP:20261230T201547Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Advertisement for Junior Research Fellow (JRF) position (
@@ -63,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iith-project-staff-08ad4d66b2c8@whyshut
-DTSTAMP:20261230T123549Z
+DTSTAMP:20261230T201547Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-

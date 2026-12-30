@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 55
+  "deadlines": 47
  },
  {
   "slug": "kind-apprenticeship",
@@ -26,7 +26,7 @@
   "slug": "kind-internship",
   "title": "Internships",
   "kind": "internship",
-  "deadlines": 3
+  "deadlines": 2
  },
  {
   "slug": "kind-job",
@@ -44,7 +44,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 34
+  "deadlines": 27
  },
  {
   "slug": "org-abb",
@@ -80,7 +80,7 @@
   "slug": "org-drdo",
   "title": "DRDO",
   "org": "DRDO",
-  "deadlines": 9
+  "deadlines": 8
  },
  {
   "slug": "org-emerson",
@@ -146,19 +146,19 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 23
+  "deadlines": 18
  },
  {
   "slug": "org-iit-guwahati",
   "title": "IIT Guwahati",
   "org": "IIT Guwahati",
-  "deadlines": 2
+  "deadlines": 1
  },
  {
   "slug": "org-iit-hyderabad",
   "title": "IIT Hyderabad",
   "org": "IIT Hyderabad",
-  "deadlines": 3
+  "deadlines": 2
  },
  {
   "slug": "org-iit-kanpur",
