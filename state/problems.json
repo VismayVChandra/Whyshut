@@ -5,8 +5,8 @@
   "url": "https://www.nitt.edu/",
   "owner": null,
   "kind": "empty",
-  "detail": "Found nothing for 18 runs, but used to find openings. The page layout may have changed.",
-  "last_ok": "2026-12-30T13:25:57+05:30"
+  "detail": "Found nothing for 19 runs, but used to find openings. The page layout may have changed.",
+  "last_ok": "2026-12-30T16:02:52+05:30"
  },
  {
   "source_id": "lnt-careers",
@@ -14,7 +14,7 @@
   "url": "https://larsentoubrocareers.peoplestrong.com",
   "owner": null,
   "kind": "failing",
-  "detail": "Failed 25 runs in a row. Last error: HTTPStatusError: Client error '403 Forbidden' for url 'https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/jobs/v1?offset=0&limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "detail": "Failed 26 runs in a row. Last error: HTTPStatusError: Client error '403 Forbidden' for url 'https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/jobs/v1?offset=0&limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "last_ok": "2026-12-22T13:04:40+05:30"
  },
  {
@@ -23,7 +23,7 @@
   "url": "https://careers.wabtec.com",
   "owner": null,
   "kind": "empty",
-  "detail": "Found nothing for 28 runs, but used to find openings. The page layout may have changed.",
-  "last_ok": "2026-12-30T13:25:57+05:30"
+  "detail": "Found nothing for 29 runs, but used to find openings. The page layout may have changed.",
+  "last_ok": "2026-12-30T16:02:52+05:30"
  }
 ]
