@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:iitg-project-positions-8f5eb35f87d7@whyshut
+DTSTAMP:20261231T075752Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Advertisement for Cleaner position in the Dept of Mechani
+ cal Engineering\, IIT Guwahati 26270-0720-MECH0825KARU
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4634/advertisement-for-cleaner-position-in-the-dept-of-mech
+ anical-engineering-iit-guwahati-26270-0720-mech0825karu\nAlways check the 
+ official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4634/advertisement-for-c
+ leaner-position-in-the-dept-of-mechanical-engineering-iit-guwahati-26270-0
+ 720-mech0825karu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Cleaner position in the Dept of 
+ Mechanical Engineering\, IIT Gu
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Cleaner position in the Dept of Mec
+ hanical Engineering\, IIT Gu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitg-project-positions-127b45b94762@whyshut
-DTSTAMP:20261231T022036Z
+DTSTAMP:20261231T075752Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
