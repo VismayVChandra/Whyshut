@@ -10,32 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisc-project-staff-1cab8a7a107b@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Officer and Executive positions
-DESCRIPTION:IISc Bangalore · ODAA\nOfficial notice: https://www.iisc.ac.in
- /wp-content/uploads/2026/12/ODAA-IISc-Job-Advertisement_Officer_Executive.
- pdf\nApply: https://odaa.iisc.ac.in/jobs-at-odaa/\nAlways check the offici
- al notice before applying.
-URL:https://www.iisc.ac.in/wp-content/uploads/2026/12/ODAA-IISc-Job-Adverti
- sement_Officer_Executive.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Officer and Executive positions
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Officer and Executive positions
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iisc-project-staff-b7b80220fadb@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: IT Technician
@@ -58,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisc-project-staff-971626cba7a7@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Research Associate

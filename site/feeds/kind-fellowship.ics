@@ -10,64 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisertvm-openings-c228f3aade5a@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
- roject "Quantum-safe Encrypted Search over Outsourced Cloud Dat
-DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
- .ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-extern
- ally-funded-project-quantum-safe-encrypted-search-over-outsourced-cloud-da
- ta-with-multi-user-synchronization-and-fine-grained-access-control-1\nAlwa
- ys check the official notice before applying.
-URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
- ost-of-jrf-on-an-externally-funded-project-quantum-safe-encrypted-search-o
- ver-outsourced-cloud-data-with-multi-user-synchronization-and-fine-grained
- -access-control-1
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Recruitment for the post of JRF on an externally f
- unded project "Quantum-safe En
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Recruitment for the post of JRF on an externally fund
- ed project "Quantum-safe En
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iith-project-staff-40678f2e5615@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Advertisement for Junior Research Fellow (JRF) position (
- No. of Posts: One) in the Department of Civil Engineering at II
-DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
- /careers/staff/JRF_Civil_Engineering-Dec2026.pdf\nAlways check the officia
- l notice before applying.
-URL:https://iith.ac.in/assets/files/careers/staff/JRF_Civil_Engineering-Dec
- 2026.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for Junior Research Fellow (JRF) pos
- ition (No. of Posts: One) in t
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for Junior Research Fellow (JRF) positi
- on (No. of Posts: One) in t
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iitm-project-positions-a435e9e18114@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Junior Research Fellow (Applied Mechanics and Biomedical 
@@ -94,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-20874d80141a@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: ISSA\, Delhi invites application for the post of Junior R
@@ -120,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-a6c4201ad8af@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: DRDE\, Gwalior invites applications for walk-in-Interview
@@ -147,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-2255973c98b4@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: DEBEL\, Bengaluru invites applications for the Award of J
@@ -174,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nitt-jobs-b1573976b578@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Applications for the post of Junior Research Fellow(JRF) 
@@ -199,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nitt-jobs-20f3151685eb@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Advertisement for the post of Junior Research Fellow (JRF
@@ -224,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manual-24be1bd00781@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: L&T Build India Scholarship 2027: sponsored M.Tech + job 
@@ -249,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-6a136add4a20@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: CABS\, Bengaluru invites applications for walk-in-Intervi

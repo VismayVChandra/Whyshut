@@ -10,67 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisertvm-openings-c228f3aade5a@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Recruitment for the post of JRF on an externally funded p
- roject "Quantum-safe Encrypted Search over Outsourced Cloud Dat
-DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
- .ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-extern
- ally-funded-project-quantum-safe-encrypted-search-over-outsourced-cloud-da
- ta-with-multi-user-synchronization-and-fine-grained-access-control-1\nAlwa
- ys check the official notice before applying.
-URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
- ost-of-jrf-on-an-externally-funded-project-quantum-safe-encrypted-search-o
- ver-outsourced-cloud-data-with-multi-user-synchronization-and-fine-grained
- -access-control-1
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Recruitment for the post of JRF on an externally f
- unded project "Quantum-safe En
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Recruitment for the post of JRF on an externally fund
- ed project "Quantum-safe En
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iisertvm-openings-a55e6845aede@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
- ternally funded project "The contribution of cross-species inna
-DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
- .ac.in/openings/read/openings-recruitment-for-the-post-of-project-scientis
- t-ii-on-an-externally-funded-project-the-contribution-of-cross-species-inn
- ate-immune-responses-to-the-host-control-of-q-fever\nAlways check the offi
- cial notice before applying.
-URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
- ost-of-project-scientist-ii-on-an-externally-funded-project-the-contributi
- on-of-cross-species-innate-immune-responses-to-the-host-control-of-q-fever
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Recruitment for the post of Project Scientist II o
- n an externally funded project
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Recruitment for the post of Project Scientist II on a
- n externally funded project
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iisertvm-openings-61edc9dfe3fa@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Recruitment for the post of Project Associate category I 

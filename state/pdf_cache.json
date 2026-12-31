@@ -1,10 +1,4 @@
 {
- "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1MzgucGRm": {
-  "checked": "2026-12-19",
-  "deadline": "2026-12-31",
-  "duration": "1 year",
-  "snippet": "last date for submission of online application is 31.12.2026. General Instructions to the"
- },
  "https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE1NDIucGRm": {
   "checked": "2026-12-19",
   "deadline": "2027-01-01",
@@ -226,48 +220,6 @@
   "deadline": "2026-12-31",
   "duration": "1 year",
   "snippet": "Applications close 31 December 2026 The Office of Development and Alumni Affairs ODAA is the singl"
- },
- "https://www.iitg.ac.in/pdf/1828d9f8280246d6cd88d4e103f7810a.pdf": {
-  "checked": "2026-12-31",
-  "deadline": "2027-01-04",
-  "duration": "4 months",
-  "snippet": "Last Date of Application: 04/01/2027 Total N S o l. . Designation Vacancies Mon ( t R h s"
- },
- "https://www.iitg.ac.in/pdf/1b4e8e3270b910f3e5372ace7ebcc398.pdf": {
-  "checked": "2026-12-24",
-  "deadline": "2026-12-27",
-  "duration": null,
-  "snippet": "Last date of Application: 27th December 2026 (Sunday) Time of Application: 6:00 pm Pay To"
- },
- "https://www.iitg.ac.in/pdf/71dcffa87b7102e5bb8e91bc52d3ce52.pdf": {
-  "checked": "2026-12-31",
-  "deadline": "2027-01-05",
-  "duration": null,
-  "snippet": "Last date of Application: 5th January 2027 (Tuesday) Time of Application: 5:00 pm Pay Tot"
- },
- "https://www.iitg.ac.in/pdf/c225791e0159b4c9fa29fae9921c02ef.pdf": {
-  "checked": "2026-12-30",
-  "deadline": "2027-01-07",
-  "duration": null,
-  "snippet": "last date of application is January 7, 2027 The date of the interview is January 8, 2027"
- },
- "https://www.iitg.ac.in/pdf/c5db9807e7b1252758d7b0548e1a8443.pdf": {
-  "checked": "2026-12-23",
-  "deadline": "2026-12-25",
-  "duration": null,
-  "snippet": "Last date of Application: 25th December 2026 (Friday) Time of Application: 5:00 pm Pay To"
- },
- "https://www.iitg.ac.in/pdf/dae048af3c26c0747819385765719120.pdf": {
-  "checked": "2026-12-22",
-  "deadline": "2026-12-30",
-  "duration": null,
-  "snippet": "Deadline of application: 30th December 2026 (Wednesday), 5:30 PM Pay Duration of Sl. Num"
- },
- "https://www.iitg.ac.in/pdf/fac73bd8209805917f162d3fc4fccdd6.pdf": {
-  "checked": "2026-12-21",
-  "deadline": "2026-12-15",
-  "duration": null,
-  "snippet": "Last date of Application: 15th December 2026 (Tuesday) Time of Application: 5:00 pm Pay T"
  },
  "https://www.jncasr.ac.in/sites/default/files/2026-12/Advt%20EMU%20026.pdf": {
   "checked": "2026-12-29",

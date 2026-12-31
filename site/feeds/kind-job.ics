@@ -10,87 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:drdo-vacancies-99724e786bcc@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: CHESS\, Hyderabad invite applications for engagement of D
- iploma and Graduate Engineers
-DESCRIPTION:DRDO · CHESS\, Hyderabad\nOfficial notice: https://www.drdo.go
- v.in/drdo/en/offerings/vacancies/chess-hyderabad-invite-applications-engag
- ement-diploma-and-graduate-engineers\nAlways check the official notice bef
- ore applying.
-URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/chess-hyderabad-inv
- ite-applications-engagement-diploma-and-graduate-engineers
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: CHESS\, Hyderabad invite applications for engageme
- nt of Diploma and Graduate Engi
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: CHESS\, Hyderabad invite applications for engagement 
- of Diploma and Graduate Engi
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iisc-project-staff-1cab8a7a107b@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Officer and Executive positions
-DESCRIPTION:IISc Bangalore · ODAA\nOfficial notice: https://www.iisc.ac.in
- /wp-content/uploads/2026/12/ODAA-IISc-Job-Advertisement_Officer_Executive.
- pdf\nApply: https://odaa.iisc.ac.in/jobs-at-odaa/\nAlways check the offici
- al notice before applying.
-URL:https://www.iisc.ac.in/wp-content/uploads/2026/12/ODAA-IISc-Job-Adverti
- sement_Officer_Executive.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Officer and Executive positions
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Officer and Executive positions
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitg-project-positions-8f5eb35f87d7@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Deadline: Advertisement for Cleaner position in the Dept of Mechani
- cal Engineering\, IIT Guwahati 26270-0720-MECH0825KARU
-DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
- _details.php?p=4634/advertisement-for-cleaner-position-in-the-dept-of-mech
- anical-engineering-iit-guwahati-26270-0720-mech0825karu\nAlways check the 
- official notice before applying.
-URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4634/advertisement-for-c
- leaner-position-in-the-dept-of-mechanical-engineering-iit-guwahati-26270-0
- 720-mech0825karu
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for Cleaner position in the Dept of 
- Mechanical Engineering\, IIT Gu
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for Cleaner position in the Dept of Mec
- hanical Engineering\, IIT Gu
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iitm-project-positions-0ecebda75df7@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Junior Technician (Data Science And Artificial Intelligen
@@ -117,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-994fb1e9f38a@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Junior Technician (Data Science And Artificial Intelligen
@@ -144,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-46e7f444454e@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Senior Manager (Chemical Engineering)
@@ -168,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-b3e5feb3d7dd@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Senior Manager (Chemical Engineering)
@@ -192,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisc-project-staff-b7b80220fadb@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: IT Technician
@@ -215,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:drdo-vacancies-306b5b04f234@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: CEPTAM-11 Advertisement for the post of STA-B and Technic

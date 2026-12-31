@@ -10,195 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iisertvm-openings-a55e6845aede@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Recruitment for the post of Project Scientist II on an ex
- ternally funded project "The contribution of cross-species inna
-DESCRIPTION:IISER Thiruvananthapuram\nOfficial notice: https://www.iisertvm
- .ac.in/openings/read/openings-recruitment-for-the-post-of-project-scientis
- t-ii-on-an-externally-funded-project-the-contribution-of-cross-species-inn
- ate-immune-responses-to-the-host-control-of-q-fever\nAlways check the offi
- cial notice before applying.
-URL:https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-p
- ost-of-project-scientist-ii-on-an-externally-funded-project-the-contributi
- on-of-cross-species-innate-immune-responses-to-the-host-control-of-q-fever
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Recruitment for the post of Project Scientist II o
- n an externally funded project
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Recruitment for the post of Project Scientist II on a
- n externally funded project
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-c7bbaa2af3dc@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Project position: A Circular Approach for the Development
-  of Durable Antibacterial and Moisture Management Polyester Fib
-DESCRIPTION:IIT Delhi · Department of Textile & Fibre Engineering\nOfficia
- l notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_posit
- ion_1797400390735_2i82tzo-bef6bd23.pdf\nAlways check the official notice b
- efore applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7400390735_2i82tzo-bef6bd23.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: A Circular Approach for the Deve
- lopment of Durable Antibacteri
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: A Circular Approach for the Develop
- ment of Durable Antibacteri
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-54c64fc83ac8@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
- Emitters\, Single Photon Avalanche Detectors\, High-Frequency Dev
-DESCRIPTION:IIT Delhi · Department of Electrical Engineering\nOfficial not
- ice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1
- 798542674082_38x7zpo-aabc0459.pdf\nAlways check the official notice before
-  applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 8542674082_38x7zpo-aabc0459.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Development of On-Demand Single 
- Photon Emitters\, Single Photon
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Development of On-Demand Single Pho
- ton Emitters\, Single Photon
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-1968e835201a@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Project position: Development of a high-resolution region
- al ocean model for marine resource and coastal applications in 
-DESCRIPTION:IIT Delhi · Centre for Atmospheric Sciences\nOfficial notice: 
- https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179793
- 1027135_qo3v5wc-e086bcac.pdf\nAlways check the official notice before appl
- ying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7931027135_qo3v5wc-e086bcac.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Development of a high-resolution
-  regional ocean model for mari
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Development of a high-resolution re
- gional ocean model for mari
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-8976d932e4ff@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Project position: Quantum Technology Enhanced 6G Wireless
-  Communications (DST-INSPIRE Faculty Fellowship to Prof. Neel K
-DESCRIPTION:IIT Delhi · Centre for Applied Research in Electronics (CARE)\
- nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/proje
- ct_position_1797497875676_n7bu3o2-ac634f43.pdf\nAlways check the official 
- notice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7497875676_n7bu3o2-ac634f43.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Quantum Technology Enhanced 6G W
- ireless Communications (DST-IN
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Quantum Technology Enhanced 6G Wire
- less Communications (DST-IN
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iith-project-staff-08ad4d66b2c8@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Advertisement for the post of Project Research Scientist-
- I (Non-Medical) (No. of Posts: One) in an ICMR funded project\, 
-DESCRIPTION:IIT Hyderabad\nOfficial notice: https://iith.ac.in/assets/files
- /careers/staff/Project_Research_Scientist-I_NonMedical_ICMR-Dec2026.pdf\nA
- lways check the official notice before applying.
-URL:https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientis
- t-I_NonMedical_ICMR-Dec2026.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for the post of Project Research Sci
- entist-I (Non-Medical) (No. of
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for the post of Project Research Scient
- ist-I (Non-Medical) (No. of
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitm-project-positions-bbc010fbe673@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Project Associate (Civil Engineering)
-DESCRIPTION:IIT Madras · Civil Engineering\nOfficial notice: https://icand
- sr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5ub3VuY2VtZW50XzE
- 1MzgucGRm\nApply: https://icandsr.iitm.ac.in/careers/\nAlways check the of
- ficial notice before applying.
-URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
- ub3VuY2VtZW50XzE1MzgucGRm
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project Associate (Civil Engineering)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project Associate (Civil Engineering)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iitd-jobs-3122c8a6e33f@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project position: Developing & setting up 5G private netw
@@ -225,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-f198965720cf@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project position: Developing Digital Public Infrastructur
@@ -252,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-92ae4fb7056f@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project position: Dynamic spectrum sharing technology and
@@ -279,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-a75785dd6ad0@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project position: Multi-Agent Reinforcement Learning for 
@@ -306,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-3048ca505763@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project position: Quantum Entanglement-Enhanced Photonic 
@@ -333,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-78934f7ec8ca@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Project Manager-Venture (Data Science And Artificial Inte
@@ -360,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
@@ -387,7 +200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-24e364cd6562@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Translation and Clinical Evaluation of 
@@ -414,7 +227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-61edc9dfe3fa@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Recruitment for the post of Project Associate category I 
@@ -444,7 +257,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-8d4ddf58022a@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Project position: Corrigendum Advt: Rational Design of Co
@@ -471,7 +284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d9ad925318bb@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Project position: Rational Design of Composite Solid Poly
@@ -497,64 +310,8 @@ DESCRIPTION:Last day: Project position: Rational Design of Composite Solid
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:iitg-project-positions-26c23ebeb7bb@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Deadline: Advertisement for Project Positions in the Gyan Kalyan Pr
- oject \, IIT Guwahati. xCHMSPNxDST00505xPKI017
-DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
- _details.php?p=4631/advertisement-for-project-positions-in-the-department-
- of-gyan-kalyan-project-iit-guwahati-xchmspnxdst00505xpki017\nAlways check 
- the official notice before applying.
-URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4631/advertisement-for-p
- roject-positions-in-the-department-of-gyan-kalyan-project-iit-guwahati-xch
- mspnxdst00505xpki017
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for Project Positions in the Gyan Ka
- lyan Project \, IIT Guwahati. x
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for Project Positions in the Gyan Kalya
- n Project \, IIT Guwahati. x
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitg-project-positions-127b45b94762@whyshut
-DTSTAMP:20261231T171511Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
- Civil Engineering \, IIT Guwahati. xxCESPNxTIH01331SPJ002
-DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
- _details.php?p=4630/advertisement-for-project-positions-in-the-department-
- of-civil-engineering-iit-guwahati-xxcespnxtih01331spj002\nAlways check the
-  official notice before applying.
-URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4630/advertisement-for-p
- roject-positions-in-the-department-of-civil-engineering-iit-guwahati-xxces
- pnxtih01331spj002
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Advertisement for Project Positions in the Departm
- ent of Civil Engineering \, IIT
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Advertisement for Project Positions in the Department
-  of Civil Engineering \, IIT
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iitd-jobs-d30264377b79@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Design and Development of Diffractive O
@@ -581,7 +338,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-a0952aba8eda@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Design and Development of Optical Compo
@@ -608,7 +365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-449c9627db65@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Development of On-demand SinglePhoton E
@@ -635,7 +392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-721d08748b86@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Project position: Academic Exchange for examining develop
@@ -661,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-ee7f92b691ad@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Project Associate (Civil Engineering)
@@ -685,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-b159c7c509c4@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -711,7 +468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisc-project-staff-971626cba7a7@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Research Associate
@@ -733,7 +490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prl-advertisements-676fd4c01cdc@whyshut
-DTSTAMP:20261231T171511Z
+DTSTAMP:20261231T203315Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: ADVT. NO.18/2026 RECRUITMENT FOR PROJECT ASSISTANT IN PRL
