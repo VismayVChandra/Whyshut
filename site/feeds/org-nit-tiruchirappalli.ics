@@ -10,8 +10,33 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:nitt-jobs-b1573976b578@whyshut
+DTSTAMP:20261231T171511Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Applications for the post of Junior Research Fellow(JRF) 
+ in the Department of Civil Engineering\, January 07\, 2027
+DESCRIPTION:NIT Tiruchirappalli\nOfficial notice: https://www.nitt.edu/home
+ /other/jobs/CIV_JRF_Jan2027.pdf\nAlways check the official notice before a
+ pplying.
+URL:https://www.nitt.edu/home/other/jobs/CIV_JRF_Jan2027.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Applications for the post of Junior Research Fello
+ w(JRF) in the Department of Ci
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Applications for the post of Junior Research Fellow(J
+ RF) in the Department of Ci
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:nitt-jobs-20f3151685eb@whyshut
-DTSTAMP:20261231T075752Z
+DTSTAMP:20261231T171511Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Advertisement for the post of Junior Research Fellow (JRF

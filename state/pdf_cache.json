@@ -239,6 +239,12 @@
   "duration": null,
   "snippet": "Last date of Application: 27th December 2026 (Sunday) Time of Application: 6:00 pm Pay To"
  },
+ "https://www.iitg.ac.in/pdf/71dcffa87b7102e5bb8e91bc52d3ce52.pdf": {
+  "checked": "2026-12-31",
+  "deadline": "2027-01-05",
+  "duration": null,
+  "snippet": "Last date of Application: 5th January 2027 (Tuesday) Time of Application: 5:00 pm Pay Tot"
+ },
  "https://www.iitg.ac.in/pdf/c225791e0159b4c9fa29fae9921c02ef.pdf": {
   "checked": "2026-12-30",
   "deadline": "2027-01-07",
@@ -281,11 +287,11 @@
   "duration": null,
   "snippet": "last date and time of submission of duly filled in application 16 December 2026, 05:00 PM"
  },
- "https://www.nitt.edu/home/other/jobs/CIV_JRF_DEC_2026.pdf": {
-  "checked": "2026-12-19",
-  "deadline": "2026-12-24",
+ "https://www.nitt.edu/home/other/jobs/CIV_JRF_Jan2027.pdf": {
+  "checked": "2026-12-31",
+  "deadline": "2027-01-07",
   "duration": "4 months",
-  "snippet": "last date and time of submission of duly filled in application is 24th December 2026 and"
+  "snippet": "last date and time of submission of duly filled in application is 7th January 2027 and 5"
  },
  "https://www.nitt.edu/home/other/jobs/JRF_Qmax_Respond_ECEJan2027.pdf": {
   "checked": "2026-12-31",

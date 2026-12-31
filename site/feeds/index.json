@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 49
+  "deadlines": 51
  },
  {
   "slug": "kind-apprenticeship",
@@ -20,7 +20,7 @@
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
-  "deadlines": 9
+  "deadlines": 10
  },
  {
   "slug": "kind-internship",
@@ -44,7 +44,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 27
+  "deadlines": 28
  },
  {
   "slug": "org-abb",
@@ -152,7 +152,7 @@
   "slug": "org-iit-guwahati",
   "title": "IIT Guwahati",
   "org": "IIT Guwahati",
-  "deadlines": 2
+  "deadlines": 3
  },
  {
   "slug": "org-iit-hyderabad",
@@ -236,7 +236,7 @@
   "slug": "org-nit-tiruchirappalli",
   "title": "NIT Tiruchirappalli",
   "org": "NIT Tiruchirappalli",
-  "deadlines": 1
+  "deadlines": 2
  },
  {
   "slug": "org-prl-isro-ahmedabad",

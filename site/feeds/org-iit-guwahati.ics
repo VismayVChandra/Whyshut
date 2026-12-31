@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitg-project-positions-8f5eb35f87d7@whyshut
-DTSTAMP:20261231T075752Z
+DTSTAMP:20261231T171511Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Advertisement for Cleaner position in the Dept of Mechani
@@ -38,8 +38,36 @@ DESCRIPTION:Last day: Advertisement for Cleaner position in the Dept of Mec
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitg-project-positions-26c23ebeb7bb@whyshut
+DTSTAMP:20261231T171511Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Advertisement for Project Positions in the Gyan Kalyan Pr
+ oject \, IIT Guwahati. xCHMSPNxDST00505xPKI017
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4631/advertisement-for-project-positions-in-the-department-
+ of-gyan-kalyan-project-iit-guwahati-xchmspnxdst00505xpki017\nAlways check 
+ the official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4631/advertisement-for-p
+ roject-positions-in-the-department-of-gyan-kalyan-project-iit-guwahati-xch
+ mspnxdst00505xpki017
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Project Positions in the Gyan Ka
+ lyan Project \, IIT Guwahati. x
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Project Positions in the Gyan Kalya
+ n Project \, IIT Guwahati. x
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitg-project-positions-127b45b94762@whyshut
-DTSTAMP:20261231T075752Z
+DTSTAMP:20261231T171511Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
