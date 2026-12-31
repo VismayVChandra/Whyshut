@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-30T18:00:10+05:30",
+ "fetched_at": "2026-12-31T07:45:46+05:30",
  "status": "ok",
  "items": [
   {
@@ -101,28 +101,6 @@
    "deadline": "2027-01-01",
    "deadline_text": null,
    "opens_on": "2026-12-09",
-   "apply_url": null,
-   "city": null,
-   "duration": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
-   "title": "INMAS, Delhi invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internship-pursuing-enggscience-ugpg",
-   "kind": null,
-   "unit": "INMAS, Delhi",
-   "programme": null,
-   "summary": "Advertisement no. INMAS/I.R.A.C./PAIDINTERNSHIP/2026/03",
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "opens_on": "2026-11-30",
    "apply_url": null,
    "city": null,
    "duration": null,

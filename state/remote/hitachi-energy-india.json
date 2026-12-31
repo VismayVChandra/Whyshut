@@ -1,8 +1,31 @@
 {
  "source_id": "hitachi-energy-india",
- "fetched_at": "2026-12-30T18:00:10+05:30",
+ "fetched_at": "2026-12-31T07:45:46+05:30",
  "status": "ok",
  "items": [
+  {
+   "title": "Intern B&A-70564",
+   "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Pune-Maharashtra-India/Intern-B-A-70564_R0154825",
+   "kind": "internship",
+   "unit": "Hitachi Energy India",
+   "programme": null,
+   "summary": "Full time · Pune, Maharashtra, India · Decide the positioning of Datasphere, Databricks, SAC, BW and Foundation Services. Define data flow from S/4HANA, ECC, BW and non-SAP systems. Establish data product strategy and integration patterns. Define Zero-Copy versus replication-based approache About us We’re a global, team of innovators. Together, we harness engineering excellence and passion to co-create meaningful solutions to complex challenges. We turn organizations into data-driven leaders that can make a positive impact on their industries and society. If you believe that…",
+   "deadline": null,
+   "deadline_text": null,
+   "opens_on": null,
+   "apply_url": null,
+   "city": "Pune",
+   "duration": null,
+   "attachments": [],
+   "tags": [
+    "company",
+    "sector:eee",
+    "sector:manufacturing"
+   ],
+   "source_status": null,
+   "needs_review": false,
+   "method": "parser"
+  },
   {
    "title": "Diploma Trainee",
    "source_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Savli-Gujarat-India/Diploma-Trainee_R0109078",
