@@ -2,13 +2,13 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 37
+  "deadlines": 36
  },
  {
   "slug": "kind-apprenticeship",
   "title": "Apprenticeships",
   "kind": "apprenticeship",
-  "deadlines": 2
+  "deadlines": 1
  },
  {
   "slug": "kind-competition",
@@ -80,7 +80,7 @@
   "slug": "org-drdo",
   "title": "DRDO",
   "org": "DRDO",
-  "deadlines": 7
+  "deadlines": 6
  },
  {
   "slug": "org-emerson",
