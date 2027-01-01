@@ -2,13 +2,13 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 36
+  "deadlines": 28
  },
  {
   "slug": "kind-apprenticeship",
   "title": "Apprenticeships",
   "kind": "apprenticeship",
-  "deadlines": 1
+  "deadlines": 0
  },
  {
   "slug": "kind-competition",
@@ -20,7 +20,7 @@
   "slug": "kind-fellowship",
   "title": "Fellowships / JRF",
   "kind": "fellowship",
-  "deadlines": 8
+  "deadlines": 7
  },
  {
   "slug": "kind-internship",
@@ -44,7 +44,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 19
+  "deadlines": 13
  },
  {
   "slug": "org-abb",
@@ -80,7 +80,7 @@
   "slug": "org-drdo",
   "title": "DRDO",
   "org": "DRDO",
-  "deadlines": 6
+  "deadlines": 5
  },
  {
   "slug": "org-emerson",
@@ -146,7 +146,7 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 15
+  "deadlines": 10
  },
  {
   "slug": "org-iit-guwahati",
@@ -170,7 +170,7 @@
   "slug": "org-iit-madras",
   "title": "IIT Madras",
   "org": "IIT Madras",
-  "deadlines": 7
+  "deadlines": 5
  },
  {
   "slug": "org-isro-department-of-space",

@@ -9,31 +9,4 @@ X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
 X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:drdo-vacancies-bc91fb6f86c7@whyshut
-DTSTAMP:20270101T123503Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: ARDE\, Pune invites online applications from eligible Gra
- duate\, Diploma holders for undergoing Apprenticeship training un
-DESCRIPTION:DRDO · ARDE\, Pune\nOfficial notice: https://www.drdo.gov.in/d
- rdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-
- graduate-diploma-holders\nAlways check the official notice before applying
- .
-URL:https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-o
- nline-applications-eligible-graduate-diploma-holders
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: ARDE\, Pune invites online applications from eligi
- ble Graduate\, Diploma holders f
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: ARDE\, Pune invites online applications from eligible
-  Graduate\, Diploma holders f
-END:VALARM
-END:VEVENT
 END:VCALENDAR

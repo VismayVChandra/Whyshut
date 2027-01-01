@@ -10,170 +10,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:iitd-jobs-3122c8a6e33f@whyshut
-DTSTAMP:20270101T123503Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: Project position: Developing & setting up 5G private netw
- ork infrastructure and implementing multiple 5G and beyond use 
-DESCRIPTION:IIT Delhi · Bharti School of Telecommunication Technology & Ma
- nagement\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositi
- ons/project_position_1797834919209_7j3vwma-fac13cb3.pdf\nAlways check the 
- official notice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7834919209_7j3vwma-fac13cb3.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Developing & setting up 5G priva
- te network infrastructure and 
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Developing & setting up 5G private 
- network infrastructure and 
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-f198965720cf@whyshut
-DTSTAMP:20270101T123503Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: Project position: Developing Digital Public Infrastructur
- e for Social Good
-DESCRIPTION:IIT Delhi · Department of Computer Science\nOfficial notice: h
- ttps://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797837
- 857635_rytodcu-508a2ac6.pdf\nAlways check the official notice before apply
- ing.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7837857635_rytodcu-508a2ac6.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Developing Digital Public Infras
- tructure for Social Good
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Developing Digital Public Infrastru
- cture for Social Good
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-92ae4fb7056f@whyshut
-DTSTAMP:20270101T123503Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: Project position: Dynamic spectrum sharing technology and
-  in-band coexistence for strategic communications (DISC)
-DESCRIPTION:IIT Delhi · Bharti School of Telecommunication Technology & Ma
- nagement\nOfficial notice: https://ird.iitd.ac.in/api/uploadsProjectPositi
- ons/project_position_1797835122724_0kghuk3-296d3445.pdf\nAlways check the 
- official notice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7835122724_0kghuk3-296d3445.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Dynamic spectrum sharing technol
- ogy and in-band coexistence fo
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Dynamic spectrum sharing technology
-  and in-band coexistence fo
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-a75785dd6ad0@whyshut
-DTSTAMP:20270101T123503Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: Project position: Multi-Agent Reinforcement Learning for 
- Smart Grid Management
-DESCRIPTION:IIT Delhi · Yardi School of Artificial Intelligence\nOfficial 
- notice: https://ird.iitd.ac.in/api/uploadsProjectPositions/project_positio
- n_1797837669796_5vgkt4o-89d1aa56.pdf\nAlways check the official notice bef
- ore applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7837669796_5vgkt4o-89d1aa56.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Multi-Agent Reinforcement Learni
- ng for Smart Grid Management
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Multi-Agent Reinforcement Learning 
- for Smart Grid Management
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitd-jobs-3048ca505763@whyshut
-DTSTAMP:20270101T123503Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: Project position: Quantum Entanglement-Enhanced Photonic 
- Chip based Microscope for Sensitive Bioimaging
-DESCRIPTION:IIT Delhi · Centre for Sensors\, Instrumentation and Cyber Phy
- sical Systems Engineering\nOfficial notice: https://ird.iitd.ac.in/api/upl
- oadsProjectPositions/project_position_1797574368708_t9444m8-a1fbfe82.pdf\n
- Always check the official notice before applying.
-URL:https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_179
- 7574368708_t9444m8-a1fbfe82.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project position: Quantum Entanglement-Enhanced Ph
- otonic Chip based Microscope f
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project position: Quantum Entanglement-Enhanced Photo
- nic Chip based Microscope f
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iitm-project-positions-78934f7ec8ca@whyshut
-DTSTAMP:20270101T123503Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: Project Manager-Venture (Data Science And Artificial Inte
- lligence)
-DESCRIPTION:IIT Madras · Data Science And Artificial Intelligence\nOfficia
- l notice: https://icandsr.iitm.ac.in/careers_api/document/announcefile?app
- _no=YW5ub3VuY2VtZW50XzE1NDMucGRm\nApply: https://icandsr.iitm.ac.in/career
- s/\nAlways check the official notice before applying.
-URL:https://icandsr.iitm.ac.in/careers_api/document/announcefile?app_no=YW5
- ub3VuY2VtZW50XzE1NDMucGRm
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:3 days left: Project Manager-Venture (Data Science And Artifici
- al Intelligence)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:Last day: Project Manager-Venture (Data Science And Artificial 
- Intelligence)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
@@ -200,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-24e364cd6562@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Translation and Clinical Evaluation of 
@@ -227,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-61edc9dfe3fa@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Recruitment for the post of Project Associate category I 
@@ -257,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-8d4ddf58022a@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Project position: Corrigendum Advt: Rational Design of Co
@@ -284,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d9ad925318bb@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Project position: Rational Design of Composite Solid Poly
@@ -311,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d30264377b79@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Design and Development of Diffractive O
@@ -338,7 +176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-a0952aba8eda@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Design and Development of Optical Compo
@@ -365,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-449c9627db65@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Development of On-demand SinglePhoton E
@@ -392,7 +230,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-721d08748b86@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Project position: Academic Exchange for examining develop
@@ -418,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-ee7f92b691ad@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Project Associate (Civil Engineering)
@@ -442,7 +280,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-b159c7c509c4@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -468,7 +306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-1d621032ced5@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Deadline: Project position: Accelerating Road Safety in Indian Stat
@@ -495,7 +333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisc-project-staff-971626cba7a7@whyshut
-DTSTAMP:20270101T123503Z
+DTSTAMP:20270101T205305Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Research Associate
