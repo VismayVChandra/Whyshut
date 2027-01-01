@@ -146,7 +146,7 @@
   "slug": "org-iit-delhi",
   "title": "IIT Delhi",
   "org": "IIT Delhi",
-  "deadlines": 14
+  "deadlines": 15
  },
  {
   "slug": "org-iit-guwahati",
@@ -242,7 +242,7 @@
   "slug": "org-prl-isro-ahmedabad",
   "title": "PRL (ISRO), Ahmedabad",
   "org": "PRL (ISRO), Ahmedabad",
-  "deadlines": 1
+  "deadlines": 0
  },
  {
   "slug": "org-saeindia",

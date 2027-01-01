@@ -53,12 +53,6 @@
   "duration": "11 months",
   "snippet": "on or before 5th December 2026 Link: https://docs.google.com/forms/d/e/1FAIpQLScKUA0Ebh8mvD-"
  },
- "https://iith.ac.in/assets/files/careers/staff/JRF_Civil_Engineering-Dec2026.pdf": {
-  "checked": "2026-12-21",
-  "deadline": "2026-12-31",
-  "duration": "11 months",
-  "snippet": "on or before 31st December 2026. Shortlisted candidates will be invited for an online interv"
- },
  "https://iith.ac.in/assets/files/careers/staff/JRF_Civil_Subsurface_Flow-Dec2026.pdf": {
   "checked": "2026-12-22",
   "deadline": null,
@@ -77,12 +71,6 @@
   "duration": "6 months",
   "snippet": null
  },
- "https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientist-I_NonMedical_ICMR-Dec2026.pdf": {
-  "checked": "2026-12-21",
-  "deadline": null,
-  "duration": "11 months",
-  "snippet": null
- },
  "https://iith.ac.in/assets/files/careers/staff/nf20/Final-Detailed_NotificationsNF-20-1.pdf": {
   "checked": "2026-12-21",
   "deadline": "2026-07-20",
@@ -95,19 +83,7 @@
   "duration": null,
   "snippet": null
  },
- "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797400390735_2i82tzo-bef6bd23.pdf": {
-  "checked": "2026-12-19",
-  "deadline": null,
-  "duration": null,
-  "snippet": null
- },
  "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797419181318_rrn967u-89e8bba2.pdf": {
-  "checked": "2026-12-19",
-  "deadline": null,
-  "duration": null,
-  "snippet": null
- },
- "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797497875676_n7bu3o2-ac634f43.pdf": {
   "checked": "2026-12-19",
   "deadline": null,
   "duration": null,
@@ -149,12 +125,6 @@
   "duration": null,
   "snippet": null
  },
- "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797931027135_qo3v5wc-e086bcac.pdf": {
-  "checked": "2026-12-22",
-  "deadline": null,
-  "duration": null,
-  "snippet": null
- },
  "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797931516207_w4vhxen-33d03834.pdf": {
   "checked": "2026-12-22",
   "deadline": null,
@@ -185,22 +155,16 @@
   "duration": null,
   "snippet": "last date for submitting the compteted applications by e-mail is 08/01/2027 by 5.00 r v ."
  },
- "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798542674082_38x7zpo-aabc0459.pdf": {
-  "checked": "2026-12-29",
-  "deadline": null,
-  "duration": null,
-  "snippet": null
- },
  "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798602855086_b1519h8-594fad15.pdf": {
   "checked": "2026-12-30",
   "deadline": null,
   "duration": null,
   "snippet": null
  },
- "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/LND_012626_1.pdf": {
-  "checked": "2026-12-20",
+ "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798774701395_wv36334-a40a35c9.pdf": {
+  "checked": "2027-01-01",
   "deadline": null,
-  "duration": "1 year",
+  "duration": null,
   "snippet": null
  },
  "https://www.iisc.ac.in/wp-content/uploads/2026/12/Hiring-v2.pdf": {
@@ -250,17 +214,5 @@
   "deadline": "2027-01-15",
   "duration": "12 months",
   "snippet": "last date and time of submission of duly filled in application: 15-01-2027 at 5:00 PM. Th"
- },
- "https://www.prl.res.in/~notices/websitedocs/2026/12/18/PRL_website_advt_182026_Project_Assistant-18-12-2026-15-55-19.pdf": {
-  "checked": "2026-12-19",
-  "deadline": "2027-01-15",
-  "duration": "1 year",
-  "snippet": "Last Date of receipt of applications: 15th January, 2027 Terms and Conditions The positio"
- },
- "https://www.prl.res.in/~notices/websitedocs/2026/12/21/ADVT.NO._192026_JRF,_USO,_UDAIPUR__UNDER_ANRF_PROJECT-21-12-2026-15-43-33.pdf": {
-  "checked": "2026-12-23",
-  "deadline": null,
-  "duration": "60 months",
-  "snippet": null
  }
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T02:03:15+05:30",
- "count": 234,
+ "generated_at": "2027-01-01T11:03:47+05:30",
+ "count": 235,
  "listings": [
   {
    "id": "drdo-vacancies:bc91fb6f86c7",
@@ -24,7 +24,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -74,7 +74,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -131,7 +131,7 @@
     "project"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -190,7 +190,7 @@
     "project"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -249,7 +249,7 @@
     "project"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -306,7 +306,7 @@
     "project"
    ],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -366,7 +366,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T12:06:46+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -427,7 +427,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -487,7 +487,7 @@
     "project"
    ],
    "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -547,7 +547,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -607,7 +607,7 @@
     "walk-in"
    ],
    "first_seen": "2026-12-21T12:46:52+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -659,7 +659,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T22:08:34+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -709,7 +709,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -766,7 +766,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -825,7 +825,7 @@
     "project"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -878,7 +878,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -928,7 +928,7 @@
     "govt"
    ],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -978,7 +978,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-31T22:45:11+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1037,7 +1037,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1097,7 +1097,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1157,7 +1157,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closing_soon",
    "extraction": {
     "method": "parser",
@@ -1218,7 +1218,7 @@
     "project"
    ],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1277,7 +1277,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1336,7 +1336,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1395,7 +1395,7 @@
     "project"
    ],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1454,7 +1454,7 @@
     "project"
    ],
    "first_seen": "2026-12-30T13:25:57+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1515,7 +1515,7 @@
     "project"
    ],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1574,7 +1574,7 @@
     "project"
    ],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1596,6 +1596,63 @@
     "time": "full_time",
     "mode": "onsite",
     "duration": "1 year",
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "iitd-jobs:1d621032ced5",
+   "source_id": "iitd-jobs",
+   "org": "IIT Delhi",
+   "unit": "Transport Research and Injuryt Prevention Centre",
+   "title": "Project position: Accelerating Road Safety in Indian States: Support to State Road Safety Lead Agency for Policy and Action Implementation",
+   "programme": null,
+   "kind": "project_position",
+   "summary": "Advt. no. IITD/IRD/365/2026 · PI: Prof. Rahul Goel · See the advertisement for the posts, eligibility and pay.",
+   "location": {
+    "city": "New Delhi",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": "2027-01-14",
+   "deadline_text": null,
+   "duration": null,
+   "apply_url": null,
+   "source_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798774701395_wv36334-a40a35c9.pdf",
+   "attachments": [
+    {
+     "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798774701395_wv36334-a40a35c9.pdf",
+     "label": "Advertisement"
+    }
+   ],
+   "tags": [
+    "project"
+   ],
+   "first_seen": "2027-01-01T11:03:47+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
+   "status": "open",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "unknown",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "text"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": null,
     "paid": true,
     "usual": [
      "time",
@@ -1631,7 +1688,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-23T12:46:45+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1686,7 +1743,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1736,7 +1793,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-31T13:27:52+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1758,56 +1815,6 @@
     "time": "full_time",
     "mode": "onsite",
     "duration": "12 months",
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "prl-advertisements:676fd4c01cdc",
-   "source_id": "prl-advertisements",
-   "org": "PRL (ISRO), Ahmedabad",
-   "unit": null,
-   "title": "ADVT. NO.18/2026 RECRUITMENT FOR PROJECT ASSISTANT IN PRL, AHMEDABAD UNDER GMDC, GOVERNMENT OF GUJARAT PROJECT",
-   "programme": null,
-   "kind": "project_position",
-   "summary": null,
-   "location": {
-    "city": "Ahmedabad",
-    "mode": "onsite"
-   },
-   "opens_on": "2026-12-18",
-   "deadline": "2027-01-15",
-   "deadline_text": "Read from the PDF: “Last Date of receipt of applications: 15th January, 2027 Terms and Conditions The positio”",
-   "duration": "1 year",
-   "apply_url": null,
-   "source_url": "https://www.prl.res.in/~notices/websitedocs/2026/12/18/PRL_website_advt_182026_Project_Assistant-18-12-2026-15-55-19.pdf",
-   "attachments": [],
-   "tags": [],
-   "first_seen": "2026-12-18T18:00:54+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
-   "status": "open",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": true
-   },
-   "audience": {
-    "who": "graduates",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [],
-    "basis": "role"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": "1 year",
     "paid": true,
     "usual": [
      "time",
@@ -1840,7 +1847,7 @@
     "sector:eee"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "manual",
@@ -1896,7 +1903,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-28T22:11:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1944,7 +1951,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -1994,7 +2001,7 @@
     "govt"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "open",
    "extraction": {
     "method": "parser",
@@ -2047,7 +2054,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "upcoming",
    "extraction": {
     "method": "parser",
@@ -2100,7 +2107,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2153,7 +2160,7 @@
     "sector:aero"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2178,56 +2185,6 @@
     "paid": null,
     "usual": [
      "mode"
-    ]
-   }
-  },
-  {
-   "id": "beml-careers:37d1457d8256",
-   "source_id": "beml-careers",
-   "org": "BEML",
-   "unit": null,
-   "title": "ENGAGEMENT OF APPRENTICES for FY 2026-27",
-   "programme": null,
-   "kind": "apprenticeship",
-   "summary": null,
-   "location": {
-    "city": "Bengaluru",
-    "mode": "onsite"
-   },
-   "opens_on": null,
-   "deadline": null,
-   "deadline_text": null,
-   "duration": "1 year",
-   "apply_url": null,
-   "source_url": "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/LND_012626_1.pdf",
-   "attachments": [],
-   "tags": [],
-   "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "graduates",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [],
-    "basis": "role"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": "1 year",
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
     ]
    }
   },
@@ -2257,7 +2214,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:20:59+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2313,7 +2270,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2370,7 +2327,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-31T22:45:11+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2427,7 +2384,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-31T22:45:11+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2480,7 +2437,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -2533,7 +2490,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-30T16:02:52+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2588,7 +2545,7 @@
     "sector:thermal"
    ],
    "first_seen": "2026-12-23T20:30:24+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2645,7 +2602,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2701,7 +2658,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-30T16:02:52+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2757,7 +2714,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-30T16:02:52+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2813,7 +2770,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-31T07:50:36+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2868,7 +2825,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2924,7 +2881,7 @@
     "sector:manufacturing"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -2980,7 +2937,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3037,7 +2994,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T09:53:47+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3092,7 +3049,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3146,7 +3103,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3198,7 +3155,7 @@
     "winter"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3250,7 +3207,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3298,7 +3255,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-29T20:51:00+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3350,7 +3307,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-23T01:25:32+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3402,7 +3359,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3455,7 +3412,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T09:51:38+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3508,7 +3465,7 @@
     "space"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3559,7 +3516,7 @@
     "govt"
    ],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3614,7 +3571,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3667,7 +3624,7 @@
     "research"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3725,7 +3682,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-29T13:51:19+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3775,7 +3732,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-30T13:25:57+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3821,7 +3778,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-30T13:25:57+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3867,7 +3824,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3917,7 +3874,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -3970,7 +3927,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4024,7 +3981,7 @@
     "sector:auto"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4074,7 +4031,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-16T17:56:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4135,7 +4092,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-15T22:21:39+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4196,7 +4153,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-22T03:10:55+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4257,7 +4214,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4307,7 +4264,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4359,7 +4316,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4420,7 +4377,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-28T13:38:12+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4483,7 +4440,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T21:36:42+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4546,7 +4503,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4598,7 +4555,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4661,7 +4618,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-17T18:00:48+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4724,7 +4681,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4776,7 +4733,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4824,7 +4781,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4872,7 +4829,7 @@
    "attachments": [],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4935,7 +4892,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -4994,7 +4951,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-25T01:01:58+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5057,7 +5014,7 @@
    ],
    "tags": [],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5077,56 +5034,6 @@
     "time": "full_time",
     "mode": "onsite",
     "duration": null,
-    "paid": true,
-    "usual": [
-     "time",
-     "mode",
-     "paid"
-    ]
-   }
-  },
-  {
-   "id": "prl-advertisements:71e864f210e0",
-   "source_id": "prl-advertisements",
-   "org": "PRL (ISRO), Ahmedabad",
-   "unit": null,
-   "title": "ADVT.NO.19/2026 ADVERTISEMENT FOR RECRUITMENT OF JUNIOR RESEARCH FELLOW (JRF) UNDER ANRF SCHEME AT USO, UDAIPUR",
-   "programme": null,
-   "kind": "fellowship",
-   "summary": null,
-   "location": {
-    "city": "Ahmedabad",
-    "mode": "onsite"
-   },
-   "opens_on": "2026-12-21",
-   "deadline": null,
-   "deadline_text": null,
-   "duration": "60 months",
-   "apply_url": null,
-   "source_url": "https://www.prl.res.in/~notices/websitedocs/2026/12/21/ADVT.NO._192026_JRF,_USO,_UDAIPUR__UNDER_ANRF_PROJECT-21-12-2026-15-43-33.pdf",
-   "attachments": [],
-   "tags": [],
-   "first_seen": "2026-12-23T10:30:27+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
-   "status": "unknown",
-   "extraction": {
-    "method": "parser",
-    "confidence": null,
-    "needs_review": false
-   },
-   "audience": {
-    "who": "graduates",
-    "levels": [],
-    "years": [],
-    "final_year_ok": false,
-    "experience_years": null,
-    "fields": [],
-    "basis": "role"
-   },
-   "work": {
-    "time": "full_time",
-    "mode": "onsite",
-    "duration": "60 months",
     "paid": true,
     "usual": [
      "time",
@@ -5162,7 +5069,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5212,7 +5119,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -5268,7 +5175,7 @@
     "sector:mech"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -5317,7 +5224,7 @@
     "next-cycle"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -5367,7 +5274,7 @@
     "sector:robotics"
    ],
    "first_seen": "2026-12-20T22:28:16+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "manual",
@@ -5421,7 +5328,7 @@
     "summer"
    ],
    "first_seen": "2026-12-14T10:55:17+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5475,7 +5382,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5530,7 +5437,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5585,7 +5492,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5639,7 +5546,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -5693,7 +5600,7 @@
     "sector:ece"
    ],
    "first_seen": "2026-12-20T09:30:35+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "unknown",
    "extraction": {
     "method": "parser",
@@ -10248,6 +10155,56 @@
    }
   },
   {
+   "id": "prl-advertisements:676fd4c01cdc",
+   "source_id": "prl-advertisements",
+   "org": "PRL (ISRO), Ahmedabad",
+   "unit": null,
+   "title": "ADVT. NO.18/2026 RECRUITMENT FOR PROJECT ASSISTANT IN PRL, AHMEDABAD UNDER GMDC, GOVERNMENT OF GUJARAT PROJECT",
+   "programme": null,
+   "kind": "project_position",
+   "summary": null,
+   "location": {
+    "city": "Ahmedabad",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-18",
+   "deadline": "2027-01-15",
+   "deadline_text": "Read from the PDF: “Last Date of receipt of applications: 15th January, 2027 Terms and Conditions The positio”",
+   "duration": "1 year",
+   "apply_url": null,
+   "source_url": "https://www.prl.res.in/~notices/websitedocs/2026/12/18/PRL_website_advt_182026_Project_Assistant-18-12-2026-15-55-19.pdf",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-18T18:00:54+05:30",
+   "last_seen": "2027-01-01T02:03:15+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": true
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": "1 year",
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
    "id": "abb-india:c54547fa75dc",
    "source_id": "abb-india",
    "org": "ABB",
@@ -10296,6 +10253,56 @@
     "time": "full_time",
     "mode": "onsite",
     "duration": null,
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
+    ]
+   }
+  },
+  {
+   "id": "beml-careers:37d1457d8256",
+   "source_id": "beml-careers",
+   "org": "BEML",
+   "unit": null,
+   "title": "ENGAGEMENT OF APPRENTICES for FY 2026-27",
+   "programme": null,
+   "kind": "apprenticeship",
+   "summary": null,
+   "location": {
+    "city": "Bengaluru",
+    "mode": "onsite"
+   },
+   "opens_on": null,
+   "deadline": null,
+   "deadline_text": null,
+   "duration": "1 year",
+   "apply_url": null,
+   "source_url": "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/LND_012626_1.pdf",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-20T09:20:59+05:30",
+   "last_seen": "2027-01-01T02:03:15+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": "1 year",
     "paid": true,
     "usual": [
      "time",
@@ -11428,7 +11435,7 @@
     "ug"
    ],
    "first_seen": "2026-12-14T08:44:25+05:30",
-   "last_seen": "2027-01-01T02:03:15+05:30",
+   "last_seen": "2027-01-01T11:03:47+05:30",
    "status": "closed",
    "extraction": {
     "method": "parser",
@@ -12679,6 +12686,56 @@
     "paid": null,
     "usual": [
      "mode"
+    ]
+   }
+  },
+  {
+   "id": "prl-advertisements:71e864f210e0",
+   "source_id": "prl-advertisements",
+   "org": "PRL (ISRO), Ahmedabad",
+   "unit": null,
+   "title": "ADVT.NO.19/2026 ADVERTISEMENT FOR RECRUITMENT OF JUNIOR RESEARCH FELLOW (JRF) UNDER ANRF SCHEME AT USO, UDAIPUR",
+   "programme": null,
+   "kind": "fellowship",
+   "summary": null,
+   "location": {
+    "city": "Ahmedabad",
+    "mode": "onsite"
+   },
+   "opens_on": "2026-12-21",
+   "deadline": null,
+   "deadline_text": null,
+   "duration": "60 months",
+   "apply_url": null,
+   "source_url": "https://www.prl.res.in/~notices/websitedocs/2026/12/21/ADVT.NO._192026_JRF,_USO,_UDAIPUR__UNDER_ANRF_PROJECT-21-12-2026-15-43-33.pdf",
+   "attachments": [],
+   "tags": [],
+   "first_seen": "2026-12-23T10:30:27+05:30",
+   "last_seen": "2027-01-01T02:03:15+05:30",
+   "status": "closed",
+   "extraction": {
+    "method": "parser",
+    "confidence": null,
+    "needs_review": false
+   },
+   "audience": {
+    "who": "graduates",
+    "levels": [],
+    "years": [],
+    "final_year_ok": false,
+    "experience_years": null,
+    "fields": [],
+    "basis": "role"
+   },
+   "work": {
+    "time": "full_time",
+    "mode": "onsite",
+    "duration": "60 months",
+    "paid": true,
+    "usual": [
+     "time",
+     "mode",
+     "paid"
     ]
    }
   },
