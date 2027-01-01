@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2026-12-31T22:39:32+05:30",
+ "fetched_at": "2027-01-01T10:58:54+05:30",
  "status": "ok",
  "items": [
   {
@@ -35,28 +35,6 @@
    "deadline": "2027-01-05",
    "deadline_text": null,
    "opens_on": "2026-12-14",
-   "apply_url": null,
-   "city": null,
-   "duration": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
-   "title": "CHESS, Hyderabad invite applications for engagement of Diploma and Graduate Engineers",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/chess-hyderabad-invite-applications-engagement-diploma-and-graduate-engineers",
-   "kind": null,
-   "unit": "CHESS, Hyderabad",
-   "programme": null,
-   "summary": "Advertisement no. CHESS/75/75500/APPR/Advt-4/2026",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "opens_on": "2026-12-10",
    "apply_url": null,
    "city": null,
    "duration": null,
