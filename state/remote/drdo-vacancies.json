@@ -1,6 +1,6 @@
 {
  "source_id": "drdo-vacancies",
- "fetched_at": "2027-01-01T18:00:06+05:30",
+ "fetched_at": "2027-01-02T06:13:43+05:30",
  "status": "ok",
  "items": [
   {
@@ -35,28 +35,6 @@
    "deadline": "2027-01-05",
    "deadline_text": null,
    "opens_on": "2026-12-14",
-   "apply_url": null,
-   "city": null,
-   "duration": null,
-   "attachments": [],
-   "tags": [
-    "govt",
-    "defence"
-   ],
-   "source_status": null,
-   "needs_review": false,
-   "method": "parser"
-  },
-  {
-   "title": "ARDE, Pune invites online applications from eligible Graduate, Diploma holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
-   "source_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
-   "kind": null,
-   "unit": "ARDE, Pune",
-   "programme": null,
-   "summary": "Advertisement no. ARDE/HRD/NATS/2027/01",
-   "deadline": "2027-01-01",
-   "deadline_text": null,
-   "opens_on": "2026-12-09",
    "apply_url": null,
    "city": null,
    "duration": null,
