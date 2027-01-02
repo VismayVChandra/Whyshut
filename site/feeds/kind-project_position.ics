@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iitd-jobs-b90382c137b9@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Development of flexible supercapacitor 
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-24e364cd6562@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Project position: Translation and Clinical Evaluation of 
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisertvm-openings-61edc9dfe3fa@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Recruitment for the post of Project Associate category I 
@@ -95,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-8d4ddf58022a@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Project position: Corrigendum Advt: Rational Design of Co
@@ -122,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-d9ad925318bb@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Project position: Rational Design of Composite Solid Poly
@@ -148,8 +148,64 @@ DESCRIPTION:Last day: Project position: Rational Design of Composite Solid
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iitg-project-positions-26c23ebeb7bb@whyshut
+DTSTAMP:20270102T004845Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Advertisement for Project Positions in the Gyan Kalyan Pr
+ oject \, IIT Guwahati. xCHMSPNxDST00505xPKI017
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4631/advertisement-for-project-positions-in-the-department-
+ of-gyan-kalyan-project-iit-guwahati-xchmspnxdst00505xpki017\nAlways check 
+ the official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4631/advertisement-for-p
+ roject-positions-in-the-department-of-gyan-kalyan-project-iit-guwahati-xch
+ mspnxdst00505xpki017
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Project Positions in the Gyan Ka
+ lyan Project \, IIT Guwahati. x
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Project Positions in the Gyan Kalya
+ n Project \, IIT Guwahati. x
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitg-project-positions-127b45b94762@whyshut
+DTSTAMP:20270102T004845Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
+ Civil Engineering \, IIT Guwahati. xxCESPNxTIH01331SPJ002
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4630/advertisement-for-project-positions-in-the-department-
+ of-civil-engineering-iit-guwahati-xxcespnxtih01331spj002\nAlways check the
+  official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4630/advertisement-for-p
+ roject-positions-in-the-department-of-civil-engineering-iit-guwahati-xxces
+ pnxtih01331spj002
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Project Positions in the Departm
+ ent of Civil Engineering \, IIT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Project Positions in the Department
+  of Civil Engineering \, IIT
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iitd-jobs-d30264377b79@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Design and Development of Diffractive O
@@ -176,7 +232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-a0952aba8eda@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Design and Development of Optical Compo
@@ -203,7 +259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-449c9627db65@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Project position: Development of On-demand SinglePhoton E
@@ -230,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-721d08748b86@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Project position: Academic Exchange for examining develop
@@ -256,7 +312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitm-project-positions-ee7f92b691ad@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Project Associate (Civil Engineering)
@@ -280,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-b159c7c509c4@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Project position: Development of On-Demand Single Photon 
@@ -306,7 +362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iitd-jobs-1d621032ced5@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Deadline: Project position: Accelerating Road Safety in Indian Stat
@@ -333,7 +389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iisc-project-staff-971626cba7a7@whyshut
-DTSTAMP:20270101T205305Z
+DTSTAMP:20270102T004845Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Research Associate

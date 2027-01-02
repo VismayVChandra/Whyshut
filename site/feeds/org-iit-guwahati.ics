@@ -9,4 +9,88 @@ X-WR-CALDESC:Deadlines for internships and fellowships from institute websi
 X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:iitg-project-positions-8f5eb35f87d7@whyshut
+DTSTAMP:20270102T004845Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Advertisement for Cleaner position in the Dept of Mechani
+ cal Engineering\, IIT Guwahati 26270-0720-MECH0825KARU
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4634/advertisement-for-cleaner-position-in-the-dept-of-mech
+ anical-engineering-iit-guwahati-26270-0720-mech0825karu\nAlways check the 
+ official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4634/advertisement-for-c
+ leaner-position-in-the-dept-of-mechanical-engineering-iit-guwahati-26270-0
+ 720-mech0825karu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Cleaner position in the Dept of 
+ Mechanical Engineering\, IIT Gu
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Cleaner position in the Dept of Mec
+ hanical Engineering\, IIT Gu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitg-project-positions-26c23ebeb7bb@whyshut
+DTSTAMP:20270102T004845Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Advertisement for Project Positions in the Gyan Kalyan Pr
+ oject \, IIT Guwahati. xCHMSPNxDST00505xPKI017
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4631/advertisement-for-project-positions-in-the-department-
+ of-gyan-kalyan-project-iit-guwahati-xchmspnxdst00505xpki017\nAlways check 
+ the official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4631/advertisement-for-p
+ roject-positions-in-the-department-of-gyan-kalyan-project-iit-guwahati-xch
+ mspnxdst00505xpki017
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Project Positions in the Gyan Ka
+ lyan Project \, IIT Guwahati. x
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Project Positions in the Gyan Kalya
+ n Project \, IIT Guwahati. x
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iitg-project-positions-127b45b94762@whyshut
+DTSTAMP:20270102T004845Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Advertisement for Project Positions in the Department of 
+ Civil Engineering \, IIT Guwahati. xxCESPNxTIH01331SPJ002
+DESCRIPTION:IIT Guwahati\nOfficial notice: https://www.iitg.ac.in/iitg_reqr
+ _details.php?p=4630/advertisement-for-project-positions-in-the-department-
+ of-civil-engineering-iit-guwahati-xxcespnxtih01331spj002\nAlways check the
+  official notice before applying.
+URL:https://www.iitg.ac.in/iitg_reqr_details.php?p=4630/advertisement-for-p
+ roject-positions-in-the-department-of-civil-engineering-iit-guwahati-xxces
+ pnxtih01331spj002
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3 days left: Advertisement for Project Positions in the Departm
+ ent of Civil Engineering \, IIT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Last day: Advertisement for Project Positions in the Department
+  of Civil Engineering \, IIT
+END:VALARM
+END:VEVENT
 END:VCALENDAR

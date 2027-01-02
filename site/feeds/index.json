@@ -2,7 +2,7 @@
  {
   "slug": "all",
   "title": "All deadlines",
-  "deadlines": 28
+  "deadlines": 31
  },
  {
   "slug": "kind-apprenticeship",
@@ -32,7 +32,7 @@
   "slug": "kind-job",
   "title": "Jobs",
   "kind": "job",
-  "deadlines": 6
+  "deadlines": 7
  },
  {
   "slug": "kind-other",
@@ -44,7 +44,7 @@
   "slug": "kind-project_position",
   "title": "Project roles",
   "kind": "project_position",
-  "deadlines": 13
+  "deadlines": 15
  },
  {
   "slug": "org-abb",
@@ -152,7 +152,7 @@
   "slug": "org-iit-guwahati",
   "title": "IIT Guwahati",
   "org": "IIT Guwahati",
-  "deadlines": 0
+  "deadlines": 3
  },
  {
   "slug": "org-iit-hyderabad",
