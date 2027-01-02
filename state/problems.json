@@ -1,11 +1,38 @@
 [
  {
+  "source_id": "iitb-research-internship",
+  "org": "IIT Bombay",
+  "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
+  "owner": null,
+  "kind": "failing",
+  "detail": "Failed 2 runs in a row. Last error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+  "last_ok": "2027-01-02T06:18:45+05:30"
+ },
+ {
+  "source_id": "tifr-cam-internship",
+  "org": "TIFR Centre for Applicable Mathematics",
+  "url": "https://www.math.tifrbng.res.in/academic/internships",
+  "owner": null,
+  "kind": "failing",
+  "detail": "Failed 2 runs in a row. Last error: ConnectTimeout: timed out",
+  "last_ok": "2027-01-02T06:18:45+05:30"
+ },
+ {
+  "source_id": "jci-india",
+  "org": "Johnson Controls",
+  "url": "https://jci.wd5.myworkdayjobs.com/jci",
+  "owner": null,
+  "kind": "empty",
+  "detail": "Found nothing for 14 runs, but used to find openings. The page layout may have changed.",
+  "last_ok": "2027-01-02T18:04:50+05:30"
+ },
+ {
   "source_id": "lnt-careers",
   "org": "L&T",
   "url": "https://larsentoubrocareers.peoplestrong.com",
   "owner": null,
   "kind": "failing",
-  "detail": "Failed 38 runs in a row. Last error: HTTPStatusError: Client error '403 Forbidden' for url 'https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/jobs/v1?offset=0&limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "detail": "Failed 39 runs in a row. Last error: HTTPStatusError: Client error '403 Forbidden' for url 'https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/jobs/v1?offset=0&limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "last_ok": "2026-12-22T13:04:40+05:30"
  },
  {
@@ -14,7 +41,7 @@
   "url": "https://careers.wabtec.com",
   "owner": null,
   "kind": "empty",
-  "detail": "Found nothing for 41 runs, but used to find openings. The page layout may have changed.",
-  "last_ok": "2027-01-02T13:15:20+05:30"
+  "detail": "Found nothing for 42 runs, but used to find openings. The page layout may have changed.",
+  "last_ok": "2027-01-02T18:04:50+05:30"
  }
 ]
